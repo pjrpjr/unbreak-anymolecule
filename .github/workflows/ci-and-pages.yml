@@ -1,0 +1,80 @@
+name: CI Verification & GitHub Pages Observatory Deploy
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 22 (for JS-vs-Python parity verification)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install package and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Lint with ruff
+        run: ruff check src tests scripts
+
+      - name: Run full pytest suite (zero warnings, including 25 hostile red-team tests)
+        run: pytest -W error
+
+      - name: Verify 0.0000 Python-vs-Browser JS solver parity
+        run: python scripts/verify_js_python_parity.py
+
+      - name: Run R22 substrate provenance & anti-mock audit
+        run: python3 receipts/verify_substrate.py --db data/unbreak.db
+
+      - name: Run historical cascade replay & test gate
+        run: python3 receipts/verify_replay_and_tests.py --root .
+
+      - name: Independently verify published Sigstore Rekor inclusion proof
+        run: python3 receipts/verify_external_proofs.py --root . --db data/unbreak.db --log-index 4241794422
+
+  deploy-pages:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static zero-upload web observatory artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "web"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

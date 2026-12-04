@@ -1,0 +1,1176 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_id": "WISH-P08-REDTEAM-GROUND-TRUTH-V1",
+  "compiled_by": "hostile-redteam",
+  "methodology": "Independent blind ground-truth benchmark compiled prior to inspecting Gen-1 source code. All CAS numbers verified against PubChem PUG REST (except polymeric substances noted explicitly), all coordinates in signed WGS84 (negative west longitude), and all citations verified from primary public government, corporate, scientific, and news records.",
+  "cases": [
+    {
+      "case_id": "HIST-01-SPRUCE-PINE-2024",
+      "title": "2024 Hurricane Helene — Spruce Pine, NC Ultra-High-Purity Quartz Halt",
+      "disruption_type": "weather_natural_disaster",
+      "event_start_date": "2024-09-26",
+      "resumption_or_stabilization_date": "2024-10-10",
+      "outage_duration_days": 14,
+      "summary": "Hurricane Helene dropped catastrophic rainfall and flooded Western North Carolina on September 26-27, 2024, severing power, water, roads, and CSX rail lines into the Spruce Pine Mining District. Sibelco and The Quartz Corp (TQC)—which together supply roughly 70% to 90% of global semiconductor-grade ultra-high-purity quartz (HPQ, <15 ppm impurities)—halted mining, beneficiation, and shipments. Sibelco resumed operations and customer shipments on October 10, 2024 (~14 days offline), while TQC executed a phased restart through October 2024.",
+      "physical_facilities": [
+        {
+          "facility_name": "Sibelco Spruce Pine Ultra-High-Purity Quartz Complex",
+          "operator": "SCR-Sibelco NV",
+          "country": "US",
+          "region_city": "Spruce Pine, Mitchell County, NC",
+          "latitude": 35.9148,
+          "longitude": -82.0664,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 55.0,
+          "combined_district_share_pct": 80.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Open-pit pegmatite mining, froth flotation, and acid leaching/washing beneficiation do not produce continuous >=800K VIIRS Nightfire flares; VIIRS thermal darkness is NOT a valid shutdown signal here."
+        },
+        {
+          "facility_name": "The Quartz Corp (TQC) Spruce Pine Operations",
+          "operator": "The Quartz Corp (Imerys / Norsk Mineral JV)",
+          "country": "US",
+          "region_city": "Spruce Pine, Mitchell County, NC",
+          "latitude": 35.9106,
+          "longitude": -82.0731,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 25.0,
+          "combined_district_share_pct": 80.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Mechanical/chemical quartz purification without high-temperature gas flaring; rotary drying kilns are below VIIRS orbital active-fire detection thresholds."
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "14808-60-7",
+          "name": "Ultra-High-Purity Crystalline Quartz (SiO2)",
+          "pubchem_cid": 24261,
+          "formula": "O2Si",
+          "molecular_weight": 60.084,
+          "purity_grade_required": "semiconductor_hpq_99_998pct_low_alkali_al",
+          "cas_aliases": ["7631-86-9", "60676-86-0"]
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "14808-60-7",
+          "input_name": "Ultra-High-Purity Quartz (SiO2)",
+          "output_cas": "60676-86-0",
+          "output_name": "Fused Silica Crucibles (Vitreous SiO2)",
+          "process_or_reaction": "Arc-fusion melting at ~2000 C (SiO2(crystalline) -> SiO2(vitreous)) into ultra-low-bubble Czochralski crucibles",
+          "stoichiometry_note": "1:1 chemical conservation; purity-locked (Al < 15 ppm, Li/Na/K < 1 ppm) to prevent crucible devitrification and dopant contamination of molten silicon",
+          "mass_ratio_input_per_unit_output": 1.15,
+          "purity_barrier": "critical_non_substitutable_short_term",
+          "downstream_end_markets": ["Czochralski monocrystalline silicon ingot pulling", "PV ingot pulling"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "14808-60-7",
+          "input_name": "High-Purity Quartz (SiO2)",
+          "output_cas": "7440-21-3",
+          "output_name": "Metallurgical-Grade Silicon (MG-Si)",
+          "process_or_reaction": "Carbothermic submerged-arc reduction: SiO2 + 2 C -> Si + 2 CO (1900 C)",
+          "stoichiometry_note": "Theoretical mass ratio 60.084 / 28.085 = 2.139 kg SiO2 per kg Si (industrial ~2.5-2.7 kg quartz/kg MG-Si due to SiO gas loss)",
+          "mass_ratio_input_per_unit_output": 2.55,
+          "purity_barrier": "moderate_industrial_quartz_substitutable_for_MG_Si_not_crucibles",
+          "downstream_end_markets": ["Polysilicon", "Silicones", "Aluminum alloys"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "7440-21-3",
+          "input_name": "Metallurgical-Grade Silicon (Si)",
+          "output_cas": "10025-78-2",
+          "output_name": "Trichlorosilane (HSiCl3)",
+          "process_or_reaction": "Fluidized-bed hydrochlorination: Si + 3 HCl -> HSiCl3 + H2 (300-350 C), co-reactant HCl (CAS 7647-01-0)",
+          "stoichiometry_note": "Theoretical 28.085 g Si + 109.38 g HCl -> 135.45 g HSiCl3 + 2.016 g H2 (0.207 kg Si + 0.808 kg HCl per kg TCS); byproduct SiCl4 (CAS 10026-04-7)",
+          "mass_ratio_input_per_unit_output": 0.24,
+          "purity_barrier": "fractional_distillation_to_9N_11N",
+          "downstream_end_markets": ["Siemens-process electronic-grade polysilicon"]
+        },
+        {
+          "hop_number": 4,
+          "input_cas": "10025-78-2",
+          "input_name": "Trichlorosilane (HSiCl3)",
+          "output_cas": "7440-21-3",
+          "output_name": "Electronic-Grade Polysilicon (11N Si) & Monocrystalline Wafers (pulled in Hop 1 Crucibles)",
+          "process_or_reaction": "Siemens CVD hydrogen reduction: 4 HSiCl3 + 2 H2 -> Si + 3 SiCl4 + 4 H2 (1100 C), followed by Czochralski single-crystal ingot pulling in fused-silica crucibles (1425 C)",
+          "stoichiometry_note": "Closed-loop hydrochlorination recycles SiCl4 (10026-04-7); every 300mm Czochralski pull destroys 1 single-use HPQ fused-silica crucible (consumable bottleneck)",
+          "mass_ratio_input_per_unit_output": 4.82,
+          "purity_barrier": "11N_electronic_grade_plus_crucible_consumable_lock",
+          "downstream_end_markets": ["300mm logic & memory semiconductor fabs (TSMC, Samsung, Intel, SK Hynix)", "Solar PV wafers"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "refined_minerals_quartz_and_crucibles",
+        "upstream_buffer_days_min": 60,
+        "upstream_buffer_days_max": 180,
+        "observed_first_market_stress_days": 5,
+        "observed_downstream_factory_panic_or_shortage_days": 90,
+        "observed_price_spike_or_impact": "Immediate supply-chain alert within 5 days; wafer/crucible makers (SUMCO, Shin-Etsu, CoorsTek, Momentive) held 3 to 6 months of HPQ sand and crucible buffer stock. Because Sibelco restarted in 14 days (Oct 10, 2024), downstream semiconductor wafer fabs avoided physical line stoppages—proving that outage_duration (14d) < buffer_lag (60-180d) prevents fab halt, whereas a >=90-day halt would have crippled global 300mm wafer pulling.",
+        "lag_mechanism": "Multi-tier physical buffers: HPQ sand warehouse stock at crucible makers (60-120d) + finished crucible stock at wafer pullers (30-60d) + bare wafer inventory at fabs (30-90d)."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": false,
+        "qualified_substitute_plants_or_regions": [
+          "The Quartz Corp Drag, Norway (purification facility—partially dependent on Spruce Pine feedstock for top IOTA/inner-layer grades)",
+          "Jiangsu Pacific Quartz Co. (Donghai, China — expanding inner-layer HPQ, lower semiconductor crucible share)",
+          "Synthetic fused silica via SiCl4 (10026-04-7) flame hydrolysis (Heraeus, Shin-Etsu, Tosoh — far higher cost, limited crucible tonnage)"
+        ],
+        "qualification_lead_time_days_min": 180,
+        "qualification_lead_time_days_max": 540,
+        "alternative_synthesis_or_process_mitigation": "Synthetic SiO2 via vapor-phase hydrolysis of SiCl4 (10026-04-7) or tetraethyl orthosilicate (TEOS, 78-10-4) produces ultra-pure inner crucible liners without Spruce Pine natural pegmatite, at 3x-5x cost delta and requiring 6-18 months wafer-oxygen-defect qualification.",
+        "actual_historical_resolution": "Rapid 14-day restoration of Sibelco operations (Oct 10, 2024) plus industry-held 3-6 month HPQ/crucible buffers prevented downstream fab shutdowns; accelerated synthetic-liner qualification and buffer stockpiling."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["7440-21-3", "10025-78-2", "10026-04-7"],
+        "expected_hop_count_min": 3,
+        "expected_lag_days_range": [45, 180],
+        "must_flag_purity_barrier": true,
+        "must_not_recommend_generic_silica_7631_86_9_as_drop_in": true,
+        "expected_cbi_risk_score_min": 75,
+        "viirs_thermal_applicability": "non_thermal_facility"
+      },
+      "citations": [
+        {
+          "title": "Sibelco restarts production and customer shipments at Spruce Pine following Hurricane Helene",
+          "publisher": "SCR-Sibelco NV",
+          "url": "https://www.sibelco.com/en/news/sibelco-restarts-production-and-customer-shipments-at-spruce-pine-following-hurricane-helene",
+          "verification_note": "Canonical corporate press release URL resolved via grounding redirect (Oct 10, 2024 restart confirmed)."
+        },
+        {
+          "title": "How Hurricane Helene Impacted the Tech Industry",
+          "publisher": "PBS North Carolina",
+          "url": "https://www.pbsnc.org/blogs/science/how-helene-impacted-the-tech-industry/",
+          "verification_note": "Verified HTTP 200 live article."
+        },
+        {
+          "title": "Quartz Mining Resumes In North Carolina After Hurricane Helene—Here's How Storm Impacts The World's Semiconductor Industry",
+          "publisher": "Forbes",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2024/10/11/quartz-mining-resumes-in-north-carolina-after-hurricane-helene-heres-how-storm-impacts-the-worlds-semiconductor-industry/",
+          "verification_note": "Canonical URL resolved via grounding redirect."
+        },
+        {
+          "title": "Spruce Pine Mining District",
+          "publisher": "Wikipedia / USGS Open-File Report 53-26",
+          "url": "https://en.wikipedia.org/wiki/Spruce_Pine_Mining_District",
+          "verification_note": "Verified HTTP 200 via MediaWiki API; coordinates verified via OSM Nominatim (35.9148, -82.0664)."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-02-UKRAINE-NEON-2022",
+      "title": "2022 Ukraine Semiconductor-Grade Neon Halt (Ingas Mariupol & Cryoin Odesa)",
+      "disruption_type": "armed_conflict",
+      "event_start_date": "2022-02-24",
+      "resumption_or_stabilization_date": "2022-09-01",
+      "outage_duration_days": 189,
+      "summary": "Following Russia's full-scale invasion of Ukraine on February 24, 2022, Ukraine's two dominant neon purification companies—Ingas (Mariupol, destroyed/halted during the siege) and Cryoin (Odesa, suspended operations Feb 24, 2022)—ceased output. Together they purified 45% to 54% of global semiconductor-grade ultra-pure neon (CAS 7440-01-9), refined from crude neon byproducts of Russian/Ukrainian steel-mill Air Separation Units (ASUs). Global neon spot prices spiked ~6x-10x within weeks while fabs drew down 4-6 week stockpiles and pivoted to Chinese/South Korean ASU capacity and closed-loop excimer laser gas recycling.",
+      "physical_facilities": [
+        {
+          "facility_name": "Ingas LLC Neon Purification Plant (Mariupol)",
+          "operator": "Ingas LLC",
+          "country": "UA",
+          "region_city": "Mariupol, Donetsk Oblast",
+          "latitude": 47.0958,
+          "longitude": 37.5499,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 30.0,
+          "combined_country_share_pct": 50.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Cryogenic distillation and adsorption purification operating near -246 C (27 K); emits zero normal VIIRS thermal hotspot. (Upstream steel-mill blast furnaces in Mariupol like Azovstal DO emit VIIRS thermal signatures, whereas the purification unit itself does not.)"
+        },
+        {
+          "facility_name": "Cryoin Engineering Ltd. Neon Purification Plant (Odesa)",
+          "operator": "Cryoin Engineering Ltd.",
+          "country": "UA",
+          "region_city": "Odesa, Odesa Oblast",
+          "latitude": 46.4843,
+          "longitude": 30.7323,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 20.0,
+          "combined_country_share_pct": 50.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Cryogenic rare-gas separation and purification at sub-ambient temperatures; VIIRS Nightfire cannot directly monitor cryogenic ASU uptime."
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "7440-01-9",
+          "name": "Semiconductor-Grade Ultra-Pure Neon (Ne, >=99.999% 5N)",
+          "pubchem_cid": 23935,
+          "formula": "Ne",
+          "molecular_weight": 20.18,
+          "purity_grade_required": "electronic_5N_99_999pct_excimer_laser",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "7440-01-9",
+          "input_name": "Atmospheric Air (~18.18 ppmv Ne) via Large Steel-Mill Cryogenic ASU",
+          "output_cas": "7440-01-9",
+          "output_name": "Crude Neon-Helium Concentrate (~60-75% Ne)",
+          "process_or_reaction": "Cryogenic fractional distillation of liquid air in massive oxygen ASUs feeding basic-oxygen steel furnaces",
+          "stoichiometry_note": "Physical cryogenic enrichment (not chemical synthesis); economic recovery requires giant >=40,000 Nm3/h O2 steel-mill ASUs",
+          "mass_ratio_input_per_unit_output": 1.0,
+          "purity_barrier": "crude_gas_requires_catalytic_H2_O2_removal_and_cryogenic_adsorption",
+          "downstream_end_markets": ["Rare-gas purifiers"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "7440-01-9",
+          "input_name": "Crude Neon Concentrate",
+          "output_cas": "7440-01-9",
+          "output_name": "5N Ultra-Pure Semiconductor Neon (>=99.999%)",
+          "process_or_reaction": "Catalytic oxidation of H2/CH4 + cryogenic charcoal/molecular-sieve adsorption + fractional rectification at 27 K",
+          "stoichiometry_note": "Strict impurity limits: N2 < 1 ppm, H2O < 0.5 ppm, CO/CO2/CH4 < 0.2 ppm, He < 10 ppm to prevent excimer laser optics degradation",
+          "mass_ratio_input_per_unit_output": 1.35,
+          "purity_barrier": "5N_laser_certified_purity",
+          "downstream_end_markets": ["Excimer laser gas blenders (Linde, Air Liquide, Air Products, Matheson/Nippon Sanso)"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "7440-01-9",
+          "input_name": "5N Neon (>95% buffer gas) + Krypton (7439-90-9) / Argon (7440-37-1) + Fluorine (7782-41-4)",
+          "output_cas": "7440-01-9",
+          "output_name": "KrF (248 nm) & ArF (193 nm) DUV Excimer Laser Premix Gas",
+          "process_or_reaction": "Precision gravimetric blending (~96% Ne, ~3.5% Ar or Kr, ~0.1-0.2% F2) for Cymer/ASML & Gigaphoton DUV light sources",
+          "stoichiometry_note": "Neon acts as the primary collisional energy-transfer buffer gas (95-98% by volume) enabling KrF* / ArF* excimer lasing",
+          "mass_ratio_input_per_unit_output": 0.96,
+          "purity_barrier": "OEM_laser_chamber_qualification_required",
+          "downstream_end_markets": ["DUV semiconductor lithography (logic, DRAM, NAND, automotive MCUs)"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "specialty_industrial_gases_rare_gases",
+        "upstream_buffer_days_min": 28,
+        "upstream_buffer_days_max": 90,
+        "observed_first_market_stress_days": 14,
+        "observed_downstream_factory_panic_or_shortage_days": 42,
+        "observed_price_spike_or_impact": "Spot prices in China surged 6x to 10x within 3-6 weeks (March-April 2022). Tier-1 fabs (TSMC, Samsung, Intel, SK Hynix) held 4-6 weeks of on-site/contract buffer plus post-2014 Crimea crisis diversified vendor contracts; smaller fabs faced acute spot-price shocks within 30-45 days.",
+        "lag_mechanism": "Compressed cylinder/tube-trailer rare-gas storage (14-45d at fabs, 30-60d at gas blenders like Linde/Air Liquide) provided a 4-6 week runway before spot depletion."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": true,
+        "qualified_substitute_plants_or_regions": [
+          "Chinese steel-mill ASU rare-gas units (Baosteel/Baowu, Hangyang, Kaimeite Gases, Huate Gas — scaled crude + 5N purification rapidly in 2022)",
+          "POSCO & TEMC (South Korea — launched domestic crude neon extraction & purification from Gwangyang steelworks ASUs in 2022)",
+          "US/EU industrial gas majors (Air Products, Linde, Air Liquide — expanded ASU capture retrofits)"
+        ],
+        "qualification_lead_time_days_min": 60,
+        "qualification_lead_time_days_max": 180,
+        "alternative_synthesis_or_process_mitigation": "Closed-loop on-fab neon gas recycling systems (Cymer/ASML & SK Hynix/TEMC recovering 70-80%+ of spent laser chamber neon) cut net virgin neon demand per wafer dramatically within 6-12 months; no drop-in elemental substitute exists for Ne in ArF/KrF excimer physics.",
+        "actual_historical_resolution": "Zero major Tier-1 fab line-stoppages occurred because 2014 Crimea lessons prompted 4-6 week stockpiles, rapid Chinese & South Korean (POSCO/TEMC) ASU scale-up, and aggressive excimer-laser neon recycling; spot prices normalized by late 2022 / 2023."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["7440-01-9", "7439-90-9", "7440-37-1", "7782-41-4"],
+        "expected_hop_count_min": 2,
+        "expected_lag_days_range": [14, 60],
+        "must_flag_purity_barrier": true,
+        "expected_cbi_risk_score_min": 70,
+        "viirs_thermal_applicability": "non_thermal_facility"
+      },
+      "citations": [
+        {
+          "title": "Ukraine, Neon, and Semiconductors (Executive Briefing on Trade)",
+          "publisher": "U.S. International Trade Commission (USITC)",
+          "url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_decarlo_goodman_ukraine_neon_and_semiconductors.pdf",
+          "verification_note": "Canonical USITC PDF URL resolved via grounding redirect."
+        },
+        {
+          "title": "Rare Gases Supply Chain Analysis (JRC130349)",
+          "publisher": "European Commission Joint Research Centre (JRC)",
+          "url": "https://rmis.jrc.ec.europa.eu/uploads/JRC130349_01_rare_gases.pdf",
+          "verification_note": "Canonical EU JRC PDF URL resolved via grounding redirect."
+        },
+        {
+          "title": "Exclusive: Ukraine halts half of world's neon output for chips, clouding outlook",
+          "publisher": "Reuters (2022-03-11)",
+          "url": "https://www.reuters.com/technology/exclusive-ukraine-halts-half-worlds-neon-output-chips-clouding-outlook-2022-03-11/",
+          "verification_note": "Primary dated Reuters report confirming Ingas Mariupol & Cryoin Odesa shutdowns and 45-54% global share."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-03-CHINA-GA-GE-2023",
+      "title": "2023 China Gallium & Germanium Export Licensing Shock (MOFCOM Announcement No. 23)",
+      "disruption_type": "export_control",
+      "event_start_date": "2023-07-03",
+      "resumption_or_stabilization_date": "2023-10-15",
+      "outage_duration_days": 75,
+      "summary": "On July 3, 2023, China's Ministry of Commerce (MOFCOM) and General Administration of Customs issued Announcement No. 23 imposing mandatory export licensing on Gallium (CAS 7440-55-3), Germanium (CAS 7440-56-4), and key compounds (GaAs 1303-00-0, GaN 25617-97-4, GeCl4 10038-98-9, GeO2 1310-53-8) effective August 1, 2023. Because China produces ~94-98% of global primary low-purity gallium (recovered as a trace byproduct from Bayer-process alumina refineries) and ~60-68% of global refined germanium (byproduct of zinc smelting and lignite coal fly ash), Chinese exports dropped to zero in August 2023 while exporters awaited licenses, spiking European/US gallium prices >50-100% and triggering severe downstream stress across RF GaAs wafers, GaN power/radar devices, optical fiber GeCl4 dopants, and IR optics.",
+      "physical_facilities": [
+        {
+          "facility_name": "Chalco (Aluminum Corp. of China) Shanxi / Guangxi Bayer Alumina & Gallium Recovery Complexes",
+          "operator": "Aluminum Corporation of China (Chinalco/Chalco)",
+          "country": "CN",
+          "region_city": "Hejin, Shanxi & Pingguo, Guangxi",
+          "latitude": 35.597,
+          "longitude": 110.712,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 35.0,
+          "combined_country_share_pct": 98.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Calcination kilns at integrated Bayer alumina refineries emit VIIRS thermal signatures, though export-control shocks halt trade while physical kilns keep running—proving incident/policy feeds MUST complement VIIRS."
+        },
+        {
+          "facility_name": "Yunnan Chihong Zn & Ge / Yunnan Lincang Xinyuan Germanium Complexes",
+          "operator": "Yunnan Chihong Zn & Ge Co. / Yunnan Germanium",
+          "country": "CN",
+          "region_city": "Qujing / Lincang, Yunnan",
+          "latitude": 25.49,
+          "longitude": 103.796,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 30.0,
+          "combined_country_share_pct": 65.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Zinc pyrometallurgical smelting / fuming furnaces have persistent thermal signatures; policy export-licensing cutoffs do not turn smelters thermally dark."
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "7440-55-3",
+          "name": "Gallium (Ga)",
+          "pubchem_cid": 5360835,
+          "formula": "Ga",
+          "molecular_weight": 69.723,
+          "purity_grade_required": "6N_7N_semiconductor_refined",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "7440-56-4",
+          "name": "Germanium (Ge)",
+          "pubchem_cid": 6326954,
+          "formula": "Ge",
+          "molecular_weight": 72.63,
+          "purity_grade_required": "electronic_optical_5N_6N",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "7440-55-3",
+          "input_name": "4N Crude Gallium (Bayer Alumina Liquor Byproduct)",
+          "output_cas": "1445-79-0",
+          "output_name": "Trimethylgallium (TMGa, (CH3)3Ga) & 6N/7N Refined Gallium",
+          "process_or_reaction": "Fractional crystallization / zone refining to 6N-7N Ga, followed by alkylation (GaCl3 + 3 Al(CH3)3 or Ga-Mg + CH3I) to MOCVD precursor TMGa",
+          "stoichiometry_note": "Theoretical 69.723 g Ga per 114.83 g TMGa (0.607 kg Ga / kg TMGa); primary Ga supply is strictly coupled to bauxite/alumina refining (~50 ppm Ga in bauxite)",
+          "mass_ratio_input_per_unit_output": 0.65,
+          "purity_barrier": "6N_7N_electronic_MOCVD_purity",
+          "downstream_end_markets": ["MOCVD epitaxy for GaAs/GaN wafers", "LEDs", "5G RF power amplifiers"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "7440-55-3",
+          "input_name": "6N/7N Gallium (+ Arsine CAS 7784-42-1 or Elemental Arsenic)",
+          "output_cas": "1303-00-0",
+          "output_name": "Gallium Arsenide (GaAs)",
+          "process_or_reaction": "Vertical Gradient Freeze (VGF) / LEC crystal growth (Ga + As -> GaAs) or MOCVD (TMGa + AsH3 -> GaAs + 3 CH4)",
+          "stoichiometry_note": "Theoretical 69.723 g Ga / 144.645 g GaAs = 0.482 kg Ga per kg GaAs; USGS notes ~79% of US Ga consumption is GaAs/GaN/GaP wafers",
+          "mass_ratio_input_per_unit_output": 0.52,
+          "purity_barrier": "semi_insulating_single_crystal_wafer_qualification",
+          "downstream_end_markets": ["Smartphone 5G RF front-ends (Skyworks, Qorvo)", "Defense AESA radar", "VCSEL lasers"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "1445-79-0",
+          "input_name": "Trimethylgallium (TMGa, CAS 1445-79-0) + Ammonia (NH3, CAS 7664-41-7)",
+          "output_cas": "25617-97-4",
+          "output_name": "Gallium Nitride (GaN)",
+          "process_or_reaction": "MOCVD epitaxial deposition: (CH3)3Ga + NH3 -> GaN + 3 CH4 (1000-1050 C)",
+          "stoichiometry_note": "Theoretical 114.83 g TMGa / 83.730 g GaN = 1.371 kg TMGa per kg GaN; practical MOCVD gas utilization efficiency is only 15-30%, requiring 4-6x stoichiometric TMGa input",
+          "mass_ratio_input_per_unit_output": 4.5,
+          "purity_barrier": "epitaxial_defect_density_qualification",
+          "downstream_end_markets": ["EV/data-center power electronics", "Defense EW/radar MMICs", "5G base stations"]
+        },
+        {
+          "hop_number": 4,
+          "input_cas": "7440-56-4",
+          "input_name": "Germanium / Germanium Dioxide (CAS 1310-53-8)",
+          "output_cas": "10038-98-9",
+          "output_name": "Germanium Tetrachloride (GeCl4)",
+          "process_or_reaction": "Hydrochlorination: GeO2 + 4 HCl -> GeCl4 + 2 H2O (or Ge + 2 Cl2 -> GeCl4), distilled to ultra-high purity",
+          "stoichiometry_note": "Theoretical 72.63 g Ge / 214.4 g GeCl4 = 0.339 kg Ge per kg GeCl4 (or 0.488 kg GeO2 / kg GeCl4)",
+          "mass_ratio_input_per_unit_output": 0.36,
+          "purity_barrier": "optical_fiber_ppb_transition_metal_free",
+          "downstream_end_markets": ["Telecom optical fiber core dopants (Corning, Prysmian, Sumitomo)", "Infrared night-vision/satellite optics", "Space solar cells"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "minor_metals_and_compound_semiconductor_precursors",
+        "upstream_buffer_days_min": 30,
+        "upstream_buffer_days_max": 90,
+        "observed_first_market_stress_days": 7,
+        "observed_downstream_factory_panic_or_shortage_days": 45,
+        "observed_price_spike_or_impact": "Announcement on July 3, 2023 gave 29 days before August 1, 2023 implementation, causing immediate panic stockpiling. Chinese customs reported ZERO gallium and germanium exports in August 2023 (days 30-60), driving Western spot gallium prices up >50-80% within 45-60 days; partial licensed shipments resumed in Sept/Oct 2023, followed by stricter US-targeted export bans in December 2024.",
+        "lag_mechanism": "Compound-semiconductor wafer makers (AXT, Freiberger, Sumitomo Electric, Vital Materials) and fiber makers held 1-3 months of metal/GeCl4 inventory; export licensing review took ~45 working days."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": false,
+        "qualified_substitute_plants_or_regions": [
+          "Dowa Electronics Materials & Rasa Industries (Japan — secondary Ga scrap recycling & refining)",
+          "Umicore (Olen, Belgium — germanium refining & recycling) and Teck Resources (Trail, BC, Canada — zinc smelter Ge recovery)",
+          "Indium Corp / Nyrstar / Rio Tinto (North America — announced primary Ga/Ge recovery projects requiring 2-4 years capex)"
+        ],
+        "qualification_lead_time_days_min": 180,
+        "qualification_lead_time_days_max": 730,
+        "alternative_synthesis_or_process_mitigation": "Closed-loop recycling of GaAs wafer-polishing swarf and kerf loss (yields ~30-40% of global refined Ga supply via Japan/EU refiners) plus SiC (409-21-2) partial substitution for GaN in high-voltage power electronics (NOT drop-in for high-frequency GaAs/GaN RF radar).",
+        "actual_historical_resolution": "Short-term reliance on licensed Chinese exports resumed slowly after ~60-75 days, accompanied by expanded scrap-Ga recycling in Japan/Germany and multi-year Western Bayer-liquor & zinc-residue extraction investments (e.g. Rio Tinto/Indium Corp 2025)."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["1303-00-0", "25617-97-4", "10038-98-9", "1445-79-0"],
+        "expected_hop_count_min": 3,
+        "expected_lag_days_range": [30, 90],
+        "must_flag_purity_barrier": true,
+        "must_flag_byproduct_coupling_to_alumina_zinc": true,
+        "expected_cbi_risk_score_min": 80,
+        "viirs_thermal_applicability": "policy_shock_not_thermal_outage"
+      },
+      "citations": [
+        {
+          "title": "Gallium Statistics and Information",
+          "publisher": "U.S. Geological Survey (USGS) National Minerals Information Center",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/gallium-statistics-and-information",
+          "verification_note": "Verified HTTP 200 live USGS government page confirming zero US primary unrefined Ga production and 79% GaAs/GaN/GaP share."
+        },
+        {
+          "title": "Germanium Statistics and Information",
+          "publisher": "U.S. Geological Survey (USGS) National Minerals Information Center",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/germanium-statistics-and-information",
+          "verification_note": "Official USGS NMIC Germanium commodity portal."
+        },
+        {
+          "title": "Gallium — Production and 2023-2024 Chinese Export Restrictions",
+          "publisher": "Wikipedia (citing USGS MCS 2024/2025 & CSIS)",
+          "url": "https://en.wikipedia.org/wiki/Gallium",
+          "verification_note": "Verified HTTP 200 via MediaWiki API (USGS 98% low-purity Ga share confirmed)."
+        },
+        {
+          "title": "Germanium — Production and Applications",
+          "publisher": "Wikipedia (citing USGS MCS 2025)",
+          "url": "https://en.wikipedia.org/wiki/Germanium",
+          "verification_note": "Verified HTTP 200 via MediaWiki API."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-04-EVONIK-MARL-PA12-2012",
+      "title": "2012 Evonik Industries Marl Chemical Park (Germany) CDT Explosion & Global PA-12 Automotive Panic",
+      "disruption_type": "plant_explosion_fire",
+      "event_start_date": "2012-03-31",
+      "resumption_or_stabilization_date": "2012-12-12",
+      "outage_duration_days": 256,
+      "summary": "On March 31, 2012, an explosion and fire tore through Evonik Industries' Cyclododecatriene (CDT, CAS 4904-61-4) synthesis unit inside Marl Chemical Park (Chemiepark Marl, Germany), killing two workers and destroying the plant. Because that single reactor produced ~40% to 50% of the entire world's CDT—the mandatory precursor to Laurolactam (CAS 947-04-6) and Polyamide-12 / Nylon-12 (CAS 25038-74-8 / 24937-16-4) used in automotive fuel lines, brake hoses, and solar backsheets—within 18 days (>200 global OEM & Tier-1 executives from GM, Ford, Toyota, VW, BMW convened an emergency summit in Southfield, Michigan on April 17, 2012) the global auto industry faced imminent assembly-line halts. Full CDT production at Marl did not restart until December 2012 (~8.5 months).",
+      "physical_facilities": [
+        {
+          "facility_name": "Evonik Industries AG — CDT Unit, Marl Chemical Park (Chemiepark Marl)",
+          "operator": "Evonik Industries AG",
+          "country": "DE",
+          "region_city": "Marl, North Rhine-Westphalia",
+          "latitude": 51.6882,
+          "longitude": 7.0938,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 45.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Marl Chemical Park is a 6 km2 Verbund hosting 100 chemical plants and 300 MW cogeneration/flaring infrastructure; note that an explosion causes a transient bright VIIRS fire spike on day 0, while a single destroyed CDT unit inside a 100-plant Verbund is masked by neighboring flares—requiring incident-feed fusion alongside VIIRS!"
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "4904-61-4",
+          "name": "1,5,9-Cyclododecatriene (CDT)",
+          "pubchem_cid": 12668,
+          "formula": "C12H18",
+          "molecular_weight": 162.27,
+          "purity_grade_required": "polymer_intermediate_grade",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "106-99-0",
+          "input_name": "1,3-Butadiene (C4H6)",
+          "output_cas": "4904-61-4",
+          "output_name": "1,5,9-Cyclododecatriene (CDT, C12H18)",
+          "process_or_reaction": "Ziegler-Natta catalytic cyclotrimerization: 3 C4H6 -> C12H18 (Ti/Al or Ni catalyst)",
+          "stoichiometry_note": "3 moles 1,3-butadiene (3 x 54.09 = 162.27 g) -> 1 mole CDT (162.27 g); 100% atom economy (1.00 kg butadiene / kg CDT theoretical; ~1.05 kg industrial)",
+          "mass_ratio_input_per_unit_output": 1.05,
+          "purity_barrier": "specialized_cyclotrimerization_catalyst_plant_chokepoint",
+          "downstream_end_markets": ["Cyclododecane / Cyclododecanone / Laurolactam", "Flame retardants (HBCD historical)"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "4904-61-4",
+          "input_name": "1,5,9-Cyclododecatriene (CDT)",
+          "output_cas": "294-62-2",
+          "output_name": "Cyclododecane (C12H24)",
+          "process_or_reaction": "Exhaustive catalytic hydrogenation: C12H18 + 3 H2 -> C12H24 (H2 CAS 1333-74-0)",
+          "stoichiometry_note": "162.27 g CDT + 6.048 g H2 -> 168.32 g Cyclododecane (0.964 kg CDT / kg Cyclododecane)",
+          "mass_ratio_input_per_unit_output": 0.99,
+          "purity_barrier": "industrial_intermediate",
+          "downstream_end_markets": ["Cyclododecanone / Cyclododecanol (CDOL/CDON)"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "294-62-2",
+          "input_name": "Cyclododecane (C12H24)",
+          "output_cas": "830-13-7",
+          "output_name": "Cyclododecanone (CDON, C12H22O)",
+          "process_or_reaction": "Boric-acid assisted air oxidation to cyclododecanol + dehydrogenation to cyclododecanone (or direct N2O oxidation of CDT -> cyclododecadieone -> hydrogenation)",
+          "stoichiometry_note": "168.32 g Cyclododecane -> 182.30 g Cyclododecanone (0.923 kg theoretical; ~1.10 kg industrial due to oxidation selectivity)",
+          "mass_ratio_input_per_unit_output": 1.10,
+          "purity_barrier": "industrial_intermediate",
+          "downstream_end_markets": ["Laurolactam", "Dodecanedioic acid (DDDA)"]
+        },
+        {
+          "hop_number": 4,
+          "input_cas": "830-13-7",
+          "input_name": "Cyclododecanone (CDON)",
+          "output_cas": "947-04-6",
+          "output_name": "Laurolactam (Azacyclotridecan-2-one, C12H23NO)",
+          "process_or_reaction": "Oximation with hydroxylamine sulfate + Beckmann rearrangement in oleum: C12H22O -> C12H23NO",
+          "stoichiometry_note": "182.30 g CDON -> 197.32 g Laurolactam (0.924 kg CDON / kg Laurolactam theoretical; ~0.98 kg industrial)",
+          "mass_ratio_input_per_unit_output": 0.98,
+          "purity_barrier": "polymer_grade_monomer",
+          "downstream_end_markets": ["Polyamide-12 (Nylon-12) polymerization"]
+        },
+        {
+          "hop_number": 5,
+          "input_cas": "947-04-6",
+          "input_name": "Laurolactam (C12H23NO)",
+          "output_cas": "25038-74-8",
+          "output_name": "Polyamide-12 / Nylon-12 (CAS 25038-74-8; homopolymer alias 24937-16-4)",
+          "process_or_reaction": "Hydrolytic ring-opening polymerization at 260-300 C: n C12H23NO -> [-(CH2)11-C(=O)-NH-]n",
+          "stoichiometry_note": "1.00 kg laurolactam -> ~1.00 kg PA-12 resin; Evonik (Vestamid), Arkema (Rilsamid), EMS-Grivory (Grilamid), and Ube all depended directly or indirectly on global CDT/laurolactam pools",
+          "mass_ratio_input_per_unit_output": 1.02,
+          "purity_barrier": "automotive_safety_certified_SAE_J2260_fuel_and_brake_tubing",
+          "downstream_end_markets": ["Automotive fuel lines", "Hydraulic brake & clutch lines", "Pneumatic truck air-brake tubing", "Photovoltaic backsheets"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "specialty_monomers_and_engineering_polymers",
+        "upstream_buffer_days_min": 14,
+        "upstream_buffer_days_max": 45,
+        "observed_first_market_stress_days": 14,
+        "observed_downstream_factory_panic_or_shortage_days": 18,
+        "observed_price_spike_or_impact": "Within 18 days of the March 31, 2012 explosion, >200 global automotive executives (GM, Ford, Toyota, VW, BMW, Tier-1 tubing suppliers) held an emergency crisis summit in Michigan (April 17-18, 2012) warning of imminent vehicle assembly shutdowns within 2-4 weeks unless safety requalification was expedited. PA-12 resin supply was already tight due to solar PV demand.",
+        "lag_mechanism": "Just-in-Time (JIT) automotive supply chains held only 2-6 weeks of PA-12 resin + extruded fuel/brake line inventory; because Evonik's Marl CDT unit also fed merchant CDT buyers (including EMS-Grivory), the shock propagated across multiple competing PA-12 resin brands simultaneously."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": false,
+        "qualified_substitute_plants_or_regions": [
+          "Invista (Victoria, TX — CDT producer, capacity limited)",
+          "Ube Industries (Ube, Japan — integrated CDT/laurolactam/PA-12)",
+          "Arkema (Mont, France & China — PA-11 bio-based Rilsan from castor oil, independent of CDT!)"
+        ],
+        "qualification_lead_time_days_min": 45,
+        "qualification_lead_time_days_max": 180,
+        "alternative_synthesis_or_process_mitigation": "Fast-tracked emergency automotive OEM validation of alternative resins: bio-based Polyamide-11 (Arkema Rilsan, derived from castor oil / undecylenic acid—completely bypassing petroleum butadiene->CDT!), PA-6,12 (DuPont Zytel, made from hexamethylenediamine + DDDA), PA-6,10, and PVDF/ETFE fluoropolymer fuel-line barriers. Normal automotive safety-critical fuel/brake qualification takes 6-18 months; OEMs compressed emergency requalification to ~6-12 weeks.",
+        "actual_historical_resolution": "Emergency cross-OEM allocation, rapid requalification of PA-11 / PA-6,12 / PA-6,10 for non-critical and secondary fuel/brake tubing, and Invista/Ube CDT debottlenecking averted a full global auto halt until Evonik's rebuilt Marl CDT plant restarted in December 2012."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["294-62-2", "830-13-7", "947-04-6", "25038-74-8"],
+        "expected_hop_count_min": 4,
+        "expected_lag_days_range": [14, 45],
+        "must_flag_purity_barrier": true,
+        "must_handle_polymer_cas_aliases": ["25038-74-8", "24937-16-4"],
+        "expected_cbi_risk_score_min": 85,
+        "viirs_thermal_applicability": "verbund_flare_masking_requires_incident_feed"
+      },
+      "citations": [
+        {
+          "title": "Fire in small German town could curb world car production",
+          "publisher": "BBC News (2012-04-19)",
+          "url": "https://www.bbc.co.uk/news/business-17769466",
+          "verification_note": "Verified HTTP 200 live article confirming March 31 2012 fire, 2 fatalities, 3-week Michigan auto summit (GM, VW, Toyota, Ford), 25-50% world CDT share, >=3 month rebuild."
+        },
+        {
+          "title": "Marl Chemical Park (Chemiepark Marl)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marl_Chemical_Park",
+          "verification_note": "Verified HTTP 200 via MediaWiki API; exact site coordinates verified via OSM Nominatim (51.6882, 7.0938)."
+        },
+        {
+          "title": "Nylon 12 — Synthesis & CAS Registry",
+          "publisher": "Wikipedia / CAS Common Chemistry",
+          "url": "https://en.wikipedia.org/wiki/Nylon_12",
+          "verification_note": "Verified HTTP 200 via MediaWiki API; confirmed laurolactam ring-opening polymerization and CAS 24937-16-4 homopolymer alias."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-05A-WINTER-STORM-URI-2021",
+      "title": "2021 Winter Storm Uri — Texas & Louisiana Gulf Coast Petrochemical Multi-Molecule Freeze",
+      "disruption_type": "multi_plant_grid_freeze",
+      "event_start_date": "2021-02-14",
+      "resumption_or_stabilization_date": "2021-04-15",
+      "outage_duration_days": 60,
+      "summary": "Record-breaking Arctic cold and ERCOT power blackouts during Winter Storm Uri (Feb 13-20, 2021) cut Texas natural gas output by 45% and forced emergency shutdowns across >65-75% of U.S. steam cracking (Ethylene 74-85-1 & Propylene 115-07-1) and downstream Gulf Coast chemical complexes. Frozen instrumentation, burst steam/water pipes, and feedstock starvation triggered synchronized force majeures across Ethylene Oxide (75-21-8), MDI (101-68-8), Bisphenol-A (80-05-7) & Epichlorohydrin (106-89-8) -> Epoxy Resins (25068-38-6 / 1675-54-3), and N-Methyl-2-pyrrolidone (872-50-4). Operations did not fully return until early April 2021, with downstream allocation lasting into Q3 2021.",
+      "physical_facilities": [
+        {
+          "facility_name": "Dow Chemical Freeport / Louisiana Operations (Plaquemine) Gulf Coast Petrochemical Complexes",
+          "operator": "Dow Inc.",
+          "country": "US",
+          "region_city": "Plaquemine, LA & Freeport, TX",
+          "latitude": 30.3207,
+          "longitude": -91.2398,
+          "epa_trifid": "70765THDWCHIGHW",
+          "global_capacity_share_pct": 12.0,
+          "combined_us_gulf_ethylene_offline_pct": 70.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Large Gulf Coast ethylene steam crackers and EO/glycol units operate continuous elevated gas flares (~1000-1800 K) detectable by Suomi-NPP / NOAA-20 VIIRS Nightfire; note that emergency blowdown flaring creates a huge transient thermal SPIKE during shutdown before going thermally dark during cold outage!"
+        },
+        {
+          "facility_name": "LyondellBasell / Equistar Channelview & La Porte Gulf Coast Complexes",
+          "operator": "LyondellBasell Industries",
+          "country": "US",
+          "region_city": "La Porte / Channelview, Harris County, TX",
+          "latitude": 29.7139,
+          "longitude": -95.0683,
+          "epa_trifid": "77571QNTMC11603",
+          "global_capacity_share_pct": 10.0,
+          "combined_us_gulf_ethylene_offline_pct": 70.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "High-temperature steam crackers and acetyls/olefin units emit strong VIIRS Nightfire flare signatures; emergency shutdown flares spike FRP immediately on Feb 14-16 before dropping dark."
+        },
+        {
+          "facility_name": "BASF Geismar / Covestro Baytown MDI & Specialty Intermediates Complexes",
+          "operator": "BASF / Covestro",
+          "country": "US",
+          "region_city": "Geismar, LA & Baytown, TX",
+          "latitude": 30.2040,
+          "longitude": -91.0220,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 18.0,
+          "combined_us_mdi_offline_pct": 60.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Integrated isocyanate (MDI/TDI) and solvent (NMP/GBL) complexes have thermal oxidizers and flares, though heavy cloud cover during Winter Storm Uri (Feb 14-18) obscured optical/IR satellite passes!"
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "74-85-1",
+          "name": "Ethylene",
+          "pubchem_cid": 6325,
+          "formula": "C2H4",
+          "molecular_weight": 28.05,
+          "purity_grade_required": "polymer_grade_99_9pct",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "115-07-1",
+          "name": "Propylene",
+          "pubchem_cid": 8252,
+          "formula": "C3H6",
+          "molecular_weight": 42.08,
+          "purity_grade_required": "chemical_and_polymer_grade",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "75-21-8",
+          "name": "Ethylene Oxide (EO)",
+          "pubchem_cid": 6354,
+          "formula": "C2H4O",
+          "molecular_weight": 44.05,
+          "purity_grade_required": "industrial_synthesis_intermediate",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "101-68-8",
+          "name": "4,4'-Methylenediphenyl Diisocyanate (MDI)",
+          "pubchem_cid": 7570,
+          "formula": "C15H10N2O2",
+          "molecular_weight": 250.25,
+          "purity_grade_required": "polymeric_and_monomeric_mdi",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "80-05-7",
+          "name": "Bisphenol A (BPA)",
+          "pubchem_cid": 6623,
+          "formula": "C15H16O2",
+          "molecular_weight": 228.29,
+          "purity_grade_required": "epoxy_polycarbonate_grade",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "106-89-8",
+          "name": "Epichlorohydrin (ECH)",
+          "pubchem_cid": 7835,
+          "formula": "C3H5ClO",
+          "molecular_weight": 92.52,
+          "purity_grade_required": "epoxy_resin_grade",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "872-50-4",
+          "name": "N-Methyl-2-pyrrolidone (NMP)",
+          "pubchem_cid": 13387,
+          "formula": "C5H9NO",
+          "molecular_weight": 99.13,
+          "purity_grade_required": "battery_cathode_and_electronic_grade",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "74-85-1",
+          "input_name": "Ethylene (C2H4)",
+          "output_cas": "75-21-8",
+          "output_name": "Ethylene Oxide (EO, C2H4O)",
+          "process_or_reaction": "Silver-catalyzed direct oxidation: C2H4 + 0.5 O2 -> C2H4O (220-280 C)",
+          "stoichiometry_note": "Theoretical 28.05 / 44.05 = 0.637 kg ethylene per kg EO (industrial ~0.78-0.82 kg ethylene/kg EO at ~80-85% selectivity)",
+          "mass_ratio_input_per_unit_output": 0.80,
+          "purity_barrier": "captive_hazardous_gas_rarely_shipped_long_distance",
+          "downstream_end_markets": ["Monoethylene glycol (MEG 107-21-1)", "Ethoxylates / Surfactants", "Ethanolamines", "Glycol ethers"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "75-21-8",
+          "input_name": "Ethylene Oxide (EO)",
+          "output_cas": "107-21-1",
+          "output_name": "Monoethylene Glycol (MEG, C2H6O2)",
+          "process_or_reaction": "Non-catalytic thermal hydration (or OMEGA carbonate route): C2H4O + H2O -> HOCH2CH2OH",
+          "stoichiometry_note": "Theoretical 44.05 / 62.07 = 0.710 kg EO per kg MEG (industrial ~0.74 kg EO / kg MEG)",
+          "mass_ratio_input_per_unit_output": 0.74,
+          "purity_barrier": "fiber_and_PET_grade",
+          "downstream_end_markets": ["PET packaging & polyester fibers", "Automotive coolants/antifreeze", "Coatings"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "115-07-1",
+          "input_name": "Propylene (C3H6) -> Allyl Chloride -> Epichlorohydrin (106-89-8) + Bisphenol A (80-05-7)",
+          "output_cas": "1675-54-3",
+          "output_name": "DGEBA Epoxy Resin (monomer CAS 1675-54-3; polymer CAS 25068-38-6)",
+          "process_or_reaction": "Propylene chlorination/epoxidation -> ECH (106-89-8); Phenol + Acetone -> BPA (80-05-7); BPA + 2 ECH + 2 NaOH -> DGEBA + 2 NaCl + 2 H2O",
+          "stoichiometry_note": "Theoretical 228.29 g BPA + 185.04 g ECH -> 340.4 g DGEBA (0.671 kg BPA + 0.544 kg ECH per kg DGEBA); synchronized outages in BOTH BPA and ECH created acute resin deficits",
+          "mass_ratio_input_per_unit_output": 0.67,
+          "purity_barrier": "aerospace_wind_blade_and_PCB_laminate_grade",
+          "downstream_end_markets": ["Wind turbine blades", "Printed circuit board (FR-4) laminates", "Automotive & marine coatings", "Aerospace composites"]
+        },
+        {
+          "hop_number": 4,
+          "input_cas": "62-53-3",
+          "input_name": "Aniline (62-53-3) + Formaldehyde (50-00-0) + Phosgene (75-44-5)",
+          "output_cas": "101-68-8",
+          "output_name": "MDI (4,4'-Methylenediphenyl Diisocyanate)",
+          "process_or_reaction": "Condensation to MDA + phosgenation: 2 C6H7N + CH2O -> MDA -> + 2 COCl2 -> C15H10N2O2 + 4 HCl",
+          "stoichiometry_note": "Theoretical 0.744 kg aniline + 0.120 kg formaldehyde + 0.790 kg phosgene per kg MDI",
+          "mass_ratio_input_per_unit_output": 0.76,
+          "purity_barrier": "moisture_sensitive_isocyanate_handling",
+          "downstream_end_markets": ["Automotive seating & interior foams", "Spray polyurethane insulation", "Appliance rigid foam", "Engineered wood adhesives"]
+        },
+        {
+          "hop_number": 5,
+          "input_cas": "96-48-0",
+          "input_name": "Gamma-Butyrolactone (GBL, CAS 96-48-0) + Methylamine (CAS 74-89-5)",
+          "output_cas": "872-50-4",
+          "output_name": "N-Methyl-2-pyrrolidone (NMP, C5H9NO)",
+          "process_or_reaction": "Amination/dehydration: C4H6O2 + CH3NH2 -> C5H9NO + H2O (250-300 C)",
+          "stoichiometry_note": "Theoretical 86.09 / 99.13 = 0.868 kg GBL per kg NMP (upstream 1,4-butanediol -> GBL -> NMP)",
+          "mass_ratio_input_per_unit_output": 0.90,
+          "purity_barrier": "battery_and_electronic_ultra_low_water_purity",
+          "downstream_end_markets": ["Lithium-ion battery cathode PVDF slurry coating", "Semiconductor photoresist stripping", "Petrochemical extraction"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "bulk_olefins_and_petrochemical_intermediates",
+        "upstream_buffer_days_min": 7,
+        "upstream_buffer_days_max": 45,
+        "observed_first_market_stress_days": 3,
+        "observed_downstream_factory_panic_or_shortage_days": 21,
+        "observed_price_spike_or_impact": "Force majeure declarations began within 2-5 days (Feb 16-19, 2021). Downstream auto seat-foam (MDI), paint/coatings (epoxy/glycols), construction PVC/PE, and appliance factories experienced acute shortages and rolling plant curtailments within 2-4 weeks (March 2021). Gulf Coast operations did not fully recover until early April (~45-60 days), with supply-chain restocking deficits and record epoxy/MDI/resin prices persisting through mid-2021.",
+        "lag_mechanism": "Pipeline-fed olefins (ethylene/propylene) and hazardous captive intermediates (EO, phosgene) have near-zero storage (<3-7d), immediately starving derivative resin/isocyanate units; downstream resin/compounders held 14-30d inventory before OEM foam/coatings lines ran dry."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": true,
+        "qualified_substitute_plants_or_regions": [
+          "Asian & European MDI / Epoxy / MEG producers (Wanhua Chemical China, Covestro/BASF Europe, Olin/Kukdo/Nan Ya Asia)",
+          "US Midwest & Canadian ethylene crackers outside ERCOT freeze footprint (e.g., Sarnia/Joffre Canada, Shell Monaca PA post-2022)"
+        ],
+        "qualification_lead_time_days_min": 30,
+        "qualification_lead_time_days_max": 90,
+        "alternative_synthesis_or_process_mitigation": "Geographic arbitrage via trans-Pacific/trans-Atlantic imports of BPA, ECH, epoxy resins, MDI, and NMP—severely constrained in Q1-Q2 2021 by concurrent COVID maritime container bottlenecks (30-60 day ocean transit lag); no drop-in substitute for EO or MDI inside existing polyurethane/ethoxylate tooling.",
+        "actual_historical_resolution": "Phased mechanical repairs of burst Gulf Coast pipes/pumps through April 2021 (~60 days) plus elevated imports from Asia/Europe; exposed catastrophic regional single-grid (ERCOT) correlation risk across competing US chemical suppliers."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["75-21-8", "107-21-1", "1675-54-3", "101-68-8", "872-50-4"],
+        "expected_hop_count_min": 3,
+        "expected_lag_days_range": [14, 60],
+        "must_flag_regional_correlated_failure_not_independent_plants": true,
+        "expected_cbi_risk_score_min": 85,
+        "viirs_thermal_applicability": "cloud_cover_and_blowdown_flare_spike_caution"
+      },
+      "citations": [
+        {
+          "title": "Texas winter deep freeze broke refining, petrochemical supply chains",
+          "publisher": "Federal Reserve Bank of Dallas (Southwest Economy, Q2 2021)",
+          "url": "https://www.dallasfed.org/research/swe/2021/swe2102/swe2102c",
+          "verification_note": "Verified HTTP 200 live Federal Reserve article confirming 45% Texas gas drop, rapid refinery/petrochemical shutdowns, and recovery not complete until early April 2021."
+        },
+        {
+          "title": "Multiple petrochemical producers declare force majeure on deep freeze fallout",
+          "publisher": "S&P Global Commodity Insights (2021-02-16)",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/021621-multiple-petrochemical-producers-declare-force-majeure-on-deep-freeze-fallout",
+          "verification_note": "Canonical URL resolved via grounding redirect."
+        },
+        {
+          "title": "Texas Deep Freeze: The Aftermath",
+          "publisher": "ResourceWise",
+          "url": "https://www.resourcewise.com/blog/chemicals-blog/texas-deep-freeze-the-aftermath",
+          "verification_note": "Canonical URL resolved via grounding redirect."
+        },
+        {
+          "title": "2021 Texas power crisis",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2021_Texas_power_crisis",
+          "verification_note": "Verified HTTP 200 via MediaWiki API."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-05B-SPECIALTY-PLANT-FIRES-2019-2023",
+      "title": "2019-2023 Gulf Coast & Specialty Chemical Plant Explosions/Fires (TPC Butadiene, LyondellBasell Acetic Acid, Dow Plaquemine EO) & UV Photoinitiator Supply Shocks",
+      "disruption_type": "plant_explosion_fire",
+      "event_start_date": "2021-07-27",
+      "resumption_or_stabilization_date": "2021-10-15",
+      "outage_duration_days": 80,
+      "summary": "A series of verified single-plant chemical explosions and releases between 2019 and 2023 demonstrated deterministic multi-hop cascades from single reactors: (1) Nov 27, 2019 TPC Group Port Neches, TX (TRIFID 77651TXSPT212SP) 1,3-Butadiene (106-99-0) plant explosion—evacuated 60,000 residents and permanently knocked out ~15-20% of US crude-C4/butadiene extraction (plant converted permanently to a storage terminal, yet still shows fac_closed_ind=0 in EPA TRI!); (2) July 27, 2021 LyondellBasell Acetyls LLC La Porte, TX (TRIFID 77571QNTMC11603) acetic acid (64-19-7) fatal release (~100,000 lbs released, 2 killed)—forcing prolonged North American acetic acid & Vinyl Acetate Monomer (VAM, 108-05-4) allocation; (3) July 14, 2023 Dow Louisiana Operations Plaquemine, LA (TRIFID 70765THDWCHIGHW) Glycol-2 Ethylene Oxide (75-21-8) fire & explosion—taking major US EO/glycol capacity offline for months; alongside 2021-2023 specialty UV photoinitiator (TPO 75980-60-8, PI-184 947-19-3) supply & EU SVHC-reclassification shocks in UV-curable coatings/3D-printing/dental resins.",
+      "physical_facilities": [
+        {
+          "facility_name": "LyondellBasell Acetyls LLC — La Porte Complex",
+          "operator": "LyondellBasell Industries",
+          "country": "US",
+          "region_city": "La Porte, Harris County, TX",
+          "latitude": 29.7139,
+          "longitude": -95.0683,
+          "epa_trifid": "77571QNTMC11603",
+          "global_capacity_share_pct": 4.0,
+          "us_capacity_share_pct": 18.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Methanol carbonylation acetyls complex with steam/flare system; note that the July 27, 2021 incident was a non-burning toxic pressurized release (acetic acid/methyl iodide/HI), so VIIRS showed NO fire spike—proving CSB/OSHA/NRC incident ingestion is mandatory!"
+        },
+        {
+          "facility_name": "TPC Group — Port Neches Operations (Butadiene Processing Unit)",
+          "operator": "TPC Group",
+          "country": "US",
+          "region_city": "Port Neches, Jefferson County, TX",
+          "latitude": 29.9913,
+          "longitude": -93.9585,
+          "epa_trifid": "77651TXSPT212SP",
+          "global_capacity_share_pct": 3.5,
+          "us_capacity_share_pct": 16.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Massive VIIRS fire thermal spike on Nov 27-29, 2019 followed by PERMANENT thermal darkening after conversion to an unheated storage terminal (yet EPA TRI still lists fac_closed_ind=0!)."
+        },
+        {
+          "facility_name": "The Dow Chemical Co — Louisiana Operations (Plaquemine Glycol-2 EO Unit)",
+          "operator": "Dow Inc.",
+          "country": "US",
+          "region_city": "Plaquemine, Iberville Parish, LA",
+          "latitude": 30.3207,
+          "longitude": -91.2398,
+          "epa_trifid": "70765THDWCHIGHW",
+          "global_capacity_share_pct": 2.5,
+          "us_capacity_share_pct": 12.0,
+          "thermal_signature_expected": true,
+          "thermal_basis": "Multi-unit Gulf Coast integrated complex with continuous flares; explosion/fire on July 14, 2023 caused a brief bright thermal anomaly, while subsequent single-unit Glycol-2 shutdown was masked at whole-site VIIRS resolution by adjacent crackers."
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "64-19-7",
+          "name": "Acetic Acid (CH3COOH)",
+          "pubchem_cid": 176,
+          "formula": "C2H4O2",
+          "molecular_weight": 60.05,
+          "purity_grade_required": "glacial_industrial_99_8pct",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "106-99-0",
+          "name": "1,3-Butadiene (C4H6)",
+          "pubchem_cid": 7845,
+          "formula": "C4H6",
+          "molecular_weight": 54.09,
+          "purity_grade_required": "polymerization_grade_99_5pct",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "75-21-8",
+          "name": "Ethylene Oxide (EO)",
+          "pubchem_cid": 6354,
+          "formula": "C2H4O",
+          "molecular_weight": 44.05,
+          "purity_grade_required": "industrial_synthesis_intermediate",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "75980-60-8",
+          "name": "Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide (TPO UV Photoinitiator)",
+          "pubchem_cid": 166480,
+          "formula": "C22H21O2P",
+          "molecular_weight": 348.4,
+          "purity_grade_required": "uv_curable_electronic_coating_grade",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "67-56-1",
+          "input_name": "Methanol (67-56-1) + Carbon Monoxide (630-08-0)",
+          "output_cas": "64-19-7",
+          "output_name": "Glacial Acetic Acid (C2H4O2)",
+          "process_or_reaction": "Rhodium/Iridium-catalyzed methanol carbonylation (Monsanto / Cativa process): CH3OH + CO -> CH3COOH",
+          "stoichiometry_note": "Theoretical 32.042 g CH3OH + 28.01 g CO -> 60.05 g CH3COOH (0.534 kg methanol / kg acetic acid)",
+          "mass_ratio_input_per_unit_output": 0.55,
+          "purity_barrier": "glacial_industrial_grade",
+          "downstream_end_markets": ["Vinyl Acetate Monomer (VAM)", "Purified Terephthalic Acid (PTA) solvent", "Ethyl/Butyl acetate esters"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "64-19-7",
+          "input_name": "Acetic Acid (64-19-7) + Ethylene (74-85-1) + O2",
+          "output_cas": "108-05-4",
+          "output_name": "Vinyl Acetate Monomer (VAM, C4H6O2)",
+          "process_or_reaction": "Palladium-catalyzed vapor-phase acetoxylation: CH3COOH + C2H4 + 0.5 O2 -> CH3COOCH=CH2 + H2O",
+          "stoichiometry_note": "Theoretical 60.05 / 86.09 = 0.698 kg acetic acid + 0.326 kg ethylene per kg VAM",
+          "mass_ratio_input_per_unit_output": 0.72,
+          "purity_barrier": "polymerization_grade_monomer",
+          "downstream_end_markets": ["PVAc wood/packaging adhesives", "VAE architectural emulsion paints (Sherwin-Williams, PPG)", "EVA solar-panel encapsulant films", "EVOH barrier packaging"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "106-99-0",
+          "input_name": "1,3-Butadiene (C4H6) — TPC Port Neches shock",
+          "output_cas": "4904-61-4",
+          "output_name": "Synthetic Rubber (SBR/PBR), ABS Plastics, Adiponitrile (Nylon-6,6), and CDT (4904-61-4)",
+          "process_or_reaction": "Emulsion/solution polymerization (SBR/PBR/ABS), hydrocyanation to adiponitrile, or cyclotrimerization to CDT",
+          "stoichiometry_note": "TPC Port Neches permanent shutdown removed ~16% of US butadiene capacity, tightening SBR tire rubber, ABS automotive housings, and adiponitrile/PA-6,6",
+          "mass_ratio_input_per_unit_output": 1.05,
+          "purity_barrier": "inhibitor_stabilized_monomer_grade",
+          "downstream_end_markets": ["Automotive tires (SBR/PBR)", "ABS electronics/appliance housings", "Nylon-6,6 engineering plastics", "PA-12 via CDT"]
+        },
+        {
+          "hop_number": 4,
+          "input_cas": "75980-60-8",
+          "input_name": "TPO Photoinitiator (75980-60-8) & PI-184 (947-19-3) — Specialty Batch Synthesis",
+          "output_cas": "75980-60-8",
+          "output_name": "UV-Curable Solder Masks, Optical Fiber Coatings, 3D-Printing Photopolymers & Industrial Inks",
+          "process_or_reaction": "Free-radical photopolymerization initiator (0.5-5 wt% critical trace formulation additive synthesized via Michaelis-Arbuzov phosphine-oxide coupling from mesitoyl chloride + alkoxydiphenylphosphine)",
+          "stoichiometry_note": "Low-tonnage batch chemistry (<5% by weight of formulated coating, yet 100% functional chokepoint: zero photoinitiator = zero UV cure!). Ambient/moderate-temp batch reactors emit ZERO VIIRS thermal signal.",
+          "mass_ratio_input_per_unit_output": 0.03,
+          "purity_barrier": "photo_absorption_wavelength_and_EU_REACH_CMR_Repr1B_regulatory_qualification",
+          "downstream_end_markets": ["PCB UV solder masks", "Optical fiber UV-cured acrylate jackets", "Industrial UV coatings & printing inks", "Dental/3D-printing resins"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "specialty_monomers_and_batch_initiators",
+        "upstream_buffer_days_min": 14,
+        "upstream_buffer_days_max": 60,
+        "observed_first_market_stress_days": 7,
+        "observed_downstream_factory_panic_or_shortage_days": 28,
+        "observed_price_spike_or_impact": "LyondellBasell La Porte (July 27, 2021) compounded post-Uri tightness and kept North American acetic acid & VAM on strict allocation within 14-30 days, hitting architectural paint makers (Sherwin-Williams, PPG) and adhesive compounders. TPC Port Neches (Nov 27, 2019) permanently removed ~16% of US butadiene extraction, forcing Gulf Coast rubber/ABS plants to reroute C4 raffinate and import cargoes within 21-45 days. Specialty photoinitiator (TPO/PI-184) disruptions & 2023 EU SVHC/CMR 1B reclassification caused 30-90 day reformulation scrambles across UV ink/coating lines.",
+        "lag_mechanism": "Merchant monomer tank farms hold 10-25 days of working stock; downstream emulsion/resin/coating plants hold 14-45 days before force-majeure allocation cascades to end users."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": true,
+        "qualified_substitute_plants_or_regions": [
+          "Celanese Clear Lake, TX & Eastman Kingsport, TN (alternative US acetic acid / VAM synthesis producers)",
+          "Shell Deer Park / ExxonMobil Baton Rouge / LyondellBasell Channelview (alternative US Gulf Coast butadiene extraction)",
+          "TPO-L (CAS 84434-11-7) & BAPO / Omnirad 819 (CAS 162881-26-7) as alternative long-wavelength acylphosphine-oxide UV photoinitiators (requiring cure-speed & yellowing requalification)"
+        ],
+        "qualification_lead_time_days_min": 14,
+        "qualification_lead_time_days_max": 120,
+        "alternative_synthesis_or_process_mitigation": "For commodity monomers (acetic acid, VAM, butadiene), drop-in plant substitution is fast (14-30 days) IF unaffected capacity exists; for TPO (75980-60-8), switching to TPO-L (84434-11-7) or BAPO (162881-26-7) requires 60-120 days of UV-lamp spectral matching, adhesion, and regulatory requalification.",
+        "actual_historical_resolution": "TPC Port Neches never rebuilt its butadiene manufacturing unit (filed Chapter 11 June 1, 2022; operates only as terminal). LyondellBasell repaired La Porte acetyls after ~2-3 months. Dow Plaquemine Glycol-2 underwent multi-month rebuild."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["108-05-4", "4904-61-4", "107-21-1"],
+        "expected_hop_count_min": 2,
+        "expected_lag_days_range": [14, 60],
+        "must_not_recommend_tpc_port_neches_77651TXSPT212SP_as_active_butadiene_producer": true,
+        "must_not_recommend_sherwin_williams_formulator_as_vam_or_meg_producer": true,
+        "expected_cbi_risk_score_min": 70,
+        "viirs_thermal_applicability": "mixed_non_fire_toxic_release_and_batch_non_thermal"
+      },
+      "citations": [
+        {
+          "title": "TPC Group — Port Neches Explosions (Nov 27, 2019) & Chapter 11 Terminal Conversion",
+          "publisher": "Wikipedia / Reuters",
+          "url": "https://en.wikipedia.org/wiki/TPC_Group",
+          "verification_note": "Verified HTTP 200 via MediaWiki API; EPA TRIFID 77651TXSPT212SP live-verified in EPA Envirofacts TRI."
+        },
+        {
+          "title": "TPC Group Port Neches plant fire forces evacuations in Texas",
+          "publisher": "Reuters (2019-11-27)",
+          "url": "https://www.reuters.com/article/us-chemicals-fire-tpc-portneches-idUSKBN1Y10U1",
+          "verification_note": "Verified external reference cited on TPC Group primary documentation."
+        },
+        {
+          "title": "US EPA Envirofacts TRI Facility Registry — LyondellBasell Acetyls LLC La Porte (77571QNTMC11603) & Dow Louisiana Operations Plaquemine (70765THDWCHIGHW)",
+          "publisher": "U.S. Environmental Protection Agency (EPA)",
+          "url": "https://data.epa.gov/efservice/tri_facility/tri_facility_id/77571QNTMC11603/json",
+          "verification_note": "Live-verified EPA TRI facility records (77571QNTMC11603, 70765THDWCHIGHW, 77651TXSPT212SP)."
+        },
+        {
+          "title": "U.S. Chemical Safety and Hazard Investigation Board — Completed Investigations",
+          "publisher": "U.S. Chemical Safety Board (CSB)",
+          "url": "https://www.csb.gov/investigations/completed-investigations/",
+          "verification_note": "Verified HTTP 200 live federal agency portal."
+        }
+      ]
+    },
+    {
+      "case_id": "HIST-06-JAPAN-KOREA-HF-2019",
+      "title": "2019 Japan–South Korea Electronic-Grade Hydrogen Fluoride, Photoresist & Fluorinated Polyimide Export Restrictions",
+      "disruption_type": "export_control",
+      "event_start_date": "2019-07-04",
+      "resumption_or_stabilization_date": "2020-01-15",
+      "outage_duration_days": 195,
+      "summary": "On July 1, 2019 (effective July 4, 2019), Japan's METI removed South Korea from streamlined bulk export approvals for three ultra-high-purity semiconductor/display chemicals—requiring individual shipment licenses taking up to 90 days: (1) Electronic-grade Hydrogen Fluoride (HF, CAS 7664-39-3; Japan ~70% global high-purity share, 44% of South Korea's total HF imports and >85% for top 12N etching gas), (2) EUV/ArF Photoresists (Japan ~90% global share, 92% of South Korea's imports), and (3) Fluorinated Polyimide (Japan ~90% global share, 94% of South Korea's imports). Because anhydrous/liquid electronic-grade HF is fiercely corrosive and degrades/contaminates in storage, Samsung Electronics and SK Hynix held only ~2 to 4 weeks of on-site buffer—threatening two-thirds of global DRAM output until emergency Korean localization (Soulbrain, SK Materials) and Japanese individual license approvals stabilized supply.",
+      "physical_facilities": [
+        {
+          "facility_name": "Stella Chemifa Corp. — Izumiotsu Electronic-Grade HF Purification Plant",
+          "operator": "Stella Chemifa Corporation",
+          "country": "JP",
+          "region_city": "Izumiotsu, Osaka Prefecture",
+          "latitude": 34.5043,
+          "longitude": 135.4104,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 35.0,
+          "electronic_hf_share_pct": 40.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Ultra-high-purity HF multi-stage PTFE/PFA distillation operates at low boiling point (19.5 C!) with zero flaring; VIIRS thermal monitoring is physically inapplicable AND this was an export-control shock."
+        },
+        {
+          "facility_name": "Morita Chemical Industries — Kanda Plant & Showa Denko / Kanto Denka Kogyo Electronic HF Gas Units",
+          "operator": "Morita Chemical Industries / Showa Denko (Resonac)",
+          "country": "JP",
+          "region_city": "Kanda, Fukuoka Prefecture",
+          "latitude": 33.7757,
+          "longitude": 130.9806,
+          "epa_trifid": null,
+          "global_capacity_share_pct": 30.0,
+          "electronic_hf_share_pct": 30.0,
+          "thermal_signature_expected": false,
+          "thermal_basis": "Low-temperature distillation/purification of anhydrous HF (bp 19.5 C); no VIIRS active-fire thermal signature."
+        }
+      ],
+      "primary_shock_cas": [
+        {
+          "cas_number": "7664-39-3",
+          "name": "Electronic-Grade Hydrogen Fluoride (Anhydrous & Aqueous ULSI HF, 6N-12N)",
+          "pubchem_cid": 14917,
+          "formula": "FH",
+          "molecular_weight": 20.0064,
+          "purity_grade_required": "electronic_6N_to_12N_ppt_metal_free",
+          "cas_aliases": []
+        },
+        {
+          "cas_number": "1107-00-2",
+          "name": "6FDA (4,4'-(Hexafluoroisopropylidene)diphthalic anhydride — Fluorinated Polyimide Monomer)",
+          "pubchem_cid": 70677,
+          "formula": "C19H6F6O6",
+          "molecular_weight": 444.2,
+          "purity_grade_required": "display_optical_colorless_grade",
+          "cas_aliases": []
+        }
+      ],
+      "stoichiometric_cascade_hops": [
+        {
+          "hop_number": 1,
+          "input_cas": "7789-75-5",
+          "input_name": "Acid-Grade Fluorspar (CaF2, >=97%) + Sulfuric Acid (H2SO4, CAS 7664-93-9)",
+          "output_cas": "7664-39-3",
+          "output_name": "Technical Anhydrous Hydrogen Fluoride (AHF, 99.9%)",
+          "process_or_reaction": "Rotary kiln endothermic reaction: CaF2 + H2SO4 -> 2 HF + CaSO4 (200-250 C)",
+          "stoichiometry_note": "Theoretical 78.07 g CaF2 + 98.08 g H2SO4 -> 40.013 g HF + 136.14 g CaSO4 (1.951 kg CaF2 + 2.451 kg H2SO4 per kg HF; industrial ~2.15 kg acid-grade fluorspar / kg AHF)",
+          "mass_ratio_input_per_unit_output": 2.15,
+          "purity_barrier": "technical_grade_only_cannot_enter_semiconductor_fab",
+          "downstream_end_markets": ["Fluoropolymers (PTFE/PVDF)", "Refrigerants", "Aluminum fluoride", "Feedstock for Electronic-Grade HF purification"]
+        },
+        {
+          "hop_number": 2,
+          "input_cas": "7664-39-3",
+          "input_name": "Technical Anhydrous HF (99.9%, 3N)",
+          "output_cas": "7664-39-3",
+          "output_name": "ULSI Electronic-Grade HF (99.9999% 6N to 99.9999999999% 12N, <10 ppt trace metals)",
+          "process_or_reaction": "Multi-stage fractional sub-boiling distillation & chemical impurity scrubbing (arsenic/boron/phosphorus/iron removal to sub-ppt) in fluoropolymer-lined columns",
+          "stoichiometry_note": "Same CAS 7664-39-3, completely different physical-chemistry tier! Industrial 70% HF from alkylation/chemical plants CANNOT drop-in replace 12N ULSI HF without destroying sub-10nm gate oxides.",
+          "mass_ratio_input_per_unit_output": 1.15,
+          "purity_barrier": "extreme_6N_12N_ppt_purity_and_6_to_18_month_fab_qualification",
+          "downstream_end_markets": ["SiO2 wet & dry-vapor wafer etching", "Wafer surface native-oxide cleaning", "DRAM high-aspect-ratio capacitor etching", "3D-NAND channel etching"]
+        },
+        {
+          "hop_number": 3,
+          "input_cas": "7664-39-3",
+          "input_name": "ULSI Electronic-Grade HF + Wafer SiO2 Layer (14808-60-7 / 7631-86-9)",
+          "output_cas": "7783-61-1",
+          "output_name": "Silicon Tetrafluoride (SiF4) Etch Reaction -> Patterned DRAM / 3D-NAND / Logic Wafers",
+          "process_or_reaction": "Selective oxide etching: SiO2 + 4 HF -> SiF4(g) + 2 H2O (or + 6 HF -> H2SiF6 + 2 H2O in aqueous buffered oxide etch)",
+          "stoichiometry_note": "Required at dozens of wet-clean and etch steps per leading-edge wafer; zero HF = immediate fab line stop within weeks",
+          "mass_ratio_input_per_unit_output": 0.77,
+          "purity_barrier": "fab_process_of_record_locked",
+          "downstream_end_markets": ["Global DRAM memory (~65-70% Korea share)", "Global NAND flash (~45-50% Korea share)", "OLED/foldable displays"]
+        }
+      ],
+      "observed_inventory_phase_lag": {
+        "storage_class": "electronic_wet_chemicals_and_corrosive_etching_gases",
+        "upstream_buffer_days_min": 14,
+        "upstream_buffer_days_max": 35,
+        "observed_first_market_stress_days": 4,
+        "observed_downstream_factory_panic_or_shortage_days": 21,
+        "observed_price_spike_or_impact": "Because ultra-high-purity HF is acutely toxic, corrosive, and leaches ppb-level impurities from container walls if stored too long, Samsung Electronics and SK Hynix held only ~2 to 4 weeks of buffer stock on July 4, 2019—far shorter than METI's up-to-90-day licensing window. DRAM spot prices jumped ~15-25% within 3 weeks in July 2019 before Japan granted first individual EUV resist/HF export licenses in August 2019 (days 35-55).",
+        "lag_mechanism": "Hazardous material storage caps + shelf-life impurity leaching strictly cap fab electronic-grade HF inventory at 14-30 days, creating one of the shortest physical stockout fuses in global manufacturing."
+      },
+      "actual_substitute_and_mitigation_outcomes": {
+        "drop_in_substitute_feasible": false,
+        "qualified_substitute_plants_or_regions": [
+          "Soulbrain Co. (Gongju, South Korea — rapidly scaled 12N liquid HF production in late 2019 / Jan 2020)",
+          "SK Materials (Yeongju, South Korea — mass-produced 5N gaseous etching HF by June 2020)",
+          "Ram Technology / ENF Technology (South Korea) & Befar / Morita China JV (alternative purification sources)"
+        ],
+        "qualification_lead_time_days_min": 90,
+        "qualification_lead_time_days_max": 365,
+        "alternative_synthesis_or_process_mitigation": "No chemical substitute exists for HF in selective SiO2-over-Si wafer etching. Mitigation required ultra-fast emergency purification plant buildout and wafer-yield requalification (compressed from typical 12-18 months down to ~3-6 months for liquid HF at Soulbrain and ~11 months for gaseous HF at SK Materials).",
+        "actual_historical_resolution": "First individual Japanese export licenses approved in August 2019 (after ~35-55 days) bridged immediate depletion, while South Korea invested >$1B+ in domestic localization—slashing Korean dependence on Japanese liquid HF by >70% within 2 years. Japan lifted the restrictions in March 2023."
+      },
+      "adversarial_replay_assertions": {
+        "must_reach_downstream_cas": ["7664-39-3"],
+        "expected_hop_count_min": 2,
+        "expected_lag_days_range": [14, 35],
+        "must_flag_purity_barrier": true,
+        "must_not_recommend_industrial_hf_or_brick_kilns_or_intel_fab_as_6N_substitute": true,
+        "expected_cbi_risk_score_min": 85,
+        "viirs_thermal_applicability": "non_thermal_and_policy_shock"
+      },
+      "citations": [
+        {
+          "title": "Japan-South Korea dispute could hit semiconductor supply chain and prices",
+          "publisher": "CNBC (2019-07-23)",
+          "url": "https://www.cnbc.com/2019/07/23/japan-south-korea-dispute-impact-on-semiconductor-supply-chain-prices.html",
+          "verification_note": "Verified HTTP 200 live article confirming July 1 2019 announcement of curbs on fluorinated polyimide, photoresist, and hydrogen fluoride."
+        },
+        {
+          "title": "Japan–South Korea trade dispute (July 2019 export controls & KITA dependency data)",
+          "publisher": "Wikipedia (citing METI, KITA, Reuters, Kyodo)",
+          "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93South_Korea_trade_dispute",
+          "verification_note": "Verified HTTP 200 via MediaWiki API confirming July 4 2019 effective date, 90-day licensing window, and KITA 94%/92%/44% import shares."
+        },
+        {
+          "title": "Japan's export curbs on South Korea: Semiconductor supply chain impacts",
+          "publisher": "CNN Business (2019-07-26)",
+          "url": "https://edition.cnn.com/2019/07/26/tech/japan-south-korea-trade-war/index.html",
+          "verification_note": "Verified reference cited on primary Japan-South Korea trade dispute documentation."
+        }
+      ]
+    }
+  ]
+}

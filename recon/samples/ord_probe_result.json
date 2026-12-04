@@ -1,0 +1,186 @@
+{
+  "repo": {
+    "full_name": "open-reaction-database/ord-data",
+    "default_branch": "main",
+    "size_kb": 4799,
+    "pushed_at": "2026-12-03T20:44:27Z",
+    "rate_limit_remaining": "57",
+    "rate_limit_limit": "60"
+  },
+  "root_entries": [
+    {
+      "name": ".claude",
+      "type": "dir",
+      "size": 0
+    },
+    {
+      "name": ".gitattributes",
+      "type": "file",
+      "size": 628
+    },
+    {
+      "name": ".github",
+      "type": "dir",
+      "size": 0
+    },
+    {
+      "name": ".gitignore",
+      "type": "file",
+      "size": 1858
+    },
+    {
+      "name": ".lfsconfig",
+      "type": "file",
+      "size": 1226
+    },
+    {
+      "name": ".pre-commit-config.yaml",
+      "type": "file",
+      "size": 2104
+    },
+    {
+      "name": ".python-version",
+      "type": "file",
+      "size": 5
+    },
+    {
+      "name": "CITATION.cff",
+      "type": "file",
+      "size": 1120
+    },
+    {
+      "name": "CLAUDE.md",
+      "type": "file",
+      "size": 12112
+    },
+    {
+      "name": "CONTRIBUTING.md",
+      "type": "file",
+      "size": 6418
+    },
+    {
+      "name": "CONTRIBUTORS.md",
+      "type": "file",
+      "size": 850
+    },
+    {
+      "name": "LICENSE",
+      "type": "file",
+      "size": 20137
+    },
+    {
+      "name": "LICENSE-CODE",
+      "type": "file",
+      "size": 11357
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size": 14753
+    },
+    {
+      "name": "data",
+      "type": "dir",
+      "size": 0
+    },
+    {
+      "name": "pyproject.toml",
+      "type": "file",
+      "size": 5844
+    },
+    {
+      "name": "retired_datasets.csv",
+      "type": "file",
+      "size": 103663
+    },
+    {
+      "name": "scripts",
+      "type": "dir",
+      "size": 0
+    },
+    {
+      "name": "uv.lock",
+      "type": "file",
+      "size": 243078
+    }
+  ],
+  "data_shard_count": 77,
+  "data_shards_sample": [
+    "00",
+    "03",
+    "0c",
+    "0f",
+    "10",
+    "12",
+    "16",
+    "17",
+    "19",
+    "1d",
+    "1e",
+    "20",
+    "26",
+    "28",
+    "2a"
+  ],
+  "shard_00_count": 2,
+  "shard_00_files": [
+    {
+      "name": "ord_dataset-00005539a1e04c809a9a78647bea649c.parquet",
+      "size": 131,
+      "download_url": "https://raw.githubusercontent.com/open-reaction-database/ord-data/main/data/00/ord_dataset-00005539a1e04c809a9a78647bea649c.parquet"
+    },
+    {
+      "name": "ord_dataset-0078ecb24abd66512594995d2e098f5e.parquet",
+      "size": 132,
+      "download_url": "https://raw.githubusercontent.com/open-reaction-database/ord-data/main/data/00/ord_dataset-0078ecb24abd66512594995d2e098f5e.parquet"
+    }
+  ],
+  "ord_schema_pypi": {
+    "version": "0.10.2",
+    "requires_python": ">=3.11",
+    "requires_dist": [
+      "joblib>=1.0.0",
+      "numpy>=1.26.4",
+      "openpyxl>=3.0.5",
+      "pandas>=1.0.4",
+      "protobuf<7,>=4.22.3",
+      "pyarrow>=14",
+      "rdkit>=2026.09.1",
+      "tqdm>=4.61.2",
+      "duckdb>=1.5.1; extra == \"search\"",
+      "inflection>=0.5.1; extra == \"search\"",
+      "pydantic>=2; extra == \"search\"",
+      "anthropic>=0.120; extra == \"nl\"",
+      "ord-schema[search]; extra == \"nl\"",
+      "Pygments>=2.13.0; extra == \"docs\"",
+      "Sphinx>=8.2.0; extra == \"docs\"",
+      "ipython>=8.4.0; extra == \"docs\"",
+      "ord-schema[huggingface,nl,orm]; extra == \"docs\"",
+      "pydata-sphinx-theme>=0.23.0; extra == \"docs\"",
+      "sphinx-reredirects>=1.1.0; extra == \"docs\"",
+      "sphinx-tabs>=3.4.0; extra == \"docs\"",
+      "ord-schema[huggingface]; extra == \"examples\"",
+      "matplotlib>=3.3.4; extra == \"examples\"",
+      "scikit-learn>=0.24.1; extra == \"examples\"",
+      "torch>=2.0; extra == \"examples\"",
+      "huggingface-hub>=0.24; extra == \"huggingface\"",
+      "inflection>=0.5.1; extra == \"orm\"",
+      "psycopg[binary,pool]>=3; extra == \"orm\"",
+      "python-dateutil>=1.10.0; extra == \"orm\"",
+      "sqlalchemy>=2; extra == \"orm\"",
+      "uuid6>=2023; extra == \"orm\"",
+      "coverage>=5.2.1; extra == \"tests\"",
+      "nbclient>=0.7; extra == \"tests\"",
+      "nbval>=0.11; extra == \"tests\"",
+      "ord-schema[huggingface,nl,orm,search]; extra == \"tests\"",
+      "pytest>=7.1.1; extra == \"tests\"",
+      "pytest-cov>=3.0.0; extra == \"tests\"",
+      "pytest-timeout>=2.4.0; extra == \"tests\"",
+      "pytest-xdist>=3.0.2; extra == \"tests\"",
+      "ruff>=0.9.9; extra == \"tests\"",
+      "testing-postgresql>=1.3.0; extra == \"tests\"",
+      "ty>=0.0.28; extra == \"tests\""
+    ],
+    "summary": "Schema for the Open Reaction Database"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 14917,
+    "RecordTitle": "Hydrofluoric Acid",
+    "Section": [
+      {
+        "TOCHeading": "Use and Manufacturing",
+        "Description": "This section provides information on the use and manufacturing information for this chemical, such as uses, consumption patterns, manufacturing methods, and U.S. imports/exports/production.",
+        "Section": [
+          {
+            "TOCHeading": "Methods of Manufacturing",
+            "Description": "Methods of producing this compound in an industrial scale, provided by the Hazardous Substances Data Bank (HSDB).",
+            "URL": "https://pubchem.ncbi.nlm.nih.gov/source/11933",
+            "Information": [
+              {
+                "ReferenceNumber": 50,
+                "Description": "PEER REVIEWED",
+                "Reference": [
+                  "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 888"
+                ],
+                "ExtendedReference": [
+                  {
+                    "Citation": "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 888",
+                    "Matched": {
+                      "PCLID": 900159031,
+                      "Citation": "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 888"
+                    }
+                  }
+                ],
+                "Value": {
+                  "StringWithMarkup": [
+                    {
+                      "String": "Obtained by the action of sulfuric acid on fluorspar (calcium fluoride). /Hydrogen fluoride gas/",
+                      "Markup": [
+                        {
+                          "Start": 26,
+                          "Length": 13,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/sulfuric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-1118"
+                        },
+                        {
+                          "Start": 54,
+                          "Length": 16,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/calcium%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-84512"
+                        },
+                        {
+                          "Start": 74,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "ReferenceNumber": 50,
+                "Description": "PEER REVIEWED",
+                "Reference": [
+                  "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 887"
+                ],
+                "ExtendedReference": [
+                  {
+                    "Citation": "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 887",
+                    "Matched": {
+                      "PCLID": 900002599,
+                      "Citation": "O'Neil, M.J. (ed.). The Merck Index - An Encyclopedia of Chemicals, Drugs, and Biologicals. Cambridge, UK:  Royal Society of Chemistry, 2013., p. 887"
+                    }
+                  }
+                ],
+                "Value": {
+                  "StringWithMarkup": [
+                    {
+                      "String": "Solution of hydrogen fluoride gas in water. Obtained by distilling calcium fluoride with sulfuric acid. /Hydrofluoric acid/",
+                      "Markup": [
+                        {
+                          "Start": 12,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/hydrogen%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        },
+                        {
+                          "Start": 37,
+                          "Length": 5,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/water",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-962"
+                        },
+                        {
+                          "Start": 67,
+                          "Length": 16,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/calcium%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-84512"
+                        },
+                        {
+                          "Start": 89,
+                          "Length": 13,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/sulfuric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-1118"
+                        },
+                        {
+                          "Start": 105,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrofluoric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "ReferenceNumber": 50,
+                "Description": "PEER REVIEWED",
+                "Reference": [
+                  "Larranaga, M.D., Lewis, R.J. Sr., Lewis, R.A.; Hawley's Condensed Chemical Dictionary 16th  Edition. John Wiley & Sons, Inc. Hoboken, NJ 2016., p. 734"
+                ],
+                "ExtendedReference": [
+                  {
+                    "Citation": "Larranaga, M.D., Lewis, R.J. Sr., Lewis, R.A.; Hawley's Condensed Chemical Dictionary 16th  Edition. John Wiley & Sons, Inc. Hoboken, NJ 2016., p. 734",
+                    "Matched": {
+                      "PCLID": 900112090,
+                      "Citation": "Larranaga, M.D., Lewis, R.J. Sr., Lewis, R.A.; Hawley's Condensed Chemical Dictionary 16th  Edition. John Wiley & Sons, Inc. Hoboken, NJ 2016., p. 734"
+                    }
+                  }
+                ],
+                "Value": {
+                  "StringWithMarkup": [
+                    {
+                      "String": "Distillation from the reaction product of calcium fluoride and sulfuric acid, also from fluosilicic acid. /Hydrogen fluoride gas/",
+                      "Markup": [
+                        {
+                          "Start": 42,
+                          "Length": 16,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/calcium%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-84512"
+                        },
+                        {
+                          "Start": 63,
+                          "Length": 13,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/sulfuric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-1118"
+                        },
+                        {
+                          "Start": 88,
+                          "Length": 16,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/fluosilicic%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-21863527"
+                        },
+                        {
+                          "Start": 107,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "ReferenceNumber": 50,
+                "Description": "PEER REVIEWED",
+                "Reference": [
+                  "Smith RA; Fluorine Compounds, Inorganic, Hydrogen. Kirk-Othmer Encyclopedia of Chemical Technology (1999-2017). John Wiley & Sons, Inc. Online Posting Date: March 14, 2003"
+                ],
+                "ExtendedReference": [
+                  {
+                    "Citation": "Smith RA; Fluorine Compounds, Inorganic, Hydrogen. Kirk-Othmer Encyclopedia of Chemical Technology (1999-2017). John Wiley & Sons, Inc. Online Posting Date: March 14, 2003",
+                    "Matched": {
+                      "PCLID": 900064274,
+                      "Citation": "Smith RA; Fluorine Compounds, Inorganic, Hydrogen. Kirk-Othmer Encyclopedia of Chemical Technology (1999-2017). John Wiley & Sons, Inc. Online Posting Date: March 14, 2003"
+                    }
+                  }
+                ],
+                "Value": {
+                  "StringWithMarkup": [
+                    {
+                      "String": "Essentially all hydrogen fluoride manufactured worldwide is made from fluorspar and sulfuric acid ... . Generally, yields on both fluorspar and sulfuric acid are greater than 90% in commercial plants. /Hydrogen fluoride gas/",
+                      "Markup": [
+                        {
+                          "Start": 16,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/hydrogen%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        },
+                        {
+                          "Start": 84,
+                          "Length": 13,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/sulfuric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-1118"
+                        },
+                        {
+                          "Start": 144,
+                          "Length": 13,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/sulfuric%20acid",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-1118"
+                        },
+                        {
+                          "Start": 202,
+                          "Length": 17,
+                          "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen%20fluoride",
+                          "Type": "PubChem Internal Link",
+                          "Extra": "CID-14917"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Reference": [
+      {
+        "ReferenceNumber": 50,
+        "SourceName": "Hazardous Substances Data Bank (HSDB)",
+        "SourceID": "546",
+        "Name": "Hydrogen fluoride",
+        "Description": "The Hazardous Substances Data Bank (HSDB) is a toxicology database that focuses on the toxicology of potentially hazardous chemicals. It provides information on human exposure, industrial hygiene, emergency handling procedures, environmental fate, regulatory requirements, nanomaterials, and related areas. The information in HSDB has been assessed by a Scientific Review Panel.",
+        "URL": "https://pubchem.ncbi.nlm.nih.gov/source/hsdb/546",
+        "LicenseURL": "https://www.nlm.nih.gov/web_policies.html",
+        "IsToxnet": true,
+        "ANID": 482
+      }
+    ]
+  }
+}

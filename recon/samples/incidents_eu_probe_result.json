@@ -1,0 +1,168 @@
+{
+  "echa_chem_home": {
+    "url": "https://chem.echa.europa.eu/",
+    "final_url": "https://chem.echa.europa.eu/",
+    "status": 200,
+    "elapsed_ms": 9309.8,
+    "content_type": "text/html",
+    "content_length": "66311",
+    "bytes_read": 66311,
+    "bot_or_captcha_signals": [],
+    "title": "ECHA CHEM",
+    "download_links_sample": [],
+    "rel_links_sample": [],
+    "snippet": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n  <head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <meta charset=\"utf-8\">\n    <title>ECHA CHEM</title>\n    <base href=\"/\">\n    <meta name=\"description\" content=\"Welcome to ECHA CHEM\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/favicons/favicon.ico\">\n    <link rel=\"apple-touch-icon-precomposed\" href=\"assets/images/favicon"
+  },
+  "echa_chem_api_probe": {
+    "url": "https://chem.echa.europa.eu/api-substance/v1/substance?pageIndex=1&pageSize=5",
+    "status": 400,
+    "error": "HTTP Error 400: ",
+    "bot_or_captcha_signals": [],
+    "snippet": "{\"instance\":\"/api-substance/v1/substance\",\"type\":\"http://iucdas.echa.europa.eu/substance-api/error/bad_request\",\"title\":\"Bad Request Exception\",\"status\":\"BAD_REQUEST\",\"detail\":\"[searchText must not be blank]\"}"
+  },
+  "echa_chem_bulk_probe": {
+    "url": "https://chem.echa.europa.eu/reach-registrations",
+    "final_url": "https://chem.echa.europa.eu/reach-registrations",
+    "status": 200,
+    "elapsed_ms": 14852.9,
+    "content_type": "text/html",
+    "content_length": "66311",
+    "bytes_read": 66311,
+    "bot_or_captcha_signals": [],
+    "title": "ECHA CHEM",
+    "download_links_sample": [],
+    "rel_links_sample": [],
+    "snippet": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n  <head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <meta charset=\"utf-8\">\n    <title>ECHA CHEM</title>\n    <base href=\"/\">\n    <meta name=\"description\" content=\"Welcome to ECHA CHEM\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/favicons/favicon.ico\">\n    <link rel=\"apple-touch-icon-precomposed\" href=\"assets/images/favicon"
+  },
+  "eea_industry_home": {
+    "url": "https://industry.eea.europa.eu/",
+    "status": 503,
+    "error": "HTTP Error 503: Service Temporarily Unavailable",
+    "bot_or_captcha_signals": [
+      "bot"
+    ],
+    "snippet": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"robots\" content=\"noindex, nofollow\">\n<title>Temporary disruption to European Environment Agency online services</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; background: #f0f6fa; color: #17264f; font-family: Arial, sans-serif; min-height:"
+  },
+  "eea_datahub_eprtr": {
+    "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/9405f714-8015-4b5b-a63c-280b82861b3d",
+    "error": "The read operation timed out"
+  },
+  "eea_discomap_eprtr": {
+    "url": "https://discomap.eea.europa.eu/arcgis/rest/services/Industry/IndustrialReporting_v11/MapServer?f=pjson",
+    "status": 503,
+    "error": "HTTP Error 503: Service Temporarily Unavailable",
+    "bot_or_captcha_signals": [
+      "bot"
+    ],
+    "snippet": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"robots\" content=\"noindex, nofollow\">\n<title>Temporary disruption to European Environment Agency online services</title>\n<style>\n* { box-sizing: border-box; }\nbody { margin: 0; background: #f0f6fa; color: #17264f; font-family: Arial, sans-serif; min-height:"
+  },
+  "csb_investigations": {
+    "url": "https://www.csb.gov/investigations/",
+    "final_url": "https://www.csb.gov/investigations/",
+    "status": 200,
+    "elapsed_ms": 9084.0,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null,
+    "bytes_read": 106938,
+    "bot_or_captcha_signals": [],
+    "title": "Investigations | CSB",
+    "download_links_sample": [
+      "https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600"
+    ],
+    "rel_links_sample": [
+      "https://www.csb.gov/investigations/?print=y"
+    ],
+    "snippet": "\r\n<!DOCTYPE html>\r\n<html data-ng-app=\"MainApp\" lang=\"en\">\r\n<head id=\"head\"><meta name=\"description\" content=\"\" /><meta name=\"keywords\" content=\"\" /><title>\r\n\tInvestigations | CSB\r\n</title><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" /><link href=\"https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600\" rel=\"stylesheet\" /> \r\n\r\n<!-- Google Tag Manager -->\r\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\r\nnew Date().getTime(),event:'gtm.js'"
+  },
+  "csb_completed": {
+    "url": "https://www.csb.gov/investigations/completed-investigations/",
+    "final_url": "https://www.csb.gov/investigations/completed-investigations/",
+    "status": 200,
+    "elapsed_ms": 8546.9,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null,
+    "bytes_read": 90081,
+    "bot_or_captcha_signals": [],
+    "title": "Completed Investigations - Investigations | CSB",
+    "download_links_sample": [
+      "https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600"
+    ],
+    "rel_links_sample": [
+      "https://www.csb.gov/investigations/completed-investigations/?pg=2",
+      "https://www.csb.gov/investigations/completed-investigations/?print=y"
+    ],
+    "snippet": "\r\n<!DOCTYPE html>\r\n<html data-ng-app=\"MainApp\" lang=\"en\">\r\n<head id=\"head\"><link rel=\"next\" href=\"https://www.csb.gov/investigations/completed-investigations/?pg=2\" /><meta name=\"description\" content=\"\" /><meta name=\"keywords\" content=\"\" /><title>\r\n\tCompleted Investigations  - Investigations | CSB\r\n</title><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" /><link href=\"https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600\" rel=\"stylesheet\" /> \r\n\r\n<!-- Google "
+  },
+  "csb_rss": {
+    "url": "https://www.csb.gov/rss/",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found",
+    "bot_or_captcha_signals": [
+      "bot"
+    ],
+    "snippet": "\r\n\r\n<!DOCTYPE html>\r\n<html data-ng-app=\"MainApp\" lang=\"en\">\r\n<head id=\"head\"><meta name=\"robots\" content=\"noindex,nofollow\" /><meta name=\"description\" content=\"\" /><meta name=\"keywords\" content=\"\" /><title>\r\n\tPage Not Found | CSB\r\n</title><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" /><link href=\"https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600\" rel=\""
+  },
+  "osha_severe_injury_page": {
+    "url": "https://www.osha.gov/severeinjury",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "bot_or_captcha_signals": [],
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could not be satisfied.</H2>\n<HR noshade size=\"1px\">\nRequest blocked.\nWe can't connect to the server for t"
+  },
+  "osha_severe_injury_csv": {
+    "url": "https://www.osha.gov/sites/default/files/2024-03/severeinjury.csv",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "bot_or_captcha_signals": [],
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could not be satisfied.</H2>\n<HR noshade size=\"1px\">\nRequest blocked.\nWe can't connect to the server for t"
+  },
+  "osha_severe_injury_zip": {
+    "url": "https://www.osha.gov/severeinjury/xml/severeinjury.csv",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "bot_or_captcha_signals": [],
+    "snippet": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could not be satisfied.</H2>\n<HR noshade size=\"1px\">\nRequest blocked.\nWe can't connect to the server for t"
+  },
+  "emars_home": {
+    "url": "https://emars.jrc.ec.europa.eu/en/emars/content",
+    "final_url": "https://emars.jrc.ec.europa.eu/en/emars/content",
+    "status": 200,
+    "elapsed_ms": 25867.9,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "26725",
+    "bytes_read": 26725,
+    "bot_or_captcha_signals": [],
+    "title": "EUROPA - eMARS Dashboard - European Commission",
+    "download_links_sample": [],
+    "rel_links_sample": [],
+    "snippet": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\r\n<head>\r\n    <title>EUROPA - eMARS Dashboard - European Commission</title>\r\n    <!-- META -->\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\r\n    <meta http-equiv=\"Content-Language\" content=\"en\" />\r\n    <meta name=\"description\" content=\"EUROPA - eMARS Dashboard - European Commission\" />\r\n  "
+  },
+  "emars_accident_search": {
+    "url": "https://emars.jrc.ec.europa.eu/en/emars/accident/search",
+    "final_url": "https://emars.jrc.ec.europa.eu/en/emars/accident/search",
+    "status": 200,
+    "elapsed_ms": 15159.6,
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "56023",
+    "bytes_read": 56023,
+    "bot_or_captcha_signals": [],
+    "title": "EUROPA - eMARS Accidents Search - European Commission",
+    "download_links_sample": [],
+    "rel_links_sample": [],
+    "snippet": "\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\r\n<head>\r\n    <title>EUROPA - eMARS Accidents Search - European Commission</title>\r\n    <!-- META -->\r\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\r\n    <meta http-equiv=\"Content-Language\" content=\"en\" />\r\n    <meta name=\"description\" content=\"EUROPA - eMARS Accidents Search - European Comm"
+  },
+  "epa_rmp_frs_envirofacts": {
+    "url": "https://data.epa.gov/efservice/frs_program_facility/pgm_sys_acrnm/RMP/rows/0:3/json",
+    "final_url": "https://data.epa.gov/efservice/frs_program_facility/pgm_sys_acrnm/RMP/rows/0:3/json",
+    "status": 200,
+    "elapsed_ms": 7826.8,
+    "content_type": "application/json",
+    "content_length": null,
+    "bytes_read": 2,
+    "bot_or_captcha_signals": [],
+    "title": null,
+    "download_links_sample": [],
+    "rel_links_sample": [],
+    "snippet": "[]"
+  }
+}

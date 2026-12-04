@@ -1,0 +1,334 @@
+{
+  "cases": [
+    {
+      "cas_f1": 0.4211,
+      "cas_precision": 0.2667,
+      "cas_recall": 1.0,
+      "case_id": "HIST-01-SPRUCE-PINE-2024",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 88.55,
+      "disruption_date": "2024-09-26",
+      "expected_cas_count": 4,
+      "expected_min_hops": 3,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 20.0,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "10025-78-2",
+        "10026-04-7",
+        "14808-60-7",
+        "7440-21-3"
+      ],
+      "max_capacity_loss_pct": 82.57,
+      "max_hops_reached": 3,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 180,
+      "observed_lag_min_days": 45,
+      "passed": true,
+      "predicted_cas_count": 15,
+      "predicted_lag_max_days": 216,
+      "predicted_lag_min_days": 49,
+      "title": "2024 Hurricane Helene \u2014 Spruce Pine UHP Quartz Halt",
+      "trigger": {
+        "countries": [],
+        "expected_cas": [
+          "14808-60-7",
+          "7440-21-3",
+          "10025-78-2",
+          "10026-04-7"
+        ],
+        "facility_ids": [
+          "GLOBAL-US-SIBELCO-SPRUCE-PINE",
+          "GLOBAL-US-TQC-SPRUCE-PINE"
+        ],
+        "purity": "electronic_99_999",
+        "regions": []
+      }
+    },
+    {
+      "cas_f1": 0.5714,
+      "cas_precision": 0.4,
+      "cas_recall": 1.0,
+      "case_id": "HIST-02-UKRAINE-NEON-2022",
+      "cbi_risk_band": "high",
+      "cbi_underwriting_score": 70.69,
+      "disruption_date": "2022-02-24",
+      "expected_cas_count": 2,
+      "expected_min_hops": 1,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 9.5,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "7439-90-9",
+        "7440-01-9"
+      ],
+      "max_capacity_loss_pct": 55.03,
+      "max_hops_reached": 1,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 60,
+      "observed_lag_min_days": 21,
+      "passed": true,
+      "predicted_cas_count": 5,
+      "predicted_lag_max_days": 74,
+      "predicted_lag_min_days": 26,
+      "title": "2022 Ukraine Semiconductor-Grade Neon Halt (Ingas & Cryoin)",
+      "trigger": {
+        "countries": [],
+        "expected_cas": [
+          "7440-01-9",
+          "7439-90-9"
+        ],
+        "facility_ids": [
+          "GLOBAL-UA-INGAS-MARIUPOL",
+          "GLOBAL-UA-CRYOIN-ODESA"
+        ],
+        "purity": "electronic_99_999",
+        "regions": []
+      }
+    },
+    {
+      "cas_f1": 0.2265,
+      "cas_precision": 0.1277,
+      "cas_recall": 1.0,
+      "case_id": "HIST-03-CHINA-GA-GE-2023",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 93.38,
+      "disruption_date": "2023-07-03",
+      "expected_cas_count": 6,
+      "expected_min_hops": 3,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 56.0,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "10038-98-9",
+        "1303-00-0",
+        "1445-79-0",
+        "25617-97-4",
+        "7440-55-3",
+        "7440-56-4"
+      ],
+      "max_capacity_loss_pct": 88.35,
+      "max_hops_reached": 3,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 90,
+      "observed_lag_min_days": 30,
+      "passed": true,
+      "predicted_cas_count": 47,
+      "predicted_lag_max_days": 205,
+      "predicted_lag_min_days": 27,
+      "title": "2023 China MOFCOM Gallium & Germanium Export Controls",
+      "trigger": {
+        "countries": [
+          "CN"
+        ],
+        "expected_cas": [
+          "7440-55-3",
+          "7440-56-4",
+          "1445-79-0",
+          "1303-00-0",
+          "25617-97-4",
+          "10038-98-9"
+        ],
+        "facility_ids": [],
+        "purity": "electronic_99_999",
+        "regions": []
+      }
+    },
+    {
+      "cas_f1": 0.8333,
+      "cas_precision": 0.7143,
+      "cas_recall": 1.0,
+      "case_id": "HIST-04-EVONIK-MARL-PA12-2012",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 86.78,
+      "disruption_date": "2012-03-31",
+      "expected_cas_count": 5,
+      "expected_min_hops": 3,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 87.5,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "25038-74-8",
+        "294-62-2",
+        "4904-61-4",
+        "830-13-7",
+        "947-04-6"
+      ],
+      "max_capacity_loss_pct": 68.18,
+      "max_hops_reached": 4,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 45,
+      "observed_lag_min_days": 14,
+      "passed": true,
+      "predicted_cas_count": 7,
+      "predicted_lag_max_days": 210,
+      "predicted_lag_min_days": 24,
+      "title": "2012 Evonik Marl CDT Explosion -> Global PA-12 Shortage",
+      "trigger": {
+        "countries": [],
+        "expected_cas": [
+          "4904-61-4",
+          "294-62-2",
+          "830-13-7",
+          "947-04-6",
+          "25038-74-8"
+        ],
+        "facility_ids": [
+          "GLOBAL-DE-EVONIK-MARL"
+        ],
+        "purity": "",
+        "regions": []
+      }
+    },
+    {
+      "cas_f1": 0.0566,
+      "cas_precision": 0.0291,
+      "cas_recall": 1.0,
+      "case_id": "HIST-05A-WINTER-STORM-URI-2021",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 99.74,
+      "disruption_date": "2021-02-14",
+      "expected_cas_count": 9,
+      "expected_min_hops": 3,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 40.0,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "101-68-8",
+        "106-89-8",
+        "107-21-1",
+        "115-07-1",
+        "1675-54-3",
+        "74-85-1",
+        "75-21-8",
+        "80-05-7",
+        "872-50-4"
+      ],
+      "max_capacity_loss_pct": 100.0,
+      "max_hops_reached": 5,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 60,
+      "observed_lag_min_days": 14,
+      "passed": true,
+      "predicted_cas_count": 309,
+      "predicted_lag_max_days": 150,
+      "predicted_lag_min_days": 4,
+      "title": "2021 Winter Storm Uri \u2014 US TX/LA Gulf Coast Freeze",
+      "trigger": {
+        "countries": [],
+        "expected_cas": [
+          "74-85-1",
+          "115-07-1",
+          "75-21-8",
+          "107-21-1",
+          "101-68-8",
+          "80-05-7",
+          "106-89-8",
+          "1675-54-3",
+          "872-50-4"
+        ],
+        "facility_ids": [],
+        "purity": "",
+        "regions": [
+          [
+            "US",
+            "TX"
+          ],
+          [
+            "US",
+            "LA"
+          ]
+        ]
+      }
+    },
+    {
+      "cas_f1": 0.3077,
+      "cas_precision": 0.1818,
+      "cas_recall": 1.0,
+      "case_id": "HIST-05B-DOW-PLAQUEMINE-2023",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 90.74,
+      "disruption_date": "2023-07-14",
+      "expected_cas_count": 2,
+      "expected_min_hops": 1,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 30.5,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "107-21-1",
+        "75-21-8"
+      ],
+      "max_capacity_loss_pct": 100.0,
+      "max_hops_reached": 1,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 60,
+      "observed_lag_min_days": 14,
+      "passed": true,
+      "predicted_cas_count": 11,
+      "predicted_lag_max_days": 131,
+      "predicted_lag_min_days": 4,
+      "title": "2023 Dow Plaquemine Glycol-2 EO Fire (EPA TRIFID 70765THDWCHIGHW)",
+      "trigger": {
+        "countries": [],
+        "expected_cas": [
+          "75-21-8",
+          "107-21-1"
+        ],
+        "facility_ids": [
+          "70765THDWCHIGHW"
+        ],
+        "purity": "",
+        "regions": []
+      }
+    },
+    {
+      "cas_f1": 0.1053,
+      "cas_precision": 0.0556,
+      "cas_recall": 1.0,
+      "case_id": "HIST-06-JAPAN-KOREA-HF-2019",
+      "cbi_risk_band": "critical_extreme",
+      "cbi_underwriting_score": 96.23,
+      "disruption_date": "2019-07-04",
+      "expected_cas_count": 3,
+      "expected_min_hops": 2,
+      "failure_reasons": [],
+      "lag_midpoint_error_days": 20.5,
+      "lag_window_overlaps": true,
+      "matched_expected_cas": [
+        "1107-00-2",
+        "7664-39-3",
+        "7783-61-1"
+      ],
+      "max_capacity_loss_pct": 100.0,
+      "max_hops_reached": 3,
+      "missed_expected_cas": [],
+      "observed_lag_max_days": 35,
+      "observed_lag_min_days": 14,
+      "passed": true,
+      "predicted_cas_count": 54,
+      "predicted_lag_max_days": 70,
+      "predicted_lag_min_days": 20,
+      "title": "2019 Japan-South Korea Electronic-Grade HF / 6FDA Export Curbs",
+      "trigger": {
+        "countries": [
+          "JP"
+        ],
+        "expected_cas": [
+          "7664-39-3",
+          "1107-00-2",
+          "7783-61-1"
+        ],
+        "facility_ids": [],
+        "purity": "electronic_99_999",
+        "regions": []
+      }
+    }
+  ],
+  "generated_at_utc": "2026-12-04T02:28:24Z",
+  "lag_overlap_rate": 1.0,
+  "mean_cas_recall": 1.0,
+  "pass_rate": 1.0,
+  "passed_cases": 7,
+  "schema_version": "2.0",
+  "total_cases": 7
+}

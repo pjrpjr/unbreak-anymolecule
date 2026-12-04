@@ -1,0 +1,154 @@
+{
+  "cas_to_cid": {
+    "7664-39-3": {
+      "label": "Hydrogen fluoride",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/7664-39-3/cids/JSON",
+      "status": 200,
+      "elapsed_ms": 24818.8,
+      "throttling": "Request Count status: Green (0%), Request Time status: Green (0%), Service status: Yellow (57%)",
+      "cids": [
+        14917
+      ]
+    },
+    "872-50-4": {
+      "label": "N-Methyl-2-pyrrolidone",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/872-50-4/cids/JSON",
+      "status": 200,
+      "elapsed_ms": 12818.8,
+      "throttling": "Request Count status: Green (0%), Request Time status: Green (0%), Service status: Black (163%)",
+      "cids": [
+        13387
+      ]
+    },
+    "10025-78-2": {
+      "label": "Trichlorosilane",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/10025-78-2/cids/JSON",
+      "status": 200,
+      "elapsed_ms": 8615.7,
+      "throttling": "Request Count status: Green (1%), Request Time status: Green (0%), Service status: Black (180%)",
+      "cids": [
+        24811
+      ]
+    },
+    "101-68-8": {
+      "label": "MDI",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/101-68-8/cids/JSON",
+      "status": 200,
+      "elapsed_ms": 14357.0,
+      "throttling": "Request Count status: Green (1%), Request Time status: Green (0%), Service status: Green (27%)",
+      "cids": [
+        7570
+      ]
+    },
+    "75980-60-8": {
+      "label": "TPO photoinitiator",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/75980-60-8/cids/JSON",
+      "status": 200,
+      "elapsed_ms": 7651.8,
+      "throttling": "Request Count status: Green (1%), Request Time status: Green (0%), Service status: Green (47%)",
+      "cids": [
+        166480
+      ]
+    }
+  },
+  "properties_batch": {
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/14917,13387,24811,7570,166480/property/MolecularFormula,MolecularWeight,CanonicalSMILES,IsomericSMILES,ConnectivitySMILES,SMILES,InChIKey,IUPACName/JSON",
+    "status": 200,
+    "elapsed_ms": 19360.8,
+    "throttling": "Request Count status: Green (1%), Request Time status: Green (0%), Service status: Yellow (60%)",
+    "returned_keys": [
+      "CID",
+      "MolecularFormula",
+      "MolecularWeight",
+      "SMILES",
+      "ConnectivitySMILES",
+      "InChIKey",
+      "IUPACName"
+    ],
+    "properties": [
+      {
+        "CID": 14917,
+        "MolecularFormula": "FH",
+        "MolecularWeight": "20.0064",
+        "SMILES": "F",
+        "ConnectivitySMILES": "F",
+        "InChIKey": "KRHYYFGTRYWZRS-UHFFFAOYSA-N",
+        "IUPACName": "fluorane"
+      },
+      {
+        "CID": 13387,
+        "MolecularFormula": "C5H9NO",
+        "MolecularWeight": "99.13",
+        "SMILES": "CN1CCCC1=O",
+        "ConnectivitySMILES": "CN1CCCC1=O",
+        "InChIKey": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+        "IUPACName": "1-methylpyrrolidin-2-one"
+      },
+      {
+        "CID": 24811,
+        "MolecularFormula": "Cl3HSi",
+        "MolecularWeight": "135.45",
+        "SMILES": "[SiH](Cl)(Cl)Cl",
+        "ConnectivitySMILES": "[SiH](Cl)(Cl)Cl",
+        "InChIKey": "ZDHXKXAHOVTTAH-UHFFFAOYSA-N",
+        "IUPACName": "trichlorosilane"
+      },
+      {
+        "CID": 7570,
+        "MolecularFormula": "C15H10N2O2",
+        "MolecularWeight": "250.25",
+        "SMILES": "C1=CC(=CC=C1CC2=CC=C(C=C2)N=C=O)N=C=O",
+        "ConnectivitySMILES": "C1=CC(=CC=C1CC2=CC=C(C=C2)N=C=O)N=C=O",
+        "InChIKey": "UPMLOUAZCHDJJD-UHFFFAOYSA-N",
+        "IUPACName": "1-isocyanato-4-[(4-isocyanatophenyl)methyl]benzene"
+      },
+      {
+        "CID": 166480,
+        "MolecularFormula": "C22H21O2P",
+        "MolecularWeight": "348.4",
+        "SMILES": "CC1=CC(=C(C(=C1)C)C(=O)P(=O)(C2=CC=CC=C2)C3=CC=CC=C3)C",
+        "ConnectivitySMILES": "CC1=CC(=C(C(=C1)C)C(=O)P(=O)(C2=CC=CC=C2)C3=CC=CC=C3)C",
+        "InChIKey": "VFHVQBAGLAREND-UHFFFAOYSA-N",
+        "IUPACName": "diphenylphosphoryl-(2,4,6-trimethylphenyl)methanone"
+      }
+    ]
+  },
+  "synonyms_sample": {
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/14917/synonyms/JSON",
+    "status": 200,
+    "elapsed_ms": 22434.0,
+    "throttling": "Request Count status: Green (2%), Request Time status: Green (0%), Service status: Yellow (73%)",
+    "total_synonyms": 119,
+    "first_15": [
+      "HYDROFLUORIC ACID",
+      "Hydrogen fluoride",
+      "7664-39-3",
+      "Fluorhydric acid",
+      "Hydrofluoride",
+      "Rubigine",
+      "Fluorwasserstoff",
+      "Antisal 2B",
+      "Fluorwaterstof",
+      "Fluorowodor",
+      "Hydrofluoricum acidum",
+      "Fluohydric Acid",
+      "Acido fluoridrico",
+      "Acide fluorhydrique",
+      "RCRA waste number U134"
+    ]
+  },
+  "pug_view_ghs": {
+    "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/14917/JSON?heading=GHS+Classification"
+  },
+  "pug_view_mfg": {
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/14917/JSON?heading=Methods+of+Manufacturing",
+    "status": 200,
+    "elapsed_ms": 13654.9,
+    "throttling": "Request Count status: Green (0%), Request Time status: Green (0%), Service status: Green (3%)",
+    "record_title": "Hydrofluoric Acid",
+    "top_sections": [
+      "Use and Manufacturing"
+    ]
+  }
+}

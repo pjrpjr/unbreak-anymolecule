@@ -1,0 +1,843 @@
+{
+  "Results": {
+    "Message": "Success",
+    "MultipleFRSFacilities": {},
+    "RegistryID": "110000606602",
+    "Reports": {
+      "HasPollRpt": "Y",
+      "HasAimRpt": "N",
+      "HasBiosolidAnnualRpt": "N",
+      "HasBflmRpt": "N"
+    },
+    "Permits": [
+      {
+        "Statute": "",
+        "EPASystem": "FRS",
+        "EPARegion": "06",
+        "SourceID": "110000606602",
+        "FacilityName": "ALBEMARLE CORP - PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "1201 GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": "INTERPOLATION - DIGITAL MAP SRCE (TIGER)",
+        "RefPointDesc": "PLANT ENTRANCE (FREIGHT)",
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": "40",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "",
+        "EPASystem": "ICIS",
+        "EPARegion": "06",
+        "SourceID": "1400005435",
+        "FacilityName": "ALBEMARLE CORPORATION PROCESS DEVELOPMENT",
+        "FacilityStreet": "GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.498354",
+        "Longitude": "-91.181038",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": null,
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "",
+        "EPASystem": "ICIS",
+        "EPARegion": "06",
+        "SourceID": "3000005132",
+        "FacilityName": "ALBEMARLE CORPORATION PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": null,
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "",
+        "EPASystem": "ICIS",
+        "EPARegion": "06",
+        "SourceID": "1914722",
+        "FacilityName": "ALBEMARLE CORPORATION PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "GULF STATES RD. & KCS RAILROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.498354",
+        "Longitude": "-91.181038",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": null,
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "CAA",
+        "EPASystem": "ICIS-Air",
+        "EPARegion": "06",
+        "SourceID": "LA0000002203300150",
+        "FacilityName": "ALBEMARLE CORP - PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "1201 GULF STATES RD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "Minor Emissions",
+        "Areas": "CAAGACTM, CAAMACT, CAASIP",
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": "2899",
+        "NAICS": "325199",
+        "DQURL": null,
+        "HdatumDesc": null,
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": "Operating"
+      },
+      {
+        "Statute": "CAA",
+        "EPASystem": "EIS",
+        "EPARegion": "06",
+        "SourceID": "5160011",
+        "FacilityName": "ALBEMARLE CORP - PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "1201 GULF STATES RD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.48641",
+        "Longitude": "-91.1757",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": "325199",
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": "INTERPOLATION-SATELLITE",
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": "0",
+        "AccuracyScore": "130",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "CWA",
+        "EPASystem": "ICIS-NPDES",
+        "EPARegion": "06",
+        "SourceID": "LA0113531",
+        "FacilityName": "W.R. GRACE & CO.-CONN.",
+        "FacilityStreet": "1201 GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "Major: NPDES Individual Permit",
+        "Areas": null,
+        "ExpDate": "02/28/2030",
+        "Latitude": "30.483333",
+        "Longitude": "-91.183333",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": "2899",
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD27",
+        "CollectDesc": "Interpolation-Map",
+        "RefPointDesc": "Facility Center/Centroid",
+        "Scale": "24000",
+        "AccuracyValue": "30",
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": "Effective"
+      },
+      {
+        "Statute": "EP313",
+        "EPASystem": "TRI",
+        "EPARegion": "6",
+        "SourceID": "70805LBMRLGULFS",
+        "FacilityName": "ALBEMARLE CORP",
+        "FacilityStreet": "1201 GULF STATES RD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "Toxics Release Inventory",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": "2819 2834 2841 2843 2869 2874 2899",
+        "NAICS": "325180 325188 325199 325211",
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": "INTERPOLATION - DIGITAL MAP SRCE (TIGER)",
+        "RefPointDesc": "PLANT ENTRANCE (FREIGHT)",
+        "Scale": null,
+        "AccuracyValue": "40",
+        "AccuracyScore": "40",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": "Last Reported for 2024"
+      },
+      {
+        "Statute": "RCRA",
+        "EPASystem": "RCRAInfo",
+        "EPARegion": "06",
+        "SourceID": "LAD000757286",
+        "FacilityName": "ALBEMARLE CORPORATION PDC",
+        "FacilityStreet": "1201 GULF STATES RD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "LQG",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.418154",
+        "Longitude": "-91.177768",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": "325199",
+        "DQURL": null,
+        "HdatumDesc": "WGS84",
+        "CollectDesc": "Address Geocode",
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": "Active (H    )"
+      },
+      {
+        "Statute": "TSCA",
+        "EPASystem": "TSCA",
+        "EPARegion": "06",
+        "SourceID": "200001811",
+        "FacilityName": "ALBEMARLE CORPORATION",
+        "FacilityStreet": "GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": "17630",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "TSCA",
+        "EPASystem": "TSCA",
+        "EPARegion": "06",
+        "SourceID": "200000443",
+        "FacilityName": "ALBERMARLE CORPORATION - PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "GULF STATES RD.",
+        "FacilityCity": "BATON ROUGE, (EAST BATON ROUGE PARISH)",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": null,
+        "FacilityCountyName": null,
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": null,
+        "Longitude": null,
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": null,
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": null,
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": null,
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "TSCA",
+        "EPASystem": "TSCA",
+        "EPARegion": "06",
+        "SourceID": "200000209",
+        "FacilityName": "ALBEMARLE CORPORATION-PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE, (EAST BATON ROUGE PARISH)",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": "17630",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "TSCA",
+        "EPASystem": "TSCA",
+        "EPARegion": "06",
+        "SourceID": "200000667",
+        "FacilityName": "ALBEMARLE CORPORATION - PROCESS DEVELOPMENT CENTER",
+        "FacilityStreet": "GULF STATES RD.",
+        "FacilityCity": "BATON ROUGE",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": "17630",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      },
+      {
+        "Statute": "TSCA",
+        "EPASystem": "TSCA",
+        "EPARegion": "06",
+        "SourceID": "200000914",
+        "FacilityName": "ALBEMARLE CORP. PROCESS DEV. CENTER",
+        "FacilityStreet": "GULF STATES ROAD",
+        "FacilityCity": "BATON ROUGE, EAST BATON ROUGE PARISH",
+        "FacilityState": "LA",
+        "FacilityZip": "70805",
+        "FacilityFipsCode": "22033",
+        "FacilityCountyName": "East Baton Rouge Parish",
+        "Universe": "",
+        "Areas": null,
+        "ExpDate": null,
+        "Latitude": "30.49375",
+        "Longitude": "-91.17874",
+        "IndianCountry": "N",
+        "ECHOTribalLandFlag": "N",
+        "SIC": null,
+        "NAICS": null,
+        "DQURL": null,
+        "HdatumDesc": "NAD83",
+        "CollectDesc": null,
+        "RefPointDesc": null,
+        "Scale": null,
+        "AccuracyValue": null,
+        "AccuracyScore": "17630",
+        "HasIcisSsoRpt": "N",
+        "HasBioRpt": "N",
+        "HasSBERpt": "N",
+        "HasBflmRpt": "N",
+        "FacilityStatus": null
+      }
+    ],
+    "SystemExtractDates": {
+      "Dates": [
+        {
+          "EPASystem": "ICIS-Air",
+          "SystemExtractDate": "11/27/2026"
+        },
+        {
+          "EPASystem": "ICIS-NPDES",
+          "SystemExtractDate": "11/27/2026"
+        },
+        {
+          "EPASystem": "RCRAInfo",
+          "SystemExtractDate": "11/27/2026"
+        },
+        {
+          "EPASystem": "SDWIS",
+          "SystemExtractDate": "10/07/2026"
+        }
+      ]
+    },
+    "EnforcementComplianceSummaries": {
+      "ProgramDates": [
+        {
+          "Program": "CAA",
+          "StartDate3Yr": "01/01/2024",
+          "StartDate5Yr": "11/28/2021",
+          "EndDate": "12/31/2026"
+        },
+        {
+          "Program": "CWA",
+          "StartDate3Yr": "07/01/2023",
+          "StartDate5Yr": "11/28/2021",
+          "EndDate": "06/30/2026"
+        },
+        {
+          "Program": "RCRA",
+          "StartDate3Yr": "01/01/2024",
+          "StartDate5Yr": "11/28/2021",
+          "EndDate": "12/31/2026"
+        }
+      ],
+      "Summaries": [
+        {
+          "Statute": "CAA",
+          "Inspections": null,
+          "LastInspection": "03/01/2006",
+          "CurrentStatus": "No Violation Identified",
+          "QtrsInNC": "0",
+          "QtrsInSNC": "0",
+          "InformalActions": null,
+          "FormalActions": "2",
+          "Cases": null,
+          "TotalPenalties": "$2,500",
+          "TotalCasePenalties": null
+        },
+        {
+          "Statute": "CWA",
+          "Inspections": "1",
+          "LastInspection": "08/14/2024",
+          "CurrentStatus": "No Violation Identified",
+          "QtrsInNC": "0",
+          "QtrsInSNC": "0",
+          "InformalActions": null,
+          "FormalActions": null,
+          "Cases": null,
+          "TotalPenalties": null,
+          "TotalCasePenalties": null
+        },
+        {
+          "Statute": "RCRA",
+          "Inspections": "2",
+          "LastInspection": "10/03/2022",
+          "CurrentStatus": "No Violation Identified",
+          "QtrsInNC": "0",
+          "QtrsInSNC": "0",
+          "InformalActions": null,
+          "FormalActions": null,
+          "Cases": null,
+          "TotalPenalties": null,
+          "TotalCasePenalties": null
+        }
+      ]
+    },
+    "NAICS": {
+      "Sources": [
+        {
+          "NAICSCodes": [
+            {
+              "SourceID": "5160011",
+              "EPASystem": "EIS",
+              "NAICSCode": "325199",
+              "NAICSDesc": "All Other Basic Organic Chemical Manufacturing"
+            }
+          ]
+        },
+        {
+          "NAICSCodes": [
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "NAICSCode": "325180",
+              "NAICSDesc": "Other Basic Inorganic Chemical Manufacturing"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "NAICSCode": "325188",
+              "NAICSDesc": "All Other Basic Inorganic Chemical Manufacturing"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "NAICSCode": "325199",
+              "NAICSDesc": "All Other Basic Organic Chemical Manufacturing"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "NAICSCode": "325211",
+              "NAICSDesc": "Plastics Material and Resin Manufacturing"
+            }
+          ]
+        },
+        {
+          "NAICSCodes": [
+            {
+              "SourceID": "LA0000002203300150",
+              "EPASystem": "ICIS-Air",
+              "NAICSCode": "325199",
+              "NAICSDesc": "All Other Basic Organic Chemical Manufacturing"
+            }
+          ]
+        },
+        {
+          "NAICSCodes": [
+            {
+              "SourceID": "LAD000757286",
+              "EPASystem": "RCRAInfo",
+              "NAICSCode": "325199",
+              "NAICSDesc": "All Other Basic Organic Chemical Manufacturing"
+            }
+          ]
+        }
+      ]
+    },
+    "SBEEventTotals": {},
+    "SIC": {
+      "Sources": [
+        {
+          "SICCodes": [
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2819",
+              "SICDesc": "Industrial Inorganic Chemicals"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2834",
+              "SICDesc": "Pharmaceutical Preparations"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2841",
+              "SICDesc": "Soap And Other Detergents"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2843",
+              "SICDesc": "Surface Active Agents"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2869",
+              "SICDesc": "Industrial Organic Chemicals"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2874",
+              "SICDesc": "Phosphatic Fertilizers"
+            },
+            {
+              "SourceID": "70805LBMRLGULFS",
+              "EPASystem": "TRI",
+              "SICCode": "2899",
+              "SICDesc": "Chemical Preparations"
+            }
+          ]
+        },
+        {
+          "SICCodes": [
+            {
+              "SourceID": "LA0000002203300150",
+              "EPASystem": "ICIS-Air",
+              "SICCode": "2899",
+              "SICDesc": "Chemical Preparations"
+            }
+          ]
+        },
+        {
+          "SICCodes": [
+            {
+              "SourceID": "LA0113531",
+              "EPASystem": "ICIS-NPDES",
+              "SICCode": "2899",
+              "SICDesc": "Chemical Preparations"
+            }
+          ]
+        }
+      ]
+    },
+    "EffluentGuidelines": {},
+    "InspectionEnforcementSummary": {
+      "ProgramDates": [
+        {
+          "Program": "CAA",
+          "StartDate": "11/28/2021",
+          "EndDate": "12/31/2026"
+        },
+        {
+          "Program": "CWA",
+          "StartDate": "11/28/2021",
+          "EndDate": "06/30/2026"
+        },
+        {
+          "Program": "RCRA",
+          "StartDate": "11/28/2021",
+          "EndDate": "12/31/2026"
+        }
+      ],
+      "Source": [
+        {
+          "Statute": "CAA",
+          "EPASystem": "ICIS-Air",
+          "SourceID": "LA0000002203300150",
+          "InspectionCount": "0",
+          "DateLastInspection": null,
+          "FormalEnfActCount": "2",
+          "TotalPenalties": "$2,500"
+        },
+        {
+          "Statute": "CWA",
+          "EPASystem": "ICIS-NPDES",
+          "SourceID": "LA0113531",
+          "InspectionCount": "1",
+          "DateLastInspection": "08/14/2024",
+          "FormalEnfActCount": "0",
+          "TotalPenalties": "$0"
+        },
+        {
+          "Statute": "RCRA",
+          "EPASystem": "RCRAInfo",
+          "SourceID": "LAD000757286",
+          "InspectionCount": "2",
+          "DateLastInspection": "10/03/2022",
+          "FormalEnfActCount": "0",
+          "TotalPenalties": "$0"
+        }
+      ]
+    },
+    "ComplianceHistory": {
+      "ProgramDates": [
+        {
+          "Program": "CWA",
+          "StartDate": "11/28/2021",
+          "EndDate": "06/30/2026"
+        },
+        {
+          "Program": "RCRA",
+          "StartDate": "11/28/2021",
+          "EndDate": "12/31/2026"
+        }
+      ],
+      "Inspection": [
+        {
+          "Statute": "CWA",
+          "SourceID": "LA0113531",
+          "EPASystem": "ICIS-NPDES",
+          "ActivityType": "Inspection/Evaluation",
+          "InspectionType": "Base Program - Evaluation",
+          "LeadAgency": "State",
+          "Date": "08/14/2024",
+          "CMSFlag": "Y",
+          "OfficialFlag": "Y",
+          "SncFlag": "N",
+          "Finding": null,
+          "CompMonitorID": "LA000N21137708142024"
+        },
+        {
+          "Statute": "RCRA",
+          "SourceID": "LAD000757286",
+          "EPASystem": "RCRAInfo",
+          "ActivityType": null,
+          "InspectionType": "Compliance Evaluation Inspection",
+          "LeadAgency": "State",
+          "Date": "10/03/2022",
+          "CMSFlag": "Y",
+          "OfficialFlag": "Y",
+          "SncFlag": "N",
+          "Finding": "No Violations Or Compliance Issues Were Found",
+          "CompMonitorID": "309"
+        },
+        {
+          "Statute": "RCRA",
+          "SourceID": "LAD000757286",
+          "EPASystem": "RCRAInfo/ICIS",
+          "ActivityType": "Inspection/Evaluation",
+          "InspectionType": "Compliance Evaluation Inspection",
+          "LeadAgency": "EPA",
+          "Date": "10/03/2022",
+          "CMSFlag": "Y",
+          "OfficialFlag": "Y",
+          "SncFlag": "N",
+          "Finding": "No Violations Or Compliance Issues Were Found",
+          "CompMonitorID": "001"
+        }
+      ]
+    },
+    "ComplianceSummary": {
+      "ProgramDates": [
+        {
+          "Program": "CAA",
+          "StartDate": "01/01/2024",
+          "EndDate": "12/31/2026"
+        },
+        {
+          "Program": "CWA",
+          "StartDate": "07/01/2023",
+          "EndDate": "06/30/2026"
+        },
+        {
+          "Program": "RCRA",
+          "StartDate": "01/01/2024",
+          "EndDate": "12/31/2026"
+        }
+      ],
+      "Source": [
+        {
+          "Statute": "CAA",
+          "SourceID": "LA0000002203300150",
+          "CurrentSNC": "No",
+          "Description": null,
+          "CurrentAsOf": "11/28/2026",
+          "QtrsInNC": "0"
+        },
+        {
+          "Statute": "CWA",
+          "SourceID": "LA0113531",
+          "CurrentSNC

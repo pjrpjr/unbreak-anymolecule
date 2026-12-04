@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0.0",
+  "probed_at_utc": "2026-12-03T22:35:00Z",
+  "transport_guidance": {
+    "ipv4_required": true,
+    "http1_1_recommended": true,
+    "reason": "On this host, IPv6 TLS handshakes intermittently time out or reset (EOF/Connection reset by peer) and Rekor HTTP/2 hits framing errors. Force IPv4 (AF_INET / local_address='0.0.0.0'), HTTP/1.1 (http2=False), and 3x exponential backoff retries across all ingesters."
+  },
+  "substrates": {
+    "epa_tri_basic_plus_zip": {
+      "status": "LIVE_PRIMARY_RECOMMENDED",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "format": "ZIP containing 10 TAB-delimited text files (cp1252/latin-1 header encoding)",
+      "urls": {
+        "us_2024": {
+          "url": "https://www.epa.gov/system/files/other-files/2025-11/us_2024.zip",
+          "http_status": 200,
+          "bytes": 49921636,
+          "last_modified": "Fri, 14 Nov 2025 18:46:10 GMT"
+        },
+        "us_2023": {
+          "url": "https://www.epa.gov/system/files/other-files/2025-11/us_2023.zip",
+          "http_status": 200,
+          "bytes": 65156803,
+          "last_modified": "Fri, 14 Nov 2025 18:45:33 GMT"
+        },
+        "us_2022": {
+          "url": "https://www.epa.gov/system/files/other-files/2025-11/us_2022.zip",
+          "http_status": 200
+        }
+      },
+      "key_files": {
+        "US_1a_2024.txt": {
+          "uncompressed_bytes": 64572050,
+          "columns_count": 282,
+          "join_key": "78. DOCUMENT CONTROL NUMBER",
+          "key_columns": {
+            "form_type": "1. FORM TYPE",
+            "reporting_year": "2. REPORTING YEAR",
+            "trifid": "9. TRIFD",
+            "facility_name": "10. FACILITY NAME",
+            "city": "12. FACILITY CITY",
+            "state": "14. FACILITY STATE",
+            "primary_naics": "41. PRIMARY NAICS CODE",
+            "latitude": "47. LATITUDE",
+            "longitude": "48. LONGITUDE",
+            "parent_company": "73. STANDARDIZED PARENT COMPANY NAME",
+            "foreign_parent_company": "76. STANDARDIZED FOREIGN PARENT COMPANY NAME",
+            "frs_id": "77. FRS FACILITY ID",
+            "doc_ctrl_num": "78. DOCUMENT CONTROL NUMBER",
+            "cas_number": "79. CAS NUMBER",
+            "tri_chem_id": "80. TRI_CHEM_ID",
+            "chemical_name": "81. CHEMICAL NAME",
+            "max_amount_code": "109. MAXIMUM AMOUNT ON SITE",
+            "total_air_emissions": "118. TOTAL AIR EMISSIONS"
+          }
+        },
+        "US_1b_2024.txt": {
+          "uncompressed_bytes": 52750356,
+          "columns_count": 146,
+          "join_key": "78. DOCUMENT CONTROL NUMBER",
+          "flag_value_encoding": "Yes / No (Form A rows have all 'No' because Form A omits Section 3)",
+          "gotchas": [
+            "Column headers have inconsistent double spaces (e.g. '92.  PRODUCE THE CHEMICAL') and cp1252 apostrophes — match by leading integer column number (e.g. regex ^92\\b) or normalized whitespace!",
+            "Column 79. CAS NUMBER includes non-CAS EPA category codes like N100/N420/N982; validate with CAS check-digit before inserting into molecules.",
+            "Form A ('1. FORM TYPE' == 'A') omits Section 3 activity flags; do NOT assume all-'No' Form A rows are producers."
+          ],
+          "activity_flag_columns": {
+            "produce": "92.  PRODUCE THE CHEMICAL",
+            "import": "93.  IMPORT THE CHEMICAL",
+            "on_site_use_processing": "94.  ON-SITE USE OF THE CHEMICAL",
+            "sale_distribution": "95.  SALE OR DISTRIBUTION OF THE CHEMICAL",
+            "byproduct": "96.  AS A BYPRODUCT",
+            "manufacture_impurity": "97.  AS A MANUFACTURED IMPURITY",
+            "reactant": "98.  USED AS A REACTANT",
+            "reactant_subtypes": [
+              "99.  P101  FEEDSTOCKS",
+              "100. P102  RAW MATERIALS",
+              "101. P103  INTERMEDIATES",
+              "102. P104  INITIATORS",
+              "103. P199  OTHER"
+            ],
+            "formulation_component": "104. ADDED AS A FORMULATION COMPONENT",
+            "article_component": "117. USED AS AN ARTICLE COMPONENT",
+            "repackaging": "118. REPACKAGING",
+            "process_impurity": "119. AS A PROCESS IMPURITY",
+            "processed_recycling": "120. PROCESSED / RECYCLING",
+            "chemical_processing_aid": "121. USED AS A CHEMICAL PROCESSING AID",
+            "manufacturing_aid": "129. USED AS A MANUFACTURING AID",
+            "ancillary": "136. ANCILLARY OR OTHER USE"
+          }
+        }
+      },
+      "sample_files": [
+        "recon/samples/epa_basic_plus_2024_schema.json",
+        "recon/samples/epa_basic_plus_US_1a_2024_head5.tsv",
+        "recon/samples/epa_basic_plus_US_1b_2024_head5.tsv"
+      ]
+    },
+    "epa_tri_basic_csv": {
+      "status": "LIVE_SECONDARY",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "note": "122-column flat CSV with facilities, NAICS, CAS, FRS ID, releases, production ratio — DOES NOT INCLUDE Section 3 activity flags (use Basic Plus ZIP for synthesis-vs-blending!).",
+      "url_template": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/{year}_{geography}/csv",
+      "verified_urls": [
+        "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv",
+        "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_US/csv",
+        "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2022_US/csv",
+        "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2023_TX/csv"
+      ],
+      "sample_files": [
+        "recon/samples/epa_tri_basic_2023_TX_head.csv"
+      ]
+    },
+    "epa_envirofacts_rest_api": {
+      "status": "LIVE_SECONDARY",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "base_url": "https://data.epa.gov/efservice",
+      "pagination": "/rows/{start}:{end}/json (inclusive 0-indexed slice; e.g. /rows/0:999/json) and /count/json",
+      "verified_tables": {
+        "tri_facility": {"status": 200, "columns_count": 48, "note": "Facility metadata, pref_latitude/pref_longitude, epa_registry_id"},
+        "tri_reporting_form": {"status": 200, "columns_count": 98, "note": "Submission metadata, max_amount_of_chem, production_ratio, 10-digit zero-padded tri_chem_id (e.g. 0007664393 for CAS 7664-39-3; 78,647 rows in 2023; 595 HF forms in 2024). Does NOT contain Section 3 activity flags."},
+        "tri_chem_info": {"status": 200, "columns_count": 22, "note": "Maps 10-digit tri_chem_id <-> hyphenated cas_registry_number <-> chem_name <-> srs_id"},
+        "tri_form_r": {"status": 200, "columns_count": 278, "note": "Release/transfer/waste treatment details + primary_naics_code; no Section 3 activity flags."},
+        "v_tri_form_r_ez": {"status": 200, "columns_count": 568, "note": "Denormalized Form R view with ALL Section 3 activity flags ('produce', 'imported', 'used_processed', 'sale_distribution', 'byproduct', 'manufacture_impurity', 'reactant', 'formulation_component', 'article_component', 'repackaging', 'chem_processing_aid', 'manufacture_aid', 'ancillary', encoded '1'/'0'), latitude, longitude, frs_id, primary_naics_code, cas_registry_number, max_amount_of_chem. CAVEAT: returned 0 rows for 2024 HF query — appears to lag behind Basic Plus us_2024.zip!"},
+        "mv_tri_basic_download": {"status": 200, "columns_count": 122},
+        "tri_release_qty": {"status": 200, "columns_count": 7},
+        "tri_transfer_qty": {"status": 200, "columns_count": 16}
+      },
+      "nonexistent_404_tables": [
+        "tri_form_r_schedule_1",
+        "tri_facility_naics",
+        "v_tri_facility",
+        "tri_basic_data_file",
+        "tri_activity"
+      ],
+      "gotchas": [
+        "tri_chem_id is 10 characters zero-padded (e.g., CAS 7664-39-3 -> '0007664393', CAS 71-43-2 -> '0000071432', CAS 67-56-1 -> '0000067561'); 9-digit padding returns 0 rows.",
+        "Individual REST calls take 5-25s; bulk Basic Plus ZIP is dramatically faster and complete through RY 2024."
+      ],
+      "sample_files": [
+        "recon/samples/epa_tri_facility_sample.json",
+        "recon/samples/epa_tri_reporting_form_sample.json",
+        "recon/samples/epa_tri_chem_info_sample.json",
+        "recon/samples/epa_v_tri_form_r_ez_sample.json",
+        "recon/samples/epa_tri_echo_probe_result.json"
+      ]
+    },
+    "epa_echo_api": {
+      "status": "LIVE",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "base_url": "https://echodata.epa.gov/echo",
+      "endpoints": {
+        "search_facilities": {
+          "url_template": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_ncs={naics}&p_st={state}&responseset={page_size}",
+          "verified_example": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_ncs=325180&p_st=LA&responseset=5",
+          "returns": "Results.QueryID, Results.QueryRows (two-step pagination via get_qid!)",
+          "gotcha": "Use p_ncs (NOT p_naics!). Passing p_naics is silently ignored and triggers Queryset Limit error (350,040 rows)."
+        },
+        "fetch_page": {
+          "url_template": "https://echodata.epa.gov/echo/echo_rest_services.get_qid?output=JSON&qid={qid}&pageno={page}&responseset={page_size}",
+          "returns_59_fields_including": [
+            "FacName", "FacStreet", "FacCity", "FacState", "FacZip", "RegistryID",
+            "FacNAICSCodes", "TRIIDs", "FacSNCFlg", "FacQtrsWithNC",
+            "FacComplianceStatus", "CAAComplianceStatus", "CWAComplianceStatus", "RCRAComplianceStatus",
+            "FacInspectionCount", "FacFormalActionCount", "FacTotalPenalties", "GHGFlag"
+          ]
+        },
+        "detailed_facility_report": {
+          "url_template": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id={frs_registry_id}",
+          "verified_example": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=110000606602"
+        },
+        "air_and_cwa": {
+          "air": "https://echodata.epa.gov/echo/air_rest_services.get_facilities?output=JSON&p_ncs={naics}&p_st={state}",
+          "cwa": "https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_ncs={naics}&p_st={state}",
+          "tri_rest_services": "HTTP 404 (does not exist — use echo_rest_services with TRIIDs / RegistryID cross-link)"
+        }
+      },
+      "sample_files": [
+        "recon/samples/epa_echo_qid_la_325180.json",
+        "recon/samples/epa_echo_dfr_sample.json"
+      ]
+    },
+    "pubchem_pug_rest_and_view": {
+      "status": "LIVE",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "rate_limit": "Max 5 req/sec, 400 req/min; dynamically throttled via X-Throttling-Control response header (observed Yellow 60% and Black 180% service load — batch up to 100 CIDs per property call and honor backoff on 429/503).",
+      "endpoints": {
+        "cas_to_cid": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{cas}/cids/JSON",
+        "batch_properties": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/{cid_csv}/property/MolecularFormula,MolecularWeight,SMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON",
+        "synonyms": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/{cid}/synonyms/JSON",
+        "pug_view_ghs": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{cid}/JSON?heading=GHS+Classification",
+        "pug_view_manufacturing": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{cid}/JSON?heading=Methods+of+Manufacturing"
+      },
+      "gotchas": [
+        "PubChem silently renames requested CanonicalSMILES/IsomericSMILES into JSON keys 'ConnectivitySMILES' and 'SMILES' — read 'SMILES' / 'ConnectivitySMILES' in parser!",
+        "PUG View 'Methods of Manufacturing' (HSDB/Merck) contains structured Markup entries with exact reactant PubChem CIDs (e.g., CID-1118 + CID-84512 -> CID-14917 HF)."
+      ],
+      "sample_files": [
+        "recon/samples/pubchem_probe_result.json",
+        "recon/samples/pubchem_pug_view_ghs_hf.json",
+        "recon/samples/pubchem_pug_view_mfg_hf.json"
+      ]
+    },
+    "open_reaction_database": {
+      "status": "LIVE_FORMAT_CHANGED_TO_PARQUET_ON_HF",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "critical_migration_note": "open-reaction-database/ord-data migrated from .pb.gz to Git-LFS Parquet files hosted on Hugging Face CDN. Raw GitHub URLs return 131-byte LFS pointers; fetch actual Parquet bytes directly from Hugging Face resolve URLs.",
+      "endpoints": {
+        "github_repo": "https://api.github.com/repos/open-reaction-database/ord-data",
+        "hf_dataset_index": "https://huggingface.co/api/datasets/open-reaction-database/ord-data",
+        "hf_direct_parquet_template": "https://huggingface.co/datasets/open-reaction-database/ord-data/resolve/main/data/{shard}/{dataset_filename}.parquet",
+        "verified_sample_parquet": "https://huggingface.co/datasets/open-reaction-database/ord-data/resolve/main/data/00/ord_dataset-00005539a1e04c809a9a78647bea649c.parquet",
+        "proto_schema": "https://raw.githubusercontent.com/open-reaction-database/ord-schema/main/ord_schema/proto/reaction.proto"
+      },
+      "parquet_schema": {
+        "columns": ["reaction_id (string)", "reaction (binary: serialized ord_schema Reaction protobuf)"],
+        "ord_schema_pypi_version": "0.10.2 (requires Python >=3.11, pyarrow>=14, protobuf<7,>=4.22.3, rdkit>=2026.09.1)"
+      },
+      "domain_coverage_note": "ORD is heavily organic/medchem/USPTO-coupling oriented (e.g. Buchwald-Hartwig, Suzuki); pair ORD Parquet with PubChem PUG View 'Methods of Manufacturing' and literature-cited industrial stoichiometry for inorganic/commodity/semiconductor cascades (SiO2->SiHCl3->Si, CaF2+H2SO4->HF, MDI, NMP).",
+      "sample_files": [
+        "recon/samples/ord_probe_result.json",
+        "recon/samples/ord_dataset-00005539a1e04c809a9a78647bea649c.parquet"
+      ]
+    },
+    "eu_echa_chem": {
+      "status": "LIVE",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "endpoints": {
+        "search_by_cas": {
+          "url_template": "https://chem.echa.europa.eu/api-substance/v1/substance?searchText={cas}&pageIndex=1&pageSize=5",
+          "returns": "items[].substanceIndex.{rmlId, rmlName, rmlEc, rmlCas, casNumber, ecNumber, listParticipation}",
+          "gotcha": "searchText is substring search (e.g. 872-50-4 also matches 380872-50-4) — MUST filter exact substanceIndex.rmlCas == cas!"
+        },
+        "substance_detail": {
+          "url_template": "https://chem.echa.europa.eu/api-substance/v1/substance/{rmlId}",
+          "verified_examples": {
+            "HF_7664-39-3": {"rmlId": "100.028.759", "tonnageBand": "100,000 - 1,000,000 tonnes"},
+            "NMP_872-50-4": {"rmlId": "100.011.662", "tonnageBand": "10,000 - 100,000 tonnes"},
+            "MDI_101-68-8": {"rmlId": "100.002.697", "tonnageBand": "100,000 - 1,000,000 tonnes"}
+          },
+          "returns": "rmlId, rmlName, rmlEc, rmlCas, rmlIupac, rmlInchi, rmlSmiles, rmlMolFormula, tonnageBand, listParticipation, regulatoryProcesses"
+        }
+      },
+      "sample_files": [
+        "recon/samples/echa_chem_hf_search.json",
+        "recon/samples/echa_chem_substance_detail.json"
+      ]
+    },
+    "eu_eea_eprtr": {
+      "status": "TEMPORARILY_UNAVAILABLE_HTTP_503",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "tested_urls": [
+        {"url": "https://industry.eea.europa.eu/", "http_status": 503, "reason": "Temporary disruption to European Environment Agency online services"},
+        {"url": "https://discomap.eea.europa.eu/arcgis/rest/services/Industry/IndustrialReporting_v11/MapServer?f=pjson", "http_status": 503, "reason": "Temporary disruption to European Environment Agency online services"},
+        {"url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/9405f714-8015-4b5b-a63c-280b82861b3d", "http_status": null, "reason": "Read timeout"}
+      ]
+    },
+    "incidents_csb_emars_osha": {
+      "us_csb": {
+        "status": "LIVE",
+        "auth_required": false,
+        "captcha_or_waf": false,
+        "endpoints": {
+          "accidental_release_events_xlsx": {
+            "url": "https://www.csb.gov/assets/1/6/copy_of_accidental_release_events_2026-09-01.xlsx",
+            "http_status": 200,
+            "bytes": 62500,
+            "total_rows": 679,
+            "columns": ["Number", "Incident Date (Excel serial, epoch 1899-12-30)", "Company", "City", "State", "Fatality", "Serious Injury", "Substantial Property Damage", "Report"],
+            "note": "Follow 302 redirect from capitalized Copy_of_... URL (use follow_redirects=True)."
+          },
+          "current_investigations_html": "https://www.csb.gov/investigations/current-investigations/?Type=1",
+          "completed_investigations_html": "https://www.csb.gov/investigations/completed-investigations/?Type=2&pg={page}"
+        },
+        "sample_files": [
+          "recon/samples/csb_accidental_releases_2026-09-01.xlsx",
+          "recon/samples/csb_current_investigations.html",
+          "recon/samples/csb_completed_sample.html"
+        ]
+      },
+      "eu_seveso_emars": {
+        "status": "LIVE_HTML_SPA",
+        "auth_required": false,
+        "captcha_or_waf": false,
+        "urls": [
+          "https://emars.jrc.ec.europa.eu/en/emars/content",
+          "https://emars.jrc.ec.europa.eu/en/emars/accident/search"
+        ]
+      },
+      "us_osha_severe_injury": {
+        "status": "BLOCKED_HTTP_403_WAF",
+        "auth_required": false,
+        "captcha_or_waf": true,
+        "reason": "CloudFront 403 Request blocked on www.osha.gov/severeinjury*. Do NOT bypass; use CSB Incident Reporting Rule XLSX + CSB Investigations instead."
+      }
+    },
+    "orbital_firms_and_stac": {
+      "nasa_firms_viirs": {
+        "status": "LIVE_USE_NOAA20_AND_NOAA21_NOT_SUOMI",
+        "auth_required": false,
+        "captcha_or_waf": false,
+        "critical_warning": "SUOMI_VIIRS_C2_Global_24h/48h/7d.csv are EMPTY (header-only, 112 bytes, frozen since Thu, 12 Nov 2026 15:49:29 GMT). Ingesters MUST pull NOAA-20 (J1) and NOAA-21 (J2)!",
+        "columns": ["latitude", "longitude", "bright_ti4", "scan", "track", "acq_date", "acq_time", "satellite", "confidence", "version", "bright_ti5", "frp", "daynight"],
+        "live_urls": {
+          "noaa20_global_24h": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_24h.csv", "rows": 81663, "bytes": 6772513, "last_modified": "Thu, 03 Dec 2026 21:40:19 GMT"},
+          "noaa21_global_24h": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_24h.csv", "rows": 75494, "bytes": 6253186, "last_modified": "Thu, 03 Dec 2026 21:42:54 GMT"},
+          "noaa20_global_7d": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_7d.csv", "bytes": 28033435},
+          "noaa21_global_7d": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_7d.csv", "bytes": 27030444},
+          "noaa20_usa_7d": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv", "rows": 7670, "bytes": 648117},
+          "noaa21_usa_7d": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv", "rows": 7484, "bytes": 633050},
+          "noaa20_europe_7d": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Europe_7d.csv", "rows": 1406, "bytes": 116558},
+          "modis_global_24h": {"url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_24h.csv", "rows": 8120, "bytes": 622459}
+        },
+        "stale_empty_urls": [
+          "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_24h.csv",
+          "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv"
+        ],
+        "sample_files": [
+          "recon/samples/firms_noaa20_24h_head20.csv",
+          "recon/samples/firms_noaa21_24h_head20.csv",
+          "recon/samples/firms_orbital_probe_result.json"
+        ]
+      },
+      "noaa_eog_viirs_nightfire": {
+        "status": "AUTH_REQUIRED_HTTP_401",
+        "auth_required": true,
+        "url": "https://eogdata.mines.edu/wwwdata/viirs_products/vnf/v30/",
+        "note": "Raw VNF archive directories return HTTP 401 Unauthorized (requires EOG registration/license). Use NASA FIRMS NOAA-20/NOAA-21 VIIRS C2."
+      },
+      "element84_earth_search_stac": {
+        "status": "LIVE",
+        "auth_required": false,
+        "captcha_or_waf": false,
+        "endpoints": {
+          "collections": "https://earth-search.aws.element84.com/v1/collections",
+          "search": "POST https://earth-search.aws.element84.com/v1/search"
+        },
+        "verified_collections": ["sentinel-2-l2a", "landsat-c2-l2"],
+        "sample_files": [
+          "recon/samples/element84_stac_geismar_sample.json"
+        ]
+      }
+    },
+    "sigstore_rekor": {
+      "status": "LIVE",
+      "auth_required": false,
+      "captcha_or_waf": false,
+      "endpoints": {
+        "log_info": "GET https://rekor.sigstore.dev/api/v1/log",
+        "public_key": "GET https://rekor.sigstore.dev/api/v1/log/publicKey",
+        "get_entry_by_index": "GET https://rekor.sigstore.dev/api/v1/log/entries?logIndex={idx}",
+        "create_entry": "POST https://rekor.sigstore.dev/api/v1/log/entries"
+      },
+      "verified_tree_state": {
+        "treeID": "1193050959916656506",
+        "treeSize": 4114945843
+      },
+      "hashedrekord_v001_schema": {
+        "apiVersion": "0.0.1",
+        "kind": "hashedrekord",
+        "spec": {
+          "data": {
+            "hash": {"algorithm": "sha256", "value": "<64-hex-sha256>"}
+          },
+          "signature": {
+            "content": "<base64-DER-ECDSA-P256-SHA256-signature>",
+            "publicKey": {"content": "<base64-PEM-SPKI-ECDSA-P256-pubkey>"}
+          }
+        }
+      },
+      "sample_files": [
+        "recon/samples/rekor_probe_result.json",
+        "recon/samples/rekor_hashedrekord_sample.json"
+      ]
+    }
+  }
+}

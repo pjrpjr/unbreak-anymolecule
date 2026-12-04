@@ -1,0 +1,39 @@
+# Secrets & keys (NEVER commit)
+.keys/
+*.pem
+*.key
+.env
+.env.*
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Large raw download caches & temp files (keep reproducible scripts & final SQLite/exports)
+data/raw_cache/
+data/*.tmp
+data/*.db-shm
+data/*.db-wal
+data/*.sqlite-shm
+data/*.sqlite-wal
+
+# Internal local expedition control files (never publish to public repo)
+WAR_ORDER.md
+WISH_STATE.json
+receipts/audit_guardrails.py
+receipts/RECEIPT_AUDIT_SPEC.md
+receipts/channel_audit.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+data/stoichiometry_staging/ord_parquet/
+recon/samples/*.parquet

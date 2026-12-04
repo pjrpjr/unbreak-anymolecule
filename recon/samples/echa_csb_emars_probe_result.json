@@ -1,0 +1,540 @@
+{
+  "echa_chem": {
+    "search_hf": {
+      "url": "https://chem.echa.europa.eu/api-substance/v1/substance?searchText=7664-39-3&pageIndex=1&pageSize=5",
+      "status": 200,
+      "elapsed_ms": 3774.5,
+      "top_keys": [
+        "items",
+        "state"
+      ],
+      "sample": {
+        "items": [
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlCas",
+                "highlights": [
+                  "<em>7664-39-3</em>"
+                ]
+              },
+              {
+                "identifier": "casNumber",
+                "highlights": [
+                  "<em>7664-39-3</em>"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.028.759",
+              "rmlName": "Hydrogen fluoride",
+              "rmlEc": "231-634-8",
+              "rmlCas": "7664-39-3",
+              "rmlDescription": null,
+              "casNumber": [
+                "7664-39-3",
+                "326604-75-5",
+                "32057-09-3"
+              ],
+              "ecNumber": [
+                "231-634-8"
+              ],
+              "listParticipation": [
+                "REACH REGISTERED"
+              ]
+            }
+          }
+        ],
+        "state": {
+          "searchText": "7664-39-3",
+          "pageIndex": 1,
+          "pageSize": 5,
+          "totalItems": 1,
+          "totalPages": 1,
+          "orderBy": null,
+          "orderType": null
+        }
+      }
+    },
+    "search_nmp": {
+      "url": "https://chem.echa.europa.eu/api-substance/v1/substance?searchText=872-50-4&pageIndex=1&pageSize=5",
+      "status": 200,
+      "elapsed_ms": 5574.9,
+      "top_keys": [
+        "items",
+        "state"
+      ],
+      "sample": {
+        "items": [
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlCas",
+                "highlights": [
+                  "<em>872-50-4</em>"
+                ]
+              },
+              {
+                "identifier": "casNumber",
+                "highlights": [
+                  "<em>872-50-4</em>"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.011.662",
+              "rmlName": "1-methyl-2-pyrrolidone",
+              "rmlEc": "212-828-1",
+              "rmlCas": "872-50-4",
+              "rmlDescription": null,
+              "casNumber": [
+                "26138-58-9",
+                "-",
+                "57762-46-6",
+                "53774-35-9",
+                "872-50-4"
+              ],
+              "ecNumber": [
+                "212-828-1"
+              ],
+              "listParticipation": [
+                "REACH REGISTERED"
+              ]
+            }
+          },
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlCas",
+                "highlights": [
+                  "380<em>872-50-4</em>"
+                ]
+              },
+              {
+                "identifier": "casNumber",
+                "highlights": [
+                  "380<em>872-50-4</em>"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.563.343",
+              "rmlName": "ethyl 2-[3-(trifluoromethyl)-1H-pyrazol-1-yl]acetate",
+              "rmlEc": "A08-468-7",
+              "rmlCas": "380872-50-4",
+              "rmlDescription": null,
+              "casNumber": [
+                "380872-50-4"
+              ],
+              "ecNumber": [
+                "A08-468-7"
+              ],
+              "listParticipation": null
+            }
+          }
+        ],
+        "state": {
+          "searchText": "872-50-4",
+          "pageIndex": 1,
+          "pageSize": 5,
+          "totalItems": 2,
+          "totalPages": 1,
+          "orderBy": null,
+          "orderType": null
+        }
+      }
+    },
+    "search_mdi": {
+      "url": "https://chem.echa.europa.eu/api-substance/v1/substance?searchText=101-68-8&pageIndex=1&pageSize=5",
+      "status": 200,
+      "elapsed_ms": 19302.7,
+      "top_keys": [
+        "items",
+        "state"
+      ],
+      "sample": {
+        "items": [
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlCas",
+                "highlights": [
+                  "<em>101-68-8</em>"
+                ]
+              },
+              {
+                "identifier": "casNumber",
+                "highlights": [
+                  "<em>101-68-8</em>"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.002.697",
+              "rmlName": "4,4'-methylenediphenyl diisocyanate",
+              "rmlEc": "202-966-0",
+              "rmlCas": "101-68-8",
+              "rmlDescription": null,
+              "casNumber": [
+                "1220313-65-4",
+                "2056146-02-0",
+                "77090-48-3",
+                "1400594-70-8",
+                "97568-33-7",
+                "88001-94-9",
+                "57460-66-9",
+                "142690-07-1",
+                "1211316-64-1",
+                "1211266-59-9",
+                "1533423-48-1",
+                "101-68-8",
+                "2031250-39-0",
+                "53633-14-0",
+                "201528-77-0",
+                "153986-89-1",
+                "1588489-56-8",
+                "55157-41-0"
+              ],
+              "ecNumber": [
+                "202-966-0"
+              ],
+              "listParticipation": [
+                "REACH REGISTERED"
+              ]
+            }
+          },
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 127821-00-5 and 584-84-9"
+                ]
+              },
+              {
+                "identifier": "iupacName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 127821-00-5 and 584-84-9"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.220.700",
+              "rmlName": "Reaction mass of 101-68-8 and 127821-00-5 and 584-84-9",
+              "rmlEc": "937-473-6",
+              "rmlCas": "-",
+              "rmlDescription": null,
+              "casNumber": [
+                "-"
+              ],
+              "ecNumber": [
+                "937-473-6"
+              ],
+              "listParticipation": null
+            }
+          },
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 5873-54-1 and 72088-97-2"
+                ]
+              },
+              {
+                "identifier": "iupacName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 5873-54-1 and 72088-97-2"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.220.701",
+              "rmlName": "Reaction mass of 101-68-8 and 5873-54-1 and 72088-97-2",
+              "rmlEc": "937-474-1",
+              "rmlCas": "-",
+              "rmlDescription": null,
+              "casNumber": [
+                "-"
+              ],
+              "ecNumber": [
+                "937-474-1"
+              ],
+              "listParticipation": null
+            }
+          },
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 108-32-7 and 5873-54-1 and 72088-97-2"
+                ]
+              },
+              {
+                "identifier": "iupacName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 108-32-7 and 5873-54-1 and 72088-97-2"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.220.841",
+              "rmlName": "Reaction mass of 101-68-8 and 108-32-7 and 5873-54-1 and 72088-97-2",
+              "rmlEc": "937-560-9",
+              "rmlCas": "-",
+              "rmlDescription": null,
+              "casNumber": [
+                "-"
+              ],
+              "ecNumber": [
+                "937-560-9"
+              ],
+              "listParticipation": null
+            }
+          },
+          {
+            "highLightResults": [
+              {
+                "identifier": "rmlName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 108-32-7 and 2536-05-2 and 5873-54-1 and 72088-97-2"
+                ]
+              },
+              {
+                "identifier": "iupacName",
+                "highlights": [
+                  "Reaction mass of <em>101-68-8</em> and 108-32-7 and 2536-05-2 and 5873-54-1 and 72088-97-2"
+                ]
+              }
+            ],
+            "substanceIndex": {
+              "rmlId": "100.220.705",
+              "rmlName": "Reaction mass of 101-68-8 and 108-32-7 and 2536-05-2 and 5873-54-1 and 72088-97-2",
+              "rmlEc": "937-476-2",
+              "rmlCas": "-",
+              "rmlDescription": null,
+              "casNumber": [
+                "-"
+              ],
+              "ecNumber": [
+                "937-476-2"
+              ],
+              "listParticipation": null
+            }
+          }
+        ],
+        "state": {
+          "searchText": "101-68-8",
+          "pageIndex": 1,
+          "pageSize": 5,
+          "totalItems": 18,
+          "totalPages": 4,
+          "orderBy": null,
+          "orderType": null
+        }
+      }
+    },
+    "config_json": {
+      "status": 200,
+      "body": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n  <head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <meta charset=\"utf-8\">\n    <title>ECHA CHEM</title>\n    <base href=\"/\">\n    <meta name=\"description\" content=\"Welcome to ECHA CHEM\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/favicons/favicon.ico\">\n    <link rel=\"apple-touch-icon-precomposed\" href=\"assets/images/favicons/apple-touch-icon.png\">\n    <style>@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkC3kaWzU.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;}@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaWzU.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;}@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCnkaWzU.woff2) format('woff2');unicode-range:U+1F00-1FFF;}@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBXkaWzU.woff2) format('woff2');unicode-range:U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;}@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkenkaWzU.woff2) format('woff2');unicode-range:U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, "
+    },
+    "discovered_rml_id": "100.028.759",
+    "substance_detail": {
+      "url": "https://chem.echa.europa.eu/api-substance/v1/substance/100.028.759",
+      "status": 200,
+      "snippet": "{\"rmlId\":\"100.028.759\",\"rmlName\":\"Hydrogen fluoride\",\"rmlEc\":\"231-634-8\",\"rmlCas\":\"7664-39-3\",\"rmlDescription\":null,\"rmlIupac\":\"hydrogen fluoride\",\"rmlInchi\":\"InChI=1S/FH/h1H\",\"rmlSmiles\":\"[H+].[F-]\",\"rmlMolFormula\":\"FH\",\"casName\":null,\"casNumber\":[\"7664-39-3\",\"326604-75-5\",\"32057-09-3\"],\"casNumberObsolete\":null,\"cnCode\":[],\"cnNumber\":[],\"cusCode\":null,\"echaAssignedName\":[],\"ecName\":[\"Hydrogen fluoride\"],\"ecNumber\":[\"231-634-8\"],\"ecNumberAlternate\":[],\"hsCode\":[],\"hsCodeMixture\":[],\"inchi\":[\"InChI=1S/FH/h1H\"],\"indexNumber\":[\"009-003-00-1\",\"009-002-00-6\"],\"iupacMaskedName\":[\"hydrofluoric acid\",\"Hydrogen fluoride\",\"Hydrogen fluoride 59.5% (aqueous)\",\"Hydrogen Fluoride\",\"Hydroflouric Acid\",\"Fluorwasserstoff\",\"hydrogen fluoride\"],\"iupacName\":[\"hydrofluoric acid ... %\",\"HYDROFLUORIC ACID\",\"Hydr"
+    },
+    "dossiers_v1": {
+      "url": "https://chem.echa.europa.eu/api-dossier/v1/dossiers?rmlId=100.028.759",
+      "status": 200,
+      "snippet": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n  <head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <meta charset=\"utf-8\">\n    <title>ECHA CHEM</title>\n    <base href=\"/\">\n    <meta name=\"description\" content=\"Welcome to ECHA CHEM\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/favicons/favicon.ico\">\n    <link rel=\"apple-touch-icon-precomposed\" href=\"assets/images/favicons/apple-touch-icon.png\">\n    <style>@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkC3kaWzU.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, "
+    },
+    "reach_reg_v1": {
+      "url": "https://chem.echa.europa.eu/api-reach-registrations/v1/registrations?rmlId=100.028.759",
+      "status": 200,
+      "snippet": "<!doctype html>\n<html lang=\"en\" data-beasties-container>\n  <head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <meta charset=\"utf-8\">\n    <title>ECHA CHEM</title>\n    <base href=\"/\">\n    <meta name=\"description\" content=\"Welcome to ECHA CHEM\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/favicons/favicon.ico\">\n    <link rel=\"apple-touch-icon-precomposed\" href=\"assets/images/favicons/apple-touch-icon.png\">\n    <style>@font-face{font-family:'Roboto';font-style:italic;font-weight:100;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkC3kaWzU.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, "
+    }
+  },
+  "csb": {
+    "current": {
+      "url": "https://www.csb.gov/investigations/current-investigations/?Type=1",
+      "status": 200,
+      "elapsed_ms": 18119.0,
+      "investigation_links_count": 14,
+      "investigation_links_sample": [
+        {
+          "href": "/previous-csb-board-members-and-chairs-/",
+          "title": "Previous CSB Board Members and Chairs"
+        },
+        {
+          "href": "/members/board-member-sylvia-e-johnson-phd/",
+          "title": "Board Member Sylvia E. Johnson, Ph.D."
+        },
+        {
+          "href": "/career-opportunities/",
+          "title": "Career Opportunities"
+        },
+        {
+          "href": "/cj/",
+          "title": "CSB Budget Requests and Strategic Plans"
+        },
+        {
+          "href": "/recent-recommendation-status-updates-/",
+          "title": "Recent Recommendation Status Updates"
+        },
+        {
+          "href": "/videos/video-feedback-form/",
+          "title": "Video Feedback Form"
+        },
+        {
+          "href": "/nippon-dynawave-packaging-company-fatal-tank-failure-/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/catalyst-refiners-chemical-release-/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/woodland-pulp-llc/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/-accurate-energetic-systems-fatal-explosion/",
+          "title": "full Investigation details"
+        }
+      ],
+      "data_file_links": []
+    },
+    "completed_p1": {
+      "url": "https://www.csb.gov/investigations/completed-investigations/?Type=2",
+      "status": 200,
+      "elapsed_ms": 10330.2,
+      "investigation_links_count": 15,
+      "investigation_links_sample": [
+        {
+          "href": "/previous-csb-board-members-and-chairs-/",
+          "title": "Previous CSB Board Members and Chairs"
+        },
+        {
+          "href": "/members/board-member-sylvia-e-johnson-phd/",
+          "title": "Board Member Sylvia E. Johnson, Ph.D."
+        },
+        {
+          "href": "/career-opportunities/",
+          "title": "Career Opportunities"
+        },
+        {
+          "href": "/cj/",
+          "title": "CSB Budget Requests and Strategic Plans"
+        },
+        {
+          "href": "/recent-recommendation-status-updates-/",
+          "title": "Recent Recommendation Status Updates"
+        },
+        {
+          "href": "/videos/video-feedback-form/",
+          "title": "Video Feedback Form"
+        },
+        {
+          "href": "/shell-polymers-furnace-explosion-and-fire/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/united-states-steel-corporation-clairton-plant-coke-oven-explosion-/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/bio-lab-inc-conyers-fire-and-chemical-release-/",
+          "title": "full Investigation details"
+        },
+        {
+          "href": "/givaudan-sense-colour-explosion-/",
+          "title": "full Investigation details"
+        }
+      ],
+      "data_file_links": []
+    },
+    "irr_page": {
+      "url": "https://www.csb.gov/news/incident-report-rule-form-/",
+      "status": 200,
+      "elapsed_ms": 14873.0,
+      "investigation_links_count": 8,
+      "investigation_links_sample": [
+        {
+          "href": "/previous-csb-board-members-and-chairs-/",
+          "title": "Previous CSB Board Members and Chairs"
+        },
+        {
+          "href": "/members/board-member-sylvia-e-johnson-phd/",
+          "title": "Board Member Sylvia E. Johnson, Ph.D."
+        },
+        {
+          "href": "/career-opportunities/",
+          "title": "Career Opportunities"
+        },
+        {
+          "href": "/cj/",
+          "title": "CSB Budget Requests and Strategic Plans"
+        },
+        {
+          "href": "/recent-recommendation-status-updates-/",
+          "title": "Recent Recommendation Status Updates"
+        },
+        {
+          "href": "/videos/video-feedback-form/",
+          "title": "Video Feedback Form"
+        },
+        {
+          "href": "/inspector-general/",
+          "title": "Inspector General"
+        },
+        {
+          "href": "/csb-performance-and-accountability-reports-/",
+          "title": "Performance and Accountability Reports"
+        }
+      ],
+      "data_file_links": [
+        "/assets/1/6/Copy_of_Accidental_Release_Events_2026-09-01.xlsx"
+      ]
+    },
+    "irr_data": {
+      "url": "https://www.csb.gov/investigations/incident-reporting-rule-data/",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "snippet": "\r\n\r\n<!DOCTYPE html>\r\n<html data-ng-app=\"MainApp\" lang=\"en\">\r\n<head id=\"head\"><meta name=\"robots\" content=\"noindex,nofollow\" /><meta name=\"description\" content=\"\" /><meta name=\"keywords\" content=\"\" /><title>\r\n\tPage Not Found | CSB\r\n</title><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" /><link href=\"https://fonts.googleapis.com/css?family=PT+Sans:400,700|Work+Sans:400,600\" rel=\"stylesheet\" /> \r\n\t\r\n\t<!-- Set viewport to device default -->\r\n\t<meta name=\"HandheldFriendly\" content"
+    }
+  },
+  "emars": {
+    "search_page": {
+      "status": 200,
+      "forms": [],
+      "relevant_links": [
+        "PrintDetail/{{accident.g_evId}}/{{accident.g_lvid}}",
+        "view/{{accident.g_evId}}"
+      ]
+    }
+  },
+  "epa_rmp_check": {
+    "frs_pgm_sample": {
+      "url": "https://data.epa.gov/efservice/frs_program_facility/rows/0:5/json",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)>"
+    },
+    "frs_tris": {
+      "url": "https://data.epa.gov/efservice/frs_program_facility/pgm_sys_acrnm/TRIS/rows/0:2/json",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)>"
+    },
+    "frs_rmp_interest": {
+      "url": "https://data.epa.gov/efservice/frs_interest/pgm_sys_acrnm/RMP/rows/0:2/json",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)>"
+    },
+    "epa_rmp_echo": {
+      "url": "https://echodata.epa.gov/echo/echo_rest_services.get_facilities?output=JSON&p_rmp=Y&p_st=LA&responseset=3",
+      "status": 200,
+      "len_or_keys": [
+        "Results"
+      ],
+      "sample": null
+    }
+  }
+}

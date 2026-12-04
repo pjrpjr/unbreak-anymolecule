@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://rekor.sigstore.dev; form-action 'none'; base-uri 'self'; object-src 'none'" />
+  <title>Unbreak-AnyMolecule — Planetary Stoichiometric Chemical Cascade Observatory</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">ZERO-UPLOAD CLIENT-SIDE ENGINE</span>
+        <span class="badge badge-ok" id="badge-rekor">REKOR TRANSPARENCY VERIFIED</span>
+        <span class="badge badge-muted" id="badge-updated">Loading telemetry...</span>
+      </div>
+      <h1>Unbreak-AnyMolecule</h1>
+      <p class="subtitle">
+        Planetary stoichiometric-to-plant chemical cascade compiler. Maps real US EPA TRI/ECHO, EU ECHA REACH,
+        PubChem/ORD stoichiometry, US CSB incidents, and NASA FIRMS VIIRS thermal heartbeats to expose hidden
+        Tier-3/Tier-4 physical single points of failure — <strong>100% locally in your browser with zero BOM uploads</strong>.
+      </p>
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card"><div class="kpi-val" id="kpi-molecules">—</div><div class="kpi-label">Verified CAS Molecules</div></div>
+        <div class="kpi-card"><div class="kpi-val" id="kpi-facilities">—</div><div class="kpi-label">Physical Synthesis &amp; Monitored Sites</div></div>
+        <div class="kpi-card"><div class="kpi-val" id="kpi-excluded">—</div><div class="kpi-label">Blenders/Fabs Excluded</div></div>
+        <div class="kpi-card"><div class="kpi-val" id="kpi-reactions">—</div><div class="kpi-label">Stoichiometric Pathways</div></div>
+        <div class="kpi-card"><div class="kpi-val" id="kpi-chokepoints">—</div><div class="kpi-label">VIIRS-Tracked Complexes</div></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" role="tablist" aria-label="Observatory Views">
+      <button class="tab active" data-tab="bom" role="tab" aria-selected="true">1. Zero-Upload CAS-BOM Stress Tester</button>
+      <button class="tab" data-tab="shock" role="tab" aria-selected="false">2. Multi-Hop Plant / Region Shock Simulator</button>
+      <button class="tab" data-tab="observatory" role="tab" aria-selected="false">3. Live Tier-3 VIIRS Thermal Observatory</button>
+      <button class="tab" data-tab="replay" role="tab" aria-selected="false">4. Historical Shock Replay Backtest</button>
+      <button class="tab" data-tab="proofs" role="tab" aria-selected="false">5. Sigstore Rekor Proofs &amp; CSB Incidents</button>
+    </nav>
+
+    <!-- TAB 1: ZERO-UPLOAD BOM STRESS TESTER -->
+    <section id="tab-bom" class="panel active">
+      <div class="panel-header">
+        <div>
+          <h2>15-Second Zero-Upload CAS-BOM Single-Point-of-Failure Scan</h2>
+          <p class="muted">
+            Paste proprietary CAS numbers (one per line, optionally <code>CAS, purity_grade</code>).
+            Enforced by <code>Content-Security-Policy: form-action 'none'</code> — zero bytes of your BOM ever leave this browser tab.
+          </p>
+        </div>
+        <div class="preset-bar">
+          <button class="btn btn-sm" id="preset-semi">Preset: Semiconductor Fab</button>
+          <button class="btn btn-sm" id="preset-battery">Preset: EV Li-Ion Battery</button>
+          <button class="btn btn-sm" id="preset-auto">Preset: Auto PA-12 / Resin</button>
+          <button class="btn btn-sm" id="preset-pharma">Preset: Pharma API</button>
+        </div>
+      </div>
+
+      <div class="split-2">
+        <div class="card">
+          <label for="bom-input" class="field-label">Private Bill of Materials (CAS Numbers — Local RAM Only)</label>
+          <textarea id="bom-input" rows="8" spellcheck="false" placeholder="7664-39-3, electronic_99_999&#10;14808-60-7, electronic_99_999&#10;7440-01-9, electronic_99_999&#10;872-50-4, electronic_99_999&#10;10025-78-2, electronic_99_999"></textarea>
+          <div class="action-row">
+            <button class="btn btn-primary" id="btn-run-bom">Run Local Stress Scan</button>
+            <button class="btn" id="btn-download-md" disabled>Download Markdown Dossier</button>
+            <button class="btn" id="btn-download-json" disabled>Download JSON Dossier</button>
+          </div>
+        </div>
+        <div class="card" id="bom-summary-card">
+          <h3>Portfolio CBI Underwriting Summary</h3>
+          <div id="bom-summary-body" class="muted">Run a local scan or pick a preset BOM to compute Facility HHI, Country HHI, hidden Tier-3/4 upstream bottlenecks, stockout timelines, and drop-in substitutes.</div>
+        </div>
+      </div>
+
+      <div class="card" id="bom-results-card" hidden>
+        <h3>Per-Molecule SPOF Concentration &amp; Cascade Breakdown</h3>
+        <div class="table-wrap">
+          <table id="bom-results-table">
+            <thead>
+              <tr>
+                <th>CAS</th>
+                <th>Molecule</th>
+                <th>Verified Synthesis Plants</th>
+                <th>Excluded Blenders/Fabs</th>
+                <th>Facility HHI</th>
+                <th>Country HHI</th>
+                <th>Primary SPOF Plant</th>
+                <th>Stockout Window</th>
+                <th>CBI Score</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="bom-detail-drawer" class="detail-drawer" hidden></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: MULTI-HOP SHOCK SIMULATOR -->
+    <section id="tab-shock" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Deterministic 1-to-6 Hop Stoichiometric Shock Propagator</h2>
+          <p class="muted">Simulate a physical plant outage, country export halt, or direct CAS supply shock and trace inventory-buffer depletion downstream.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="controls-grid">
+          <div>
+            <label for="shock-mode" class="field-label">Shock Entry Mode</label>
+            <select id="shock-mode">
+              <option value="facility">Physical Plant / Complex Outage</option>
+              <option value="region">Region / Correlated State Corridor (e.g. US TX+LA Uri)</option>
+              <option value="country">Country / Export Control Shock</option>
+              <option value="cas">Direct Molecule CAS Shock (100%)</option>
+            </select>
+          </div>
+          <div>
+            <label for="shock-target" class="field-label">Target Complex / Country / CAS</label>
+            <select id="shock-target"></select>
+          </div>
+          <div>
+            <label for="shock-purity" class="field-label">Purity Grade Filter</label>
+            <select id="shock-purity">
+              <option value="">All Grades (Global Pool)</option>
+              <option value="electronic_99_999">Electronic 6N (99.999%+)</option>
+              <option value="battery_grade">Battery Grade</option>
+              <option value="pharma_gmp">Pharma GMP</option>
+              <option value="industrial">Industrial Grade</option>
+            </select>
+          </div>
+          <div class="align-end">
+            <button class="btn btn-primary" id="btn-run-shock">Propagate 6-Hop Cascade</button>
+          </div>
+        </div>
+      </div>
+      <div class="card" id="shock-output" hidden></div>
+    </section>
+
+    <!-- TAB 3: LIVE VIIRS THERMAL OBSERVATORY -->
+    <section id="tab-observatory" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Live Critical-Molecule Chokepoint Observatory (NASA FIRMS NOAA-20 &amp; NOAA-21 VIIRS)</h2>
+          <p class="muted">
+            Tracks real physical chemical complexes. Ambient cleanrooms, warehouses, and quartz flotation sites are strictly
+            labeled <code>non_thermal_facility</code> to prevent false <code>thermally_dark</code> alarms.
+          </p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="controls-grid">
+          <div>
+            <label for="obs-search" class="field-label">Filter Complex / Company / CAS</label>
+            <input type="text" id="obs-search" placeholder="Search Geismar, Marl, Spruce Pine, HF, Neon..." />
+          </div>
+          <div>
+            <label for="obs-country" class="field-label">Country</label>
+            <select id="obs-country"><option value="">All Countries</option></select>
+          </div>
+          <div>
+            <label for="obs-status" class="field-label">VIIRS Thermal Status</label>
+            <select id="obs-status">
+              <option value="">All Statuses</option>
+              <option value="active_thermal">Active Thermal (VIIRS Confirmed)</option>
+              <option value="low_thermal">Low Thermal</option>
+              <option value="thermally_dark">Thermally Dark Alert</option>
+              <option value="baseline_building">Baseline Building (&lt;7d)</option>
+              <option value="non_thermal_facility">Non-Thermal Facility (Cleanroom/Ambient)</option>
+            </select>
+          </div>
+          <div class="align-end">
+            <span class="muted" id="obs-count-label">Loading...</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="obs-table">
+            <thead>
+              <tr>
+                <th>Complex</th>
+                <th>Country / Region</th>
+                <th>Coordinates</th>
+                <th>Thermal Status</th>
+                <th>7d VIIRS Hits / Max FRP (MW)</th>
+                <th>Key Molecules Produced</th>
+                <th>Simulate</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: HISTORICAL SHOCK REPLAY BACKTEST -->
+    <section id="tab-replay" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>Reproducible 7-Case Historical Physical Chemical Cascade Replay Backtest</h2>
+          <p class="muted">
+            Validates our stoichiometric-to-plant solver against 7 documented real-world disruptions
+            (2024 Spruce Pine Helene, 2022 Ukraine Neon, 2023 China Ga/Ge, 2012 Evonik Marl PA-12,
+            2021 Winter Storm Uri TX/LA, 2023 Dow Plaquemine EO fire, 2019 Japan–Korea 6N HF curbs) —
+            reproducible live in browser RAM alongside verified Python server results.
+          </p>
+        </div>
+        <div class="preset-bar">
+          <button class="btn btn-primary" id="btn-run-replay-parity">Verify Live Browser Parity</button>
+        </div>
+      </div>
+      <div class="card">
+        <div id="replay-summary" class="muted">Loading historical backtest results...</div>
+        <div class="table-wrap">
+          <table id="replay-table">
+            <thead>
+              <tr>
+                <th>Case ID</th>
+                <th>Historical Disruption</th>
+                <th>CAS Recall</th>
+                <th>Hops</th>
+                <th>Predicted vs Observed Lag (d)</th>
+                <th>Python CBI</th>
+                <th>Browser Parity CBI</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: REKOR PROOFS & CSB INCIDENTS -->
+    <section id="tab-proofs" class="panel">
+      <div class="split-2">
+        <div class="card">
+          <h2>Sigstore Rekor v1 Cryptographic Transparency Proofs</h2>
+          <p class="muted">Every daily VIIRS thermal snapshot is SHA-256 hashed, ECDSA P-256 signed, and notarized to the immutable public Sigstore Rekor transparency log.</p>
+          <div id="rekor-list"></div>
+        </div>
+        <div class="card">
+          <h2>Real Chemical Safety Incidents (US CSB &amp; Verified Historical)</h2>
+          <p class="muted">Ingested from official US CSB 40 CFR 1604 Accidental Release reports &amp; verified historical chemical disruptions.</p>
+          <div id="incidents-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container muted">
+      Unbreak-AnyMolecule • Open Physical-Chemistry Supply Observatory • Zero-Upload Client-Side Architecture (CSP Enforced) • Data Sources: US EPA TRI Basic Plus, US EPA ECHO, NIH PubChem, EU ECHA CHEM, Open Reaction Database, US CSB, NASA FIRMS NOAA-20/21 VIIRS, Sigstore Rekor.
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

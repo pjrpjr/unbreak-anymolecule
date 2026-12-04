@@ -1,0 +1,197 @@
+[
+  {
+    "incident_id": "HIST-INC-2024-HELENE-SPRUCE-PINE",
+    "facility_id": "GLOBAL-US-SIBELCO-SPRUCE-PINE",
+    "facility_name": "Sibelco & The Quartz Corp - Spruce Pine HPQ District",
+    "country": "US",
+    "state_region": "NC",
+    "latitude": 35.9154,
+    "longitude": -82.0648,
+    "incident_date": "2024-09-27",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "14808-60-7",
+      "7440-21-3",
+      "10025-78-2"
+    ],
+    "summary": "Hurricane Helene flooding forced immediate suspension of Sibelco and TQC Spruce Pine ultra-high-purity quartz mining/rail operations (~80% of global CZ crucible HPQ supply).",
+    "source_system": "historical_verified",
+    "source_record_id": "SIBELCO-2024-09-HELENE",
+    "source_url": "https://www.sibelco.com/en/news/hurricane-helene-update-spruce-pine"
+  },
+  {
+    "incident_id": "HIST-INC-2022-UKRAINE-NEON",
+    "facility_id": "GLOBAL-UA-INGAS-MARIUPOL",
+    "facility_name": "Ingas Mariupol & Cryoin Odesa Neon Purification Facilities",
+    "country": "UA",
+    "state_region": "Donetsk",
+    "latitude": 47.1142,
+    "longitude": 37.5954,
+    "incident_date": "2022-02-24",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "7440-01-9",
+      "7439-90-9",
+      "7440-63-3"
+    ],
+    "summary": "Halting of Ukraine's Ingas (Mariupol) and Cryoin (Odesa) neon purification plants removed ~45-54% of global semiconductor-grade DUV excimer neon capacity, driving 600%+ spot price spikes.",
+    "source_system": "historical_verified",
+    "source_record_id": "USITC-2022-NEON",
+    "source_url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_neon_semiconductor_supply_chain.pdf"
+  },
+  {
+    "incident_id": "HIST-INC-2023-CHINA-GA-GE-CURBS",
+    "facility_id": "GLOBAL-CN-CHINALCO-SHANDONG",
+    "facility_name": "China MOFCOM Gallium & Germanium Export Licensing Controls",
+    "country": "CN",
+    "state_region": "Shandong",
+    "latitude": 36.7845,
+    "longitude": 118.0218,
+    "incident_date": "2023-08-01",
+    "severity": "critical",
+    "status": "active",
+    "affected_cas_list": [
+      "7440-55-3",
+      "7440-56-4",
+      "1303-00-0",
+      "25617-97-4",
+      "10038-98-9",
+      "1310-53-8"
+    ],
+    "summary": "China MOFCOM & GAC Announcement No. 23 (2023) enacted export license controls on gallium and germanium metals, oxides, chlorides, GaAs, and GaN, shocking global RF/optics supply.",
+    "source_system": "historical_verified",
+    "source_record_id": "USGS-MCS-2024-GA-GE",
+    "source_url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-gallium.pdf"
+  },
+  {
+    "incident_id": "HIST-INC-2012-EVONIK-MARL-CDT",
+    "facility_id": "GLOBAL-DE-EVONIK-MARL",
+    "facility_name": "Evonik Industries - Marl Chemical Park CDT Plant",
+    "country": "DE",
+    "state_region": "North Rhine-Westphalia",
+    "latitude": 51.6865,
+    "longitude": 7.1102,
+    "incident_date": "2012-03-31",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "4904-61-4",
+      "294-62-2",
+      "947-04-6",
+      "25038-74-8"
+    ],
+    "summary": "Fatal explosion at Evonik's Marl CDT unit knocked out ~40-50% of global 1,5,9-cyclododecatriene capacity for 9 months, triggering global automotive PA-12 fuel/brake line shortages and OEM emergency qualification of Arkema bio-PA-11.",
+    "source_system": "historical_verified",
+    "source_record_id": "EVONIK-2012-MARL-CDT",
+    "source_url": "https://www.evonik.com/en/company/locations/marl.html"
+  },
+  {
+    "incident_id": "HIST-INC-2019-TPC-PORT-NECHES",
+    "facility_id": "77651TXSPT212SP",
+    "facility_name": "TPC Group - Port Neches Operations",
+    "country": "US",
+    "state_region": "TX",
+    "latitude": 29.98,
+    "longitude": -93.94602,
+    "incident_date": "2019-11-27",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "106-99-0"
+    ],
+    "summary": "Popcorn polymer accumulation caused catastrophic explosions and month-long fires at TPC Group Port Neches, permanently destroying ~16% of US 1,3-butadiene processing capacity and converting the site to a terminal only.",
+    "source_system": "csb",
+    "source_record_id": "CSB-2020-01-I-TX",
+    "source_url": "https://www.csb.gov/tpc-port-neches-explosions-and-fire/"
+  },
+  {
+    "incident_id": "HIST-INC-2021-LYONDELL-LA-PORTE",
+    "facility_id": "77571QNTMC11603",
+    "facility_name": "LyondellBasell - La Porte Complex Acetic Acid Unit",
+    "country": "US",
+    "state_region": "TX",
+    "latitude": 29.71222,
+    "longitude": -95.06667,
+    "incident_date": "2021-07-27",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "64-19-7",
+      "108-05-4",
+      "108-65-6"
+    ],
+    "summary": "Fatal release of ~164,000 lbs of hot acetic acid/methyl iodide mixture at LyondellBasell La Porte triggered force majeure across North American acetic acid and VAM markets.",
+    "source_system": "csb",
+    "source_record_id": "CSB-2021-06-I-TX",
+    "source_url": "https://www.csb.gov/lyondellbasell-la-porte-fatal-chemical-release/"
+  },
+  {
+    "incident_id": "HIST-INC-2023-DOW-PLAQUEMINE-EO",
+    "facility_id": "70765THDWCHIGHW",
+    "facility_name": "Dow Chemical - Plaquemine LA Glycol-2 Ethylene Oxide Unit",
+    "country": "US",
+    "state_region": "LA",
+    "latitude": 30.3209,
+    "longitude": -91.23901,
+    "incident_date": "2023-07-14",
+    "severity": "high",
+    "status": "completed",
+    "affected_cas_list": [
+      "75-21-8",
+      "107-21-1",
+      "96-49-1"
+    ],
+    "summary": "Explosion and fires in the Glycol-2 ethylene oxide unit at Dow Plaquemine LA disrupted US Gulf Coast EO/glycol supply for months.",
+    "source_system": "historical_verified",
+    "source_record_id": "DOW-2023-PLAQUEMINE-G2",
+    "source_url": "https://corporate.dow.com/en-us/about/locations/louisiana-operations.html"
+  },
+  {
+    "incident_id": "HIST-INC-2019-JP-KR-ELECTRONIC-HF",
+    "facility_id": "GLOBAL-JP-STELLA-IZUMIOTSU",
+    "facility_name": "Japan METI 2019 Export Licensing Curbs (12N Electronic HF, EUV Resist, Fluorinated Polyimide)",
+    "country": "JP",
+    "state_region": "Osaka",
+    "latitude": 34.5048,
+    "longitude": 135.3942,
+    "incident_date": "2019-07-04",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "7664-39-3",
+      "1107-00-2",
+      "25036-53-7"
+    ],
+    "summary": "Japan METI tightened individual export licensing on 12N electronic HF, fluorinated polyimides, and EUV photoresists to South Korea, forcing urgent Korean localization at Soulbrain and SK Materials.",
+    "source_system": "historical_verified",
+    "source_record_id": "METI-2019-07-HF-CURBS",
+    "source_url": "https://www.stella-chemifa.co.jp/english/"
+  },
+  {
+    "incident_id": "HIST-INC-2021-WINTER-STORM-URI",
+    "facility_id": "77541THDWCBUILD",
+    "facility_name": "US Gulf Coast TX/LA Multi-Complex Winter Storm Uri Freeze",
+    "country": "US",
+    "state_region": "TX",
+    "latitude": 28.9792,
+    "longitude": -95.3549,
+    "incident_date": "2021-02-15",
+    "severity": "critical",
+    "status": "completed",
+    "affected_cas_list": [
+      "74-85-1",
+      "115-07-1",
+      "106-99-0",
+      "75-21-8",
+      "101-68-8",
+      "106-89-8",
+      "64-19-7"
+    ],
+    "summary": "ERCOT power/gas grid collapse during Winter Storm Uri shut down >70% of US ethylene, propylene, EO, acetic acid, epoxy, and MDI synthesis simultaneously, triggering 3-6 month global polymer force majeure.",
+    "source_system": "historical_verified",
+    "source_record_id": "FERC-NERC-2021-URI",
+    "source_url": "https://www.ferc.gov/media/february-2021-cold-weather-outages-texas-and-south-central-united-states-ferc-nerc-and"
+  }
+]

@@ -1,0 +1,42 @@
+name: Daily NASA FIRMS VIIRS Thermal Heartbeat Refresh
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  viirs-heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Fetch live NASA FIRMS NOAA-20 & NOAA-21 VIIRS 7d detections and evaluate 300 complexes
+        run: |
+          python scripts/build_gen1_db.py \
+            --skip-tri --skip-staging --skip-pubchem --skip-echa --skip-echo --skip-csb \
+            --viirs-window 7d
+          python3 receipts/verify_substrate.py --db data/unbreak.db
+
+      - name: Upload daily VIIRS thermal snapshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-viirs-heartbeat-snapshot
+          path: |
+            data/viirs_snapshots/
+            web/data/chokepoints_live.json
+          retention-days: 30

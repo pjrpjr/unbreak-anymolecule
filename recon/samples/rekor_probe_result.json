@@ -1,0 +1,89 @@
+{
+  "log_info": {
+    "status": 200,
+    "elapsed_ms": 17313.1,
+    "data": {
+      "inactiveShards": [
+        {
+          "rootHash": "4d006aa46efcb607dd51d900b1213754c50cc9251c3405c6c2561d9d6a2f3239",
+          "signedTreeHead": "rekor.sigstore.dev - 3904496407287907110\n4163431\nTQBqpG78tgfdUdkAsSE3VMUMySUcNAXGwlYdnWovMjk=\n\n\u2014 rekor.sigstore.dev wNI9ajBGAiEA83yC6gRrbo7eWGNRWJgb41+tsm4Sx+UMAZU7ril4WkcCIQDnsUbyNX+9UAZJCaD0HjHTP0hlNCgDF22xkanoZzguqQ==\n",
+          "treeID": "3904496407287907110",
+          "treeSize": 4163431
+        },
+        {
+          "rootHash": "2b9c578071e120aa84c9858783daa671565e4165f3a7dfa199aad81940299d8e",
+          "signedTreeHead": "rekor.sigstore.dev - 2605736670972794746\n117740831\nK5xXgHHhIKqEyYWHg9qmcVZeQWXzp9+hmarYGUApnY4=\n\n\u2014 rekor.sigstore.dev wNI9ajBFAiEAw1dK8apEo8ViLJzwygu4qm7ZX+g89Bst+E9rIEkcBL4CIBaB8EPiNMg6RcY5TLRHS1qiy604yzKuiG3U7uwginIn\n",
+          "treeID": "2605736670972794746",
+          "treeSize": 117740831
+        }
+      ],
+      "rootHash": "dc8ac5e4af7de629c6c7c0158a528c40aaab027be45f8551f41c617b57df5f8c",
+      "signedTreeHead": "rekor.sigstore.dev - 1193050959916656506\n4114945843\n3IrF5K995inGx8AVilKMQKqrAnvkX4VR9Bxhe1ffX4w=\n\n\u2014 rekor.sigstore.dev wNI9ajBFAiEA8RPI/WIi60oedKbEoTB1FEQW7mRhRy3f+yK1/9r4BRcCIFd58JvtR1Zg+AjTljSTVcPfmGpzLh6rZYqFi4mCNFi4\n",
+      "treeID": "1193050959916656506",
+      "treeSize": 4114945843
+    }
+  },
+  "public_key_preview": "\"-----BEGIN PUBLIC KEY-----\\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE2G2Y+2tabdTV5BcGiBIx0a9fAFwr\\nkBbmLSGtks4L3qX6yYY0zufBn...",
+  "sample_hashedrekord": {
+    "logIndex": 4114945841,
+    "uuid": "108e9186e8c5677a856e56f9cec90e170afd5d7f9325f668d07a0aab5d495d484d5bb85b80b25ac0",
+    "top_level_keys": [
+      "body",
+      "integratedTime",
+      "logID",
+      "logIndex",
+      "verification"
+    ],
+    "integratedTime": 1795654222,
+    "verification_keys": [
+      "inclusionProof",
+      "signedEntryTimestamp"
+    ],
+    "decoded_body": {
+      "apiVersion": "0.0.1",
+      "kind": "hashedrekord",
+      "spec": {
+        "data": {
+          "hash": {
+            "algorithm": "sha256",
+            "value": "cee3246b462740f9b4e23ce8b7fdb6f0c6dde6717c76dfa8f6389e11df1f1f6e"
+          }
+        },
+        "signature": {
+          "content": "MEUCICrbfQsPv86LIUiffyh6pVQjv8l+fVVOzMuyfWU3qD0PAiEA0meCvuEckFzLE1RisNDyNJmNrjMrQdkNX0JW4ei6LGw=",
+          "publicKey": {
+            "content": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURPRENDQXI2Z0F3SUJBZ0lVRExHanorU3Z0MEdiUmlLRFZTdXBWS2xjdFN3d0NnWUlLb1pJemowRUF3TXcKTnpFVk1CTUdBMVVFQ2hNTWMybG5jM1J2Y21VdVpHVjJNUjR3SEFZRFZRUURFeFZ6YVdkemRHOXlaUzFwYm5SbApjbTFsWkdsaGRHVXdIaGNOTWpZeE1USTJNREExTURJeVdoY05Nall4TVRJMk1ERXdNREl5V2pBQU1Ga3dFd1lICktvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUUySzJFOXRLblRhWGZ3UlNjZTBBaXdpRG5LVnNNMDZhaytxZUsKakErWVk3T3llbGxsYlVFanNWL1l5alVDTDFDQ2FPOUMwYi81NUpaVlZQOGZremhQMTZPQ0FkMHdnZ0haTUE0RwpBMVVkRHdFQi93UUVBd0lIZ0RBVEJnTlZIU1VFRERBS0JnZ3JCZ0VGQlFjREF6QWZCZ05WSFNNRUdEQVdnQlRmCjArblBWaVFSbHZtbzJPa29WYUxHTGhoa1B6QmlCZ05WSFJFQkFmOEVXREJXaGxSb2RIUndjem92TDJsemMzVmwKY2k1bGJtWnZjbU5sTG1SbGRpODNOVEV3WkRrMlpEazJZbVUxWm1SbVlUZzFPR1l3WVRWaE1ETTJNRFl4WkRrMQpZekExWVRBM0x6azNaREF5TkdNellqVmpNMlJqTXpVd0tBWUtLd1lCQkFHRHZ6QUJBUVFhYUhSMGNITTZMeTlwCmMzTjFaWEl1Wlc1bWIzSmpaUzVrWlhZd0tnWUtLd1lCQkFHRHZ6QUJDQVFjREJwb2RIUndjem92TDJsemMzVmwKY2k1bGJtWnZjbU5sTG1SbGRqQkpCZ29yQmdFRUFZTy9NQUVZQkRzTU9UYzFNVEJrT1Raa09UWmlaVFZtWkdaaApPRFU0WmpCaE5XRXdNell3TmpGa09UVmpNRFZoTURjdk9UZGtNREkwWXpOaU5XTXpaR016TlRDQml3WUtLd1lCCkJBSFdlUUlFQWdSOUJIc0FlUUIzQU4wOU1Hckd4eEV5WXhrZUhKbG5Od0tpU2w2NDNqeXQvNGVLY29BdktlNk8KQUFBQm9oVlZBbUFBQUFRREFFZ3dSZ0loQUsvUFI3ODdpcStoZWt0KzZSS3lXNzdaUTFnVTYrc2RTeHZUZm5tZApiNUxKQWlFQTNQbFhmcEpwZmdmVERISmhCdVVTaGptZW8wK0N0UnFUNlIvNFR3MFA4cmN3Q2dZSUtvWkl6ajBFCkF3TURhQUF3WlFJeEFNTkRVUCtWWVNhR2x3Vno5cFJGeHRlemhmWjdSc3pWeERsaFZZMXozZHZSWXM3M1ppa0MKdkQ1YW5xcEFNMHNJQmdJd0NFaVIvcWY0cCtRZy9VU0pqSDh4QVlPSy9reC84UFFSZm5jYk9SQUlPQzRtR013dwpQdE13K3d2NUVyNDI3Vjc0Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+          }
+        }
+      }
+    }
+  },
+  "openapi_error": "HTTP Error 404: Not Found",
+  "hashedrekord_v001_post_schema": {
+    "endpoint": "POST https://rekor.sigstore.dev/api/v1/log/entries",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    },
+    "auth_required": false,
+    "payload_template": {
+      "apiVersion": "0.0.1",
+      "kind": "hashedrekord",
+      "spec": {
+        "data": {
+          "hash": {
+            "algorithm": "sha256",
+            "value": "<64-char-lowercase-hex-sha256-of-artifact>"
+          }
+        },
+        "signature": {
+          "content": "<base64-encoded-ASN1-DER-ECDSA-P256-SHA256-signature-over-artifact-bytes>",
+          "publicKey": {
+            "content": "<base64-encoded-PEM-SubjectPublicKeyInfo-ECDSA-P256-public-key>"
+          }
+        }
+      }
+    },
+    "expected_http_status": "201 Created (or 409 Conflict if identical hash+signature already logged)"
+  }
+}

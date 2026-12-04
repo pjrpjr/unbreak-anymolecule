@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "highLightResults": [
+        {
+          "identifier": "rmlCas",
+          "highlights": [
+            "<em>7664-39-3</em>"
+          ]
+        },
+        {
+          "identifier": "casNumber",
+          "highlights": [
+            "<em>7664-39-3</em>"
+          ]
+        }
+      ],
+      "substanceIndex": {
+        "rmlId": "100.028.759",
+        "rmlName": "Hydrogen fluoride",
+        "rmlEc": "231-634-8",
+        "rmlCas": "7664-39-3",
+        "rmlDescription": null,
+        "casNumber": [
+          "7664-39-3",
+          "326604-75-5",
+          "32057-09-3"
+        ],
+        "ecNumber": [
+          "231-634-8"
+        ],
+        "listParticipation": [
+          "REACH REGISTERED"
+        ]
+      }
+    }
+  ],
+  "state": {
+    "searchText": "7664-39-3",
+    "pageIndex": 1,
+    "pageSize": 5,
+    "totalItems": 1,
+    "totalPages": 1,
+    "orderBy": null,
+    "orderType": null
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "firms": {
+    "suomi_24h": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_24h.csv",
+      "status": 200,
+      "elapsed_ms": 12486.7,
+      "bytes_downloaded": 112,
+      "last_modified": "Thu, 12 Nov 2026 15:49:29 GMT",
+      "row_count": 0,
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": []
+    },
+    "noaa20_24h": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_24h.csv",
+      "status": 200,
+      "elapsed_ms": 30903.6,
+      "bytes_downloaded": 6772513,
+      "last_modified": "Thu, 03 Dec 2026 21:40:19 GMT",
+      "row_count": 81663,
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": [
+        "-4.03142,34.18366,329.37,0.73,0.76,2026-12-02,0005,N20,nominal,2.0NRT,281.57,3.67,N",
+        "-4.03836,34.18267,296.89,0.73,0.76,2026-12-02,0005,N20,nominal,2.0NRT,280.7,3.67,N",
+        "-4.04128,34.20227,312.94,0.73,0.76,2026-12-02,0005,N20,nominal,2.0NRT,281.09,2.31,N"
+      ]
+    },
+    "noaa21_24h": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_24h.csv",
+      "error": "The read operation timed out"
+    },
+    "suomi_48h": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_48h.csv",
+      "status": 200,
+      "elapsed_ms": 14774.7,
+      "bytes_downloaded": 112,
+      "last_modified": "Thu, 12 Nov 2026 15:49:29 GMT",
+      "row_count": 0,
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": []
+    },
+    "suomi_7d": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_7d.csv",
+      "status": 200,
+      "elapsed_ms": 11928.2,
+      "content_length_bytes": 112,
+      "last_modified": "Thu, 12 Nov 2026 15:49:30 GMT",
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": []
+    },
+    "noaa20_7d": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_7d.csv",
+      "status": 200,
+      "elapsed_ms": 21429.9,
+      "content_length_bytes": 28033435,
+      "last_modified": "Thu, 03 Dec 2026 21:40:22 GMT",
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": [
+        "65.77058,24.19069,335.67,0.59,0.53,2026-11-26,0000,N20,nominal,2.0NRT,268.13,4.61,N",
+        "65.771,24.17784,299.57,0.59,0.53,2026-11-26,0000,N20,nominal,2.0NRT,266.63,2.99,N",
+        "65.76614,24.1766,310,0.59,0.53,2026-11-26,0000,N20,nominal,2.0NRT,268.64,1.73,N"
+      ]
+    },
+    "noaa21_7d": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_7d.csv",
+      "status": 200,
+      "elapsed_ms": 16886.4,
+      "content_length_bytes": 27030444,
+      "last_modified": "Thu, 03 Dec 2026 21:42:59 GMT",
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": [
+        "19.40297,-155.28104,331.96,0.45,0.63,2026-11-26,0015,N21,nominal,2.0NRT,305.03,5.32,D",
+        "19.40254,-155.28532,338.17,0.45,0.63,2026-11-26,0015,N21,nominal,2.0NRT,307.06,5.32,D",
+        "19.40828,-155.28612,329,0.45,0.63,2026-11-26,0015,N21,low,2.0NRT,301.29,5.32,D"
+      ]
+    },
+    "suomi_usa_7d": {
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv",
+      "status": 200,
+      "elapsed_ms": 6959.4,
+      "content_length_bytes": 112,
+      "last_modified": "Thu, 12 Nov 2026 15:49:48 GMT",
+      "header": [
+        "latitude",
+        "longitude",
+        "bright_ti4",
+        "scan",
+        "track",
+        "acq_date",
+        "acq_time",
+        "satellite",
+        "confidence",
+        "version",
+        "bright_ti5",
+        "frp",
+        "daynight"
+      ],
+      "sample_rows": []
+    }
+  },
+  "eog_nightfire": {
+    "vnf_landing": {
+      "url": "https://eogdata.mines.edu/products/vnf/",
+      "status": 200,
+      "content_type": "text/html",
+      "snippet": "<!DOCTYPE html>\n<html>\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, shrink-to-fit=no\">\n    <title>VIIRS Nightfire</title>\n    <meta property=\"og:type\" content=\"website\">\n    <meta name=\"twitter:card\" content=\"\">\n    <meta name=\"description\" content=\"Earth Observation Group is the pioneer of nocturnal remote sensing. VIIRS Nightfire (V"
+    },
+    "vnf_v30_index": {
+      "url": "https://eogdata.mines.edu/nighttime_light/annual/v21/",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    "vnf_global_data": {
+      "url": "https://eogdata.mines.edu/wwwdata/viirs_products/vnf/v30/",
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  },
+  "element84_stac": {
+    "search_geismar_la": {
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "status": 200,
+      "elapsed_ms": 16675.0,
+      "matched": {
+        "limit": 3,
+        "matched": 3972,
+        "returned": 3
+      },
+      "sample_items": [
+        {
+          "id": "S2C_15RXP_20261130_0_L2A",
+          "collection": "sentinel-2-l2a",
+          "datetime": "2026-11-30T16:55:16.060000Z",
+          "cloud_cover": 40.323344,
+          "asset_keys": [
+            "aot",
+            "blue",
+            "cloud",
+            "coastal",
+            "granule_metadata",
+            "green",
+            "nir",
+            "nir08",
+            "nir09",
+            "product_metadata"
+          ]
+        },
+        {
+          "id": "LC09_L2SP_022039_20261128_02_T1",
+          "collection": "landsat-c2-l2",
+          "datetime": "2026-11-28T16:32:14.690846Z",
+          "cloud_cover": 62.36,
+          "asset_keys": [
+            "thumbnail",
+            "reduced_resolution_browse",
+            "mtl.json",
+            "mtl.txt",
+            "mtl.xml",
+            "ang",
+            "qa_pixel",
+            "qa_radsat",
+            "coastal",
+            "blue"
+          ]
+        },
+        {
+          "id": "S2B_15RXP_20261125_1_L2A",
+          "collection": "sentinel-2-l2a",
+          "datetime": "2026-11-25T16:55:21.809000Z",
+          "cloud_cover": 59.300125,
+          "asset_keys": [
+            "aot",
+            "blue",
+            "cloud",
+            "coastal",
+            "granule_metadata",
+            "green",
+            "nir",
+            "nir08",
+            "nir09",
+            "product_metadata"
+          ]
+        }
+      ]
+    }
+  }
+}
